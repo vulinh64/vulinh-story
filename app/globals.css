@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap');
+
+:root {
+  background: #181818;
+  font-family: Literata, Arial, Helvetica, sans-serif;
+  --line: #3d3d3d;
+  --text: #c8c8c8;
+  font-size: 1.4rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #000000;
+  color: var(--text);
+}
+
+button,
+select {
+  font: inherit;
+}

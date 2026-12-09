@@ -1,0 +1,43 @@
+.site-shell { min-height: 100vh; background: #000000; color: var(--text); }
+.site-topbar { background: #000000; left: 0; position: sticky; right: 0; top: 0; z-index: 10; }
+.site-header { align-items: baseline; display: flex; justify-content: space-between; margin: 0 auto; max-width: 90rem; padding: 1.4rem 2rem 1.1rem; }
+.site-name { color: var(--text); font-size: .95rem; font-weight: 700; letter-spacing: .04em; text-decoration: none; text-transform: uppercase; }
+.nav-label, .mobile-chapters span { color: var(--text); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+.rule, .article-rule { background: var(--line); height: .0625rem; width: 100%; }
+.site-layout { display: grid; grid-template-columns: 20rem minmax(0, 1fr); margin: 0 auto; max-width: 90rem; }
+.chapter-nav { align-self: start; border: .0625rem solid var(--line); border-radius: .5rem; margin: 1.5rem; padding: 1.15rem; position: sticky; top: 5.8rem; }
+.nav-label { border-bottom: .0625rem solid var(--line); margin: 0 0 2rem; padding-bottom: .65rem; }
+.chapter-nav nav { display: flex; flex-direction: column; max-height: 11rem; overflow-y: auto; padding-right: .55rem; scrollbar-color: var(--text) #000000; }
+.chapter-nav a, .chapter-footer a { color: var(--text); text-align: left; text-decoration: none; }
+.chapter-nav a { font-size: .86rem; line-height: 1.35; margin: 0 0 .62rem; }
+.chapter-pending { color: var(--text); font-size: .86rem; line-height: 1.35; margin: 0 0 .62rem; opacity: .6; }
+.chapter-nav a:hover, .chapter-nav a:focus-visible, .chapter-nav a.active { text-decoration: underline; text-underline-offset: .22em; }
+.story { margin: 0 auto; max-width: 47rem; padding: 3.7rem 2rem 5rem; width: 100%; }
+.story h1 { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; margin: 0; }
+.article-rule { margin: 1.45rem 0 2rem; }
+.story p, .story blockquote { font-size: 1.05rem; line-height: 1.78; margin: 0 0 1.45rem; }
+.story h2 { font-size: 1.24rem; font-weight: 700; line-height: 1.35; margin: 2.3rem 0 .85rem; }
+.story blockquote { border-left: .0625rem solid var(--line); margin-left: 0; padding-left: 1rem; }
+.story hr { background: var(--line); border: 0; height: .0625rem; margin: 2rem 0; }
+.story figure { margin: 0 0 1.65rem; }
+.story-image-trigger { background: none; border: 0; cursor: zoom-in; display: block; padding: 0; width: 100%; }
+.story-image-trigger:focus-visible { outline: .125rem solid var(--text); outline-offset: .3rem; }
+.story img { display: block; height: auto; max-width: 100%; }
+.story em { font-style: italic; }
+.chapter-footer { background: #000000; border-top: .0625rem solid var(--line); bottom: 0; display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; margin-top: 3rem; padding: 1.2rem 0 calc(1.2rem + env(safe-area-inset-bottom)); position: sticky; z-index: 10; }
+.chapter-footer a { font-size: .88rem; line-height: 1.4; }
+.chapter-footer a:last-child { text-align: right; }
+.chapter-footer a:hover, .chapter-footer a:focus-visible { text-decoration: underline; text-underline-offset: .22em; }
+.mobile-chapters { display: none; }
+.root-page { align-items: center; display: flex; justify-content: center; min-height: 100vh; }
+@media (max-width: 996px) {
+  .site-header { align-items: stretch; flex-direction: column; gap: .65rem; padding: 1.1rem 1.25rem .9rem; }
+  .site-name { flex: none; font-size: .78rem; }
+  .site-layout { display: block; }
+  .chapter-nav { display: none; }
+  .story { max-width: 100%; padding: 1.6rem 1.25rem 3rem; }
+  .mobile-chapters { align-items: center; display: flex; gap: .5rem; margin: 0; min-width: 0; width: 100%; }
+  .mobile-chapters span { white-space: nowrap; }
+  .mobile-chapters select { background: #000000; border: .0625rem solid var(--line); border-radius: 0; color: var(--text); flex: 1; font-size: .78rem; min-width: 0; padding: .55rem .6rem; }
+  .story p, .story blockquote { font-size: 1rem; line-height: 1.72; }
+}

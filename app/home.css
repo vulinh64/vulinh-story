@@ -1,0 +1,24 @@
+.home-page { min-height: 100svh; display: grid; align-items: center; padding: 3rem 1.5rem; }
+.home-content { width: 100%; max-width: 42rem; margin: auto; }
+.home-content h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.75rem, 8vw, 5.5rem); font-weight: 400; line-height: 1.08; letter-spacing: -.04em; margin: 0 0 3rem; }
+.story-list { border-top: 1px solid var(--line); }
+.story-card { border-bottom: 1px solid var(--line); padding: 1.5rem 0; }
+.story-card h2 { font-family: Georgia, 'Times New Roman', serif; font-size: 2rem; font-weight: 400; margin: 0; }
+.story-card h2 a { color: var(--text); text-decoration: none; }
+.story-card h2 a:hover, .story-card h2 a:focus-visible { color: white; }
+.story-card p, .story-description { line-height: 1.55; margin: .8rem 0 1.25rem; }
+.story-actions { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.story-actions a, .back-link { color: var(--text); text-decoration: none; }
+.story-actions a:hover, .story-actions a:focus-visible, .back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+.back-link { display: inline-block; margin-bottom: 2rem; }
+.home-options { border-top: 1px solid var(--line); }
+.home-options a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); color: var(--text); font-size: 1.25rem; text-decoration: none; }
+.home-options a:hover { color: white; }
+.home-options a:focus-visible, .gallery-page a:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
+.gallery-page { max-width: 80rem; min-height: 100svh; margin: auto; padding: 2rem 1.5rem; }
+.gallery-page a { color: var(--text); }
+.gallery-page h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 2.75rem; font-weight: 400; margin: 2rem 0; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; }
+.gallery-grid button { display: block; align-self: start; background: none; border: 0; padding: 0; cursor: zoom-in; }
+.gallery-grid button:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
+.gallery-grid img { display: block; width: 100%; height: auto; }
