@@ -5,13 +5,42 @@
 .nav-label, .mobile-chapters span { color: var(--text); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
 .rule, .article-rule { background: var(--line); height: .0625rem; width: 100%; }
 .site-layout { display: grid; grid-template-columns: 20rem minmax(0, 1fr); margin: 0 auto; max-width: 90rem; }
-.chapter-nav { align-self: start; border: .0625rem solid var(--line); border-radius: .5rem; margin: 1.5rem; padding: 1.15rem; position: sticky; top: 5.8rem; }
+/* The rail holds the list and its edge handle; it keeps the 20rem column so
+   the article never changes width. Inner width = 20rem - 2 × 1.5rem. */
+.chapter-rail { --rail-width: 17rem; align-self: start; margin: 1.5rem; position: sticky; top: 5.8rem; }
+.chapter-nav { border: .0625rem solid var(--line); border-radius: .5rem; padding: 1.15rem; }
 .nav-label { border-bottom: .0625rem solid var(--line); margin: 0 0 2rem; padding-bottom: .65rem; }
 .chapter-nav nav { display: flex; flex-direction: column; max-height: 11rem; overflow-y: auto; padding-right: .55rem; scrollbar-color: var(--text) #000000; }
 .chapter-nav a, .chapter-footer a { color: var(--text); text-align: left; text-decoration: none; }
 .chapter-nav a { font-size: .86rem; line-height: 1.35; margin: 0 0 .62rem; }
 .chapter-pending { color: var(--text); font-size: .86rem; line-height: 1.35; margin: 0 0 .62rem; opacity: .6; }
 .chapter-nav a:hover, .chapter-nav a:focus-visible, .chapter-nav a.active { text-decoration: underline; text-underline-offset: .22em; }
+/* Edge handle: a wide invisible hit area centred on the list's right border.
+   Its hairline and chevron tab appear while the rail is hovered or focused. */
+.chapter-nav-toggle { background: none; border: 0; bottom: .5rem; color: var(--text); cursor: pointer; padding: 0; position: absolute; right: -.5rem; top: .5rem; width: 1rem; }
+.chapter-nav-toggle::before { background: var(--text); border-radius: 1rem; bottom: 0; content: ''; left: calc(50% - .0625rem); opacity: 0; position: absolute; top: 0; width: .125rem; }
+.chapter-nav-toggle span { align-items: center; background: #000000; border: .0625rem solid var(--line); border-radius: 1rem; display: flex; height: 2.4rem; justify-content: center; left: 50%; opacity: 0; position: absolute; top: 50%; transform: translate(-50%, -50%); width: 1.1rem; }
+.chapter-nav-toggle svg { height: .8rem; width: .8rem; }
+.chapter-rail:hover .chapter-nav-toggle span, .chapter-nav-toggle:focus-visible span { opacity: 1; }
+.chapter-nav-toggle:hover::before, .chapter-nav-toggle:focus-visible::before { opacity: .45; }
+.chapter-nav-toggle:hover span, .chapter-nav-toggle:focus-visible span { border-color: var(--text); }
+.chapter-nav-toggle:focus-visible { outline: none; }
+/* Hidden (<html data-chapter-nav="hidden">): the list fades, the handle slides to the rail's left edge and stays
+   visible as a faint line with its tab; the article shifts by half the 20rem
+   column so it sits centred. */
+[data-chapter-nav='hidden'] .chapter-nav { opacity: 0; visibility: hidden; }
+[data-chapter-nav='hidden'] .chapter-nav-toggle { transform: translateX(calc(-1 * var(--rail-width))); }
+[data-chapter-nav='hidden'] .chapter-nav-toggle::before { background: var(--line); opacity: 1; }
+[data-chapter-nav='hidden'] .chapter-nav-toggle:hover::before, [data-chapter-nav='hidden'] .chapter-nav-toggle:focus-visible::before { background: var(--text); opacity: .45; }
+[data-chapter-nav='hidden'] .chapter-nav-toggle span { opacity: 1; }
+[data-chapter-nav='hidden'] .chapter-nav-toggle svg { transform: rotate(180deg); }
+@media (hover: none) { .chapter-nav-toggle span { opacity: 1; } }
+[data-chapter-nav='hidden'] .story { transform: translateX(-10rem); }
+.chapter-nav-toggle::before, .chapter-nav-toggle span { transition: opacity .2s ease, border-color .2s ease, background .2s ease; }
+.chapter-nav { transition: opacity .3s ease, visibility .3s; }
+.chapter-nav-toggle { transition: transform .3s ease; }
+.chapter-nav-toggle svg { transition: transform .3s ease; }
+.story { transition: transform .3s ease; }
 .story { margin: 0 auto; max-width: 47rem; padding: 3.7rem 2rem 5rem; width: 100%; }
 .story h1 { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; margin: 0; }
 .article-rule { margin: 1.45rem 0 2rem; }
@@ -34,7 +63,8 @@
   .site-header { align-items: stretch; flex-direction: column; gap: .65rem; padding: 1.1rem 1.25rem .9rem; }
   .site-name { flex: none; font-size: .78rem; }
   .site-layout { display: block; }
-  .chapter-nav { display: none; }
+  .chapter-rail { display: none; }
+  [data-chapter-nav='hidden'] .story { transform: none; }
   .story { max-width: 100%; padding: 1.6rem 1.25rem 3rem; }
   .mobile-chapters { align-items: center; display: flex; gap: .5rem; margin: 0; min-width: 0; width: 100%; }
   .mobile-chapters span { white-space: nowrap; }

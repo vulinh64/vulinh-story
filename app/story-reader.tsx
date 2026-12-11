@@ -1,6 +1,7 @@
 'use client';
 
-import { useState } from 'react';
+import { ChevronLeft } from 'lucide-react';
+import { useState, useSyncExternalStore } from 'react';
 import ImageViewer, { type ViewerImage } from './image-viewer';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
@@ -15,7 +16,34 @@ function inlineText(value: string) {
   );
 }
 
-const markdownImage = /^!\[([^\]]*)\]\(([^)]+)\)$/;
+// The chapter list's hidden state lives on <html data-chapter-nav>, which an
+// inline script in app/layout.tsx sets from localStorage before first paint.
+// The CSS reads that attribute, so pages never flash the list open.
+const navHiddenKey = 'story-reader:chapter-nav-hidden';
+const navChangeEvent = 'chapter-nav-change';
+
+function isNavHidden() {
+  return document.documentElement.dataset.chapterNav === 'hidden';
+}
+
+function subscribeNav(onChange: () => void) {
+  window.addEventListener(navChangeEvent, onChange);
+  return () => window.removeEventListener(navChangeEvent, onChange);
+}
+
+function toggleNav() {
+  const hidden = !isNavHidden();
+  if (hidden) document.documentElement.dataset.chapterNav = 'hidden';
+  else delete document.documentElement.dataset.chapterNav;
+  try {
+    window.localStorage.setItem(navHiddenKey, String(hidden));
+  } catch {
+    // Storage can be unavailable (private mode); the toggle still works.
+  }
+  window.dispatchEvent(new Event(navChangeEvent));
+}
+
+const markdownImage = /^!\[([^\]]*)]\(([^)]+)\)$/;
 
 // An image line is a block in the reader even when an author did not leave a
 // blank line around it. Markdown previews render that line as an image; doing
@@ -101,6 +129,7 @@ export default function StoryReader({
 }) {
   const { chapters } = story;
   const [viewerImage, setViewerImage] = useState<ViewerImage | null>(null);
+  const navHidden = useSyncExternalStore(subscribeNav, isNavHidden, () => false);
   const activeIndex = Math.max(0, chapters.findIndex((chapter) => chapter.slug === activeSlug));
   const activeChapter = chapters[activeIndex];
 
@@ -128,22 +157,40 @@ export default function StoryReader({
         <div className="rule" />
       </div>
 
-      <main id="top" className="site-layout">
-        <aside className="chapter-nav" aria-label="Chapters">
-          <p className="nav-label">Chapters</p>
-          <nav>
-            {chapters.map((chapter) => (
-              <a
-                className={chapter.slug === activeSlug ? 'active' : undefined}
-                href={storyPath(story.slug, chapter.slug)}
-                key={chapter.slug}
-              >
-                {chapter.title}
-              </a>
-            ))}
-            {!story.completed && <span className="chapter-pending">(to be continued)</span>}
-          </nav>
-        </aside>
+      <main
+        id="top"
+        className="site-layout"
+      >
+        <div className="chapter-rail">
+          <aside id="chapter-nav" className="chapter-nav" aria-label="Chapters" inert={navHidden}>
+            <p className="nav-label">Chapters</p>
+            <nav>
+              {chapters.map((chapter) => (
+                <a
+                  className={chapter.slug === activeSlug ? 'active' : undefined}
+                  href={storyPath(story.slug, chapter.slug)}
+                  key={chapter.slug}
+                >
+                  {chapter.title}
+                </a>
+              ))}
+              {!story.completed && <span className="chapter-pending">(to be continued)</span>}
+            </nav>
+          </aside>
+          <button
+            aria-controls="chapter-nav"
+            aria-expanded={!navHidden}
+            aria-label={navHidden ? 'Show chapters' : 'Hide chapters'}
+            className="chapter-nav-toggle"
+            title={navHidden ? 'Show chapters' : 'Hide chapters'}
+            type="button"
+            onClick={toggleNav}
+          >
+            <span>
+              <ChevronLeft aria-hidden="true" />
+            </span>
+          </button>
+        </div>
 
         <article className="story">
           <h1>{activeChapter.title}</h1>
