@@ -1,4 +1,8 @@
-.image-dialog { position: fixed; inset: auto !important; top: 10dvh !important; left: 10vw !important; translate: 0 0 !important; transform: translate(0, 0) !important; align-items: center; background: #000; border: 1px solid var(--line); border-radius: .5rem; display: flex; height: 80dvh; justify-content: center; max-height: 80dvh; max-width: 80vw; overflow: hidden; padding: 0; width: 80vw; }
+.image-dialog { position: fixed; inset: 10dvh auto auto 10vw; align-items: center; background: #000; border: 1px solid var(--line); border-radius: .5rem; color: var(--text); height: 80dvh; justify-content: center; margin: 0; max-height: 80dvh; max-width: 80vw; overflow: hidden; padding: 0; width: 80vw; }
+.image-dialog[open] { display: flex; animation: image-dialog-in .1s ease-out; }
+.image-dialog::backdrop { background: rgb(0 0 0 / .1); backdrop-filter: blur(4px); }
+html:has(.image-dialog[open]) { overflow: hidden; }
+@keyframes image-dialog-in { from { opacity: 0; scale: .95; } }
 .image-dialog > img, .image-dialog-image > img { display: block; height: 100%; min-height: 0; object-fit: contain; width: 100%; }
 .image-dialog-image { background: none; border: 0; display: block; height: 100%; min-height: 0; padding: 0; width: 100%; }
 .image-dialog-image:focus-visible { outline: 2px solid white; outline-offset: -2px; }
@@ -12,5 +16,5 @@
 .image-dialog-nav:focus-visible { outline: 2px solid white; outline-offset: 2px; }
 @media (max-width: 996px) {
   .image-dialog[data-mobile-controls-visible="false"] .image-dialog-nav { visibility: hidden; pointer-events: none; }
-  .image-dialog { top: 0 !important; left: 0 !important; inset: 0 !important; translate: 0 0 !important; transform: translate(0, 0) !important; border-radius: 0; height: 100dvh; max-height: 100dvh; max-width: 100vw; width: 100vw; }
+  .image-dialog { inset: 0; border-radius: 0; height: 100dvh; max-height: 100dvh; max-width: 100vw; width: 100vw; }
 }

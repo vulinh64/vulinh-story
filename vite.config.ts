@@ -1,4 +1,3 @@
-import tailwindcss from '@tailwindcss/postcss';
 import vinext from 'vinext';
 import { defineConfig, type Plugin } from 'vite';
 
@@ -18,7 +17,6 @@ const chapterMarkdown: Plugin = {
 
 export default defineConfig(() => {
   return {
-    css: { postcss: { plugins: [tailwindcss()] } },
     server: {
       watch: {
         ...(isCodexSeatbeltSandbox

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Literata } from 'next/font/google';
 import './globals.css';
 
 // Runs before the page is painted, so a reader who hid the chapter list sees
@@ -7,14 +7,12 @@ import './globals.css';
 // app/story-reader.tsx.
 const chapterNavScript = `try{if(localStorage.getItem('story-reader:chapter-nav-hidden')==='true')document.documentElement.dataset.chapterNav='hidden'}catch(e){}`;
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
+// Downloaded at build time and served from this site.
+const literata = Literata({
+  variable: '--font-literata',
   subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
+  style: ['normal', 'italic'],
+  axes: ['opsz'],
 });
 
 export const metadata: Metadata = {
@@ -28,10 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+    <html lang="en" className={literata.variable} suppressHydrationWarning>
+      <body>
         <script dangerouslySetInnerHTML={{ __html: chapterNavScript }} />
         {children}
       </body>

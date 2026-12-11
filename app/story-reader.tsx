@@ -1,8 +1,6 @@
-'use client';
-
-import { ChevronLeft } from 'lucide-react';
-import { useState, useSyncExternalStore } from 'react';
-import ImageViewer, { type ViewerImage } from './image-viewer';
+// Rendered on the server only: each chapter page ships its own text, not the
+// whole story. The interactive parts live in ./reader-controls.
+import { ChapterImages, ChapterRail, ChapterSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
 
@@ -14,33 +12,6 @@ function inlineText(value: string) {
       part
     ),
   );
-}
-
-// The chapter list's hidden state lives on <html data-chapter-nav>, which an
-// inline script in app/layout.tsx sets from localStorage before first paint.
-// The CSS reads that attribute, so pages never flash the list open.
-const navHiddenKey = 'story-reader:chapter-nav-hidden';
-const navChangeEvent = 'chapter-nav-change';
-
-function isNavHidden() {
-  return document.documentElement.dataset.chapterNav === 'hidden';
-}
-
-function subscribeNav(onChange: () => void) {
-  window.addEventListener(navChangeEvent, onChange);
-  return () => window.removeEventListener(navChangeEvent, onChange);
-}
-
-function toggleNav() {
-  const hidden = !isNavHidden();
-  if (hidden) document.documentElement.dataset.chapterNav = 'hidden';
-  else delete document.documentElement.dataset.chapterNav;
-  try {
-    window.localStorage.setItem(navHiddenKey, String(hidden));
-  } catch {
-    // Storage can be unavailable (private mode); the toggle still works.
-  }
-  window.dispatchEvent(new Event(navChangeEvent));
 }
 
 const markdownImage = /^!\[([^\]]*)]\(([^)]+)\)$/;
@@ -68,15 +39,7 @@ function markdownBlocks(body: string) {
   });
 }
 
-function StoryBody({
-  body,
-  storySlug,
-  onImageSelect,
-}: {
-  body: string;
-  storySlug: string;
-  onImageSelect: (image: ViewerImage) => void;
-}) {
+function StoryBody({ body, storySlug }: { body: string; storySlug: string }) {
   return (
     <>
       {markdownBlocks(body).map((block, index) => {
@@ -91,11 +54,7 @@ function StoryBody({
           if (!imageSrc) return <p key={index}>{text}</p>;
           return (
             <figure key={index}>
-              <button
-                className="story-image-trigger"
-                type="button"
-                onClick={() => onImageSelect({ alt: image[1], src: imageSrc })}
-              >
+              <button className="story-image-trigger" type="button">
                 <img alt={image[1]} src={imageSrc} />
               </button>
             </figure>
@@ -128,8 +87,7 @@ export default function StoryReader({
   activeSlug: string;
 }) {
   const { chapters } = story;
-  const [viewerImage, setViewerImage] = useState<ViewerImage | null>(null);
-  const navHidden = useSyncExternalStore(subscribeNav, isNavHidden, () => false);
+  const chapterLinks = chapters.map(({ slug, title }) => ({ slug, title, href: storyPath(story.slug, slug) }));
   const activeIndex = Math.max(0, chapters.findIndex((chapter) => chapter.slug === activeSlug));
   const activeChapter = chapters[activeIndex];
 
@@ -140,19 +98,7 @@ export default function StoryReader({
           <a className="site-name" href={storyHomePath(story.slug)}>
             {story.title}
           </a>
-          <label className="mobile-chapters">
-            <span>Chapter</span>
-            <select
-              value={activeSlug}
-              onChange={(event) => {
-                window.location.href = storyPath(story.slug, event.target.value);
-              }}
-            >
-              {chapters.map((chapter) => (
-                <option key={chapter.slug} value={chapter.slug}>{chapter.title}</option>
-              ))}
-            </select>
-          </label>
+          <ChapterSelect chapters={chapterLinks} activeSlug={activeSlug} />
         </header>
         <div className="rule" />
       </div>
@@ -161,41 +107,14 @@ export default function StoryReader({
         id="top"
         className="site-layout"
       >
-        <div className="chapter-rail">
-          <aside id="chapter-nav" className="chapter-nav" aria-label="Chapters" inert={navHidden}>
-            <p className="nav-label">Chapters</p>
-            <nav>
-              {chapters.map((chapter) => (
-                <a
-                  className={chapter.slug === activeSlug ? 'active' : undefined}
-                  href={storyPath(story.slug, chapter.slug)}
-                  key={chapter.slug}
-                >
-                  {chapter.title}
-                </a>
-              ))}
-              {!story.completed && <span className="chapter-pending">(to be continued)</span>}
-            </nav>
-          </aside>
-          <button
-            aria-controls="chapter-nav"
-            aria-expanded={!navHidden}
-            aria-label={navHidden ? 'Show chapters' : 'Hide chapters'}
-            className="chapter-nav-toggle"
-            title={navHidden ? 'Show chapters' : 'Hide chapters'}
-            type="button"
-            onClick={toggleNav}
-          >
-            <span>
-              <ChevronLeft aria-hidden="true" />
-            </span>
-          </button>
-        </div>
+        <ChapterRail chapters={chapterLinks} activeSlug={activeSlug} completed={story.completed} />
 
         <article className="story">
           <h1>{activeChapter.title}</h1>
           <div className="article-rule" />
-          <StoryBody body={activeChapter.body} storySlug={story.slug} onImageSelect={setViewerImage} />
+          <ChapterImages>
+            <StoryBody body={activeChapter.body} storySlug={story.slug} />
+          </ChapterImages>
 
           <footer className="chapter-footer">
             {activeIndex > 0 ? (
@@ -211,8 +130,6 @@ export default function StoryReader({
           </footer>
         </article>
       </main>
-
-      <ImageViewer image={viewerImage} onClose={() => setViewerImage(null)} />
     </div>
   );
 }

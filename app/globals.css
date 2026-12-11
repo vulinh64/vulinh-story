@@ -1,30 +1,74 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
-@import 'shadcn/tailwind.css';
-
-@import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap');
-
-:root {
-  background: #181818;
-  font-family: Literata, Arial, Helvetica, sans-serif;
-  --line: #3d3d3d;
-  --text: #c8c8c8;
-  font-size: 1.4rem;
-}
-
-* {
+/* The few reset rules the site relies on (taken from Tailwind's preflight). */
+*,
+::before,
+::after,
+::backdrop {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
 }
 
-html,
-body {
-  margin: 0;
-  min-width: 320px;
-  background: #000000;
-  color: var(--text);
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+img,
+svg {
+  display: block;
+  vertical-align: middle;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 button,
 select {
   font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+
+/* Site styles */
+:root {
+  background: #181818;
+  font-family: var(--font-literata), Arial, Helvetica, sans-serif;
+  --line: #3d3d3d;
+  --text: #c8c8c8;
+  font-size: 1.4rem;
+}
+
+html,
+body {
+  min-width: 320px;
+  background: #000000;
+  color: var(--text);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
