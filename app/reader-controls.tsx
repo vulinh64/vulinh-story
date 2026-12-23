@@ -37,48 +37,77 @@ function toggleNav() {
   window.dispatchEvent(new Event(navChangeEvent));
 }
 
-// The article width works the same way, through <html data-story-width>. Each
-// size other than 100 has a matching rule in reader.css.
-const storyWidths = ['50', '75', '100', '125', '150'];
-const defaultStoryWidth = '100';
-const storyWidthKey = 'story-reader:story-width';
-const storyWidthChangeEvent = 'story-width-change';
+// The reader's size settings work the same way, each through its own <html>
+// data attribute (e.g. data-story-width). Each size other than 100 has a
+// matching rule in reader.css; the inline scripts in app/layout.tsx and
+// app/story-reader.tsx apply the saved size before first paint.
+type ReaderSetting = {
+  label: string;
+  className: string;
+  /** Key in document.documentElement.dataset. */
+  attribute: 'storyWidth' | 'storyFontSize';
+  storageKey: string;
+  sizes: string[];
+};
 
-function getStoryWidth() {
-  const width = document.documentElement.dataset.storyWidth;
-  return width && storyWidths.includes(width) ? width : defaultStoryWidth;
-}
+const defaultSize = '100';
 
-function subscribeStoryWidth(onChange: () => void) {
-  window.addEventListener(storyWidthChangeEvent, onChange);
-  return () => window.removeEventListener(storyWidthChangeEvent, onChange);
-}
+function createSizeSelect({ label, className, attribute, storageKey, sizes }: ReaderSetting) {
+  const changeEvent = `${storageKey}:change`;
 
-function setStoryWidth(width: string) {
-  document.documentElement.dataset.storyWidth = width;
-  try {
-    window.localStorage.setItem(storyWidthKey, width);
-  } catch {
-    // Storage can be unavailable (private mode); the setting still applies.
-  }
-  window.dispatchEvent(new Event(storyWidthChangeEvent));
+  const get = () => {
+    const size = document.documentElement.dataset[attribute];
+    return size && sizes.includes(size) ? size : defaultSize;
+  };
+
+  const subscribe = (onChange: () => void) => {
+    window.addEventListener(changeEvent, onChange);
+    return () => window.removeEventListener(changeEvent, onChange);
+  };
+
+  const set = (size: string) => {
+    document.documentElement.dataset[attribute] = size;
+    try {
+      window.localStorage.setItem(storageKey, size);
+    } catch {
+      // Storage can be unavailable (private mode); the setting still applies.
+    }
+    window.dispatchEvent(new Event(changeEvent));
+  };
+
+  return function SizeSelect() {
+    const size = useSyncExternalStore(subscribe, get, () => defaultSize);
+
+    return (
+      <label className={`size-select ${className}`}>
+        <span>{label}</span>
+        <select value={size} data-setting={attribute} onChange={(event) => set(event.target.value)}>
+          {sizes.map((option) => (
+            <option key={option} value={option}>{option}%</option>
+          ))}
+        </select>
+      </label>
+    );
+  };
 }
 
 // Desktop only: reader.css hides it on small screens and ignores the setting.
-export function StoryWidthSelect() {
-  const width = useSyncExternalStore(subscribeStoryWidth, getStoryWidth, () => defaultStoryWidth);
+export const StoryWidthSelect = createSizeSelect({
+  label: 'Width',
+  className: 'story-width',
+  attribute: 'storyWidth',
+  storageKey: 'story-reader:story-width',
+  sizes: ['50', '75', '100', '125', '150'],
+});
 
-  return (
-    <label className="story-width">
-      <span>Width</span>
-      <select value={width} onChange={(event) => setStoryWidth(event.target.value)}>
-        {storyWidths.map((size) => (
-          <option key={size} value={size}>{size}%</option>
-        ))}
-      </select>
-    </label>
-  );
-}
+// Shown on every screen size.
+export const StoryFontSizeSelect = createSizeSelect({
+  label: 'Text',
+  className: 'story-font-size',
+  attribute: 'storyFontSize',
+  storageKey: 'story-reader:story-font-size',
+  sizes: ['50', '75', '100', '125'],
+});
 
 export function ChapterSelect({ chapters, activeSlug }: { chapters: ChapterLink[]; activeSlug: string }) {
   return (

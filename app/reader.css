@@ -28,7 +28,7 @@
 
 .nav-label,
 .mobile-chapters span,
-.story-width span {
+.size-select span {
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -204,6 +204,19 @@
   --story-scale: 1.5;
 }
 
+/* Reader's choice of text size (<html data-story-font-size>), on every screen. */
+[data-story-font-size='50'] {
+  --font-scale: 0.5;
+}
+
+[data-story-font-size='75'] {
+  --font-scale: 0.75;
+}
+
+[data-story-font-size='125'] {
+  --font-scale: 1.25;
+}
+
 /* Hidden (<html data-chapter-nav="hidden">): the list fades, the handle slides to the rail's left edge and stays
    visible as a faint line with its tab; the article shifts by half the 20rem
    column so it sits centred. */
@@ -240,7 +253,7 @@
 }
 
 .story h1 {
-  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-size: calc(clamp(1.65rem, 3vw, 2.35rem) * var(--font-scale, 1));
   font-weight: 400;
   letter-spacing: -0.025em;
   line-height: 1.15;
@@ -252,16 +265,16 @@
 
 .story p,
 .story blockquote {
-  font-size: 1.05rem;
+  font-size: calc(1.05rem * var(--font-scale, 1));
   line-height: 1.78;
-  margin-bottom: 1.45rem;
+  margin-bottom: calc(1.45rem * var(--font-scale, 1));
 }
 
 .story h2 {
-  font-size: 1.24rem;
+  font-size: calc(1.24rem * var(--font-scale, 1));
   font-weight: 700;
   line-height: 1.35;
-  margin: 2.3rem 0 0.85rem;
+  margin: calc(2.3rem * var(--font-scale, 1)) 0 calc(0.85rem * var(--font-scale, 1));
 }
 
 .story blockquote {
@@ -329,13 +342,19 @@
   display: none;
 }
 
-.story-width {
+.reader-settings {
+  align-items: baseline;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.size-select {
   align-items: baseline;
   display: flex;
   gap: 0.5rem;
 }
 
-.story-width select {
+.size-select select {
   background: #000;
   border: 0.0625rem solid var(--line);
   cursor: pointer;
@@ -343,7 +362,7 @@
   padding: 0.2rem 0.4rem;
 }
 
-.story-width select:focus-visible {
+.size-select select:focus-visible {
   outline: 0.125rem solid var(--text);
   outline-offset: 0.15rem;
 }
@@ -363,16 +382,32 @@
 }
 
 @media (max-width: 996px) {
+  /* Story name and text size share the first row; the chapter select gets the
+     whole second row. */
   .site-header {
-    align-items: stretch;
-    flex-direction: column;
-    gap: 0.65rem;
+    align-items: center;
+    display: grid;
+    gap: 0.65rem 1rem;
+    grid-template-areas:
+      'name font-size'
+      'chapters chapters';
+    grid-template-columns: 1fr auto;
     padding: 1.1rem 1.25rem 0.9rem;
   }
 
+  .reader-settings {
+    display: contents;
+  }
+
   .site-name {
-    flex: none;
     font-size: 0.78rem;
+    grid-area: name;
+    min-width: 0;
+  }
+
+  .story-font-size {
+    align-items: center;
+    grid-area: font-size;
   }
 
   .site-layout {
@@ -397,8 +432,8 @@
     align-items: center;
     display: flex;
     gap: 0.5rem;
+    grid-area: chapters;
     min-width: 0;
-    width: 100%;
   }
 
   .mobile-chapters span {
@@ -416,7 +451,7 @@
 
   .story p,
   .story blockquote {
-    font-size: 1rem;
+    font-size: calc(1rem * var(--font-scale, 1));
     line-height: 1.72;
   }
 }

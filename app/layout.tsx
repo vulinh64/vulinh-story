@@ -3,9 +3,9 @@ import { Literata } from 'next/font/google';
 import './globals.css';
 
 // Runs before the page is painted, so a reader who hid the chapter list or
-// changed the article width sees every chapter page already set that way. Keep
+// changed the article width or text size sees every chapter page already set that way. Keep
 // the keys in step with app/reader-controls.tsx.
-const readerSettingsScript = `try{if(localStorage.getItem('story-reader:chapter-nav-hidden')==='true')document.documentElement.dataset.chapterNav='hidden';var w=localStorage.getItem('story-reader:story-width');if(w)document.documentElement.dataset.storyWidth=w}catch(e){}`;
+const readerSettingsScript = `try{if(localStorage.getItem('story-reader:chapter-nav-hidden')==='true')document.documentElement.dataset.chapterNav='hidden';var w=localStorage.getItem('story-reader:story-width');if(w)document.documentElement.dataset.storyWidth=w;var f=localStorage.getItem('story-reader:story-font-size');if(f)document.documentElement.dataset.storyFontSize=f}catch(e){}`;
 
 // Downloaded at build time and served from this site.
 const literata = Literata({

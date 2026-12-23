@@ -1,13 +1,14 @@
 // Rendered on the server only: each chapter page ships its own text, not the
 // whole story. The interactive parts live in ./reader-controls.
-import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, StoryWidthSelect } from './reader-controls';
+import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, StoryFontSizeSelect, StoryWidthSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
 
-// The server can't know the reader's saved width, so it renders the select at
-// 100%. This runs as the page is parsed and shows the saved size (put on <html>
-// by app/layout.tsx) before first paint, rather than once React has loaded.
-const storyWidthScript = `{const w=document.documentElement.dataset.storyWidth,o=w&&[...document.querySelectorAll('.story-width option')].find(o=>o.value===w);if(o)o.selected=true}`;
+// The server can't know the reader's saved sizes, so it renders each size
+// select at 100%. This runs as the page is parsed and shows the saved sizes
+// (put on <html> by app/layout.tsx) before first paint, rather than once React
+// has loaded.
+const readerSettingsScript = `for(const s of document.querySelectorAll('select[data-setting]')){const v=document.documentElement.dataset[s.dataset.setting],o=v&&[...s.options].find(o=>o.value===v);if(o)o.selected=true}`;
 
 function inlineText(value: string) {
   return value.split(/(\*[^*]+\*)/g).map((part, index) =>
@@ -103,9 +104,12 @@ export default function StoryReader({
           <a className="site-name" href={storyHomePath(story.slug)}>
             {story.title}
           </a>
-          <ChapterSelect chapters={chapterLinks} activeSlug={activeSlug} />
-          <StoryWidthSelect />
-          <script dangerouslySetInnerHTML={{ __html: storyWidthScript }} />
+          <div className="reader-settings">
+            <ChapterSelect chapters={chapterLinks} activeSlug={activeSlug} />
+            <StoryWidthSelect />
+            <StoryFontSizeSelect />
+          </div>
+          <script dangerouslySetInnerHTML={{ __html: readerSettingsScript }} />
         </header>
         <div className="rule" />
       </div>
