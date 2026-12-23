@@ -5,7 +5,7 @@
 // story-data holds the text of every chapter.
 
 import { ChevronLeft } from 'lucide-react';
-import { useState, useSyncExternalStore, type ReactNode } from 'react';
+import { useEffect, useState, useSyncExternalStore, type ReactNode } from 'react';
 import ImageViewer, { type ViewerImage } from './image-viewer';
 
 export type ChapterLink = { slug: string; title: string; href: string };
@@ -157,5 +157,54 @@ export function ChapterImages({ children }: { children: ReactNode }) {
       {children}
       <ImageViewer image={image} onClose={() => setImage(null)} />
     </div>
+  );
+}
+
+// The sticky prev/next footer stays out of the way while reading: it slides in
+// when the reader scrolls up (swipes down on touch screens), slides out when
+// they scroll down again, and always shows at the end of the chapter, where it
+// sits in its own place below the text.
+const scrollSlack = 8;
+
+export function ChapterFooter({ children }: { children: ReactNode }) {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    let lastY = Math.max(0, window.scrollY);
+    let frame = 0;
+
+    const update = () => {
+      frame = 0;
+      // iOS rubber-band scrolling reports values past either end; clamp them.
+      const maxY = document.documentElement.scrollHeight - window.innerHeight;
+      const y = Math.min(Math.max(0, window.scrollY), Math.max(0, maxY));
+      const atEnd = y >= maxY - 2;
+
+      if (atEnd) setVisible(true);
+      else if (y < lastY - scrollSlack) setVisible(true);
+      else if (y > lastY + scrollSlack) setVisible(false);
+      else return; // Too small a move to count; keep measuring from lastY.
+
+      lastY = y;
+    };
+
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  return (
+    <footer className="chapter-footer" data-visible={visible || undefined}>
+      {children}
+    </footer>
   );
 }

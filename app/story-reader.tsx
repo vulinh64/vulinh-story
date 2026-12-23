@@ -1,6 +1,6 @@
 // Rendered on the server only: each chapter page ships its own text, not the
 // whole story. The interactive parts live in ./reader-controls.
-import { ChapterImages, ChapterRail, ChapterSelect, StoryWidthSelect } from './reader-controls';
+import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, StoryWidthSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
 
@@ -123,7 +123,7 @@ export default function StoryReader({
             <StoryBody body={activeChapter.body} storySlug={story.slug} />
           </ChapterImages>
 
-          <footer className="chapter-footer">
+          <ChapterFooter>
             {activeIndex > 0 ? (
               <a href={storyPath(story.slug, chapters[activeIndex - 1].slug)}>
                 ← {chapters[activeIndex - 1].title}
@@ -134,7 +134,7 @@ export default function StoryReader({
                 {chapters[activeIndex + 1].title} →
               </a>
             )}
-          </footer>
+          </ChapterFooter>
         </article>
       </main>
     </div>
