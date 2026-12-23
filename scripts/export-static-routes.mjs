@@ -6,7 +6,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const routes = ['/stories.json'];
+const routes = ['/stories.json', '/sitemap.xml'];
 
 const { default: handleRequest } = await import(
   pathToFileURL(resolve('dist/server/index.js')).href
