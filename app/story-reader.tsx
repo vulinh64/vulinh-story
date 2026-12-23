@@ -1,8 +1,13 @@
 // Rendered on the server only: each chapter page ships its own text, not the
 // whole story. The interactive parts live in ./reader-controls.
-import { ChapterImages, ChapterRail, ChapterSelect } from './reader-controls';
+import { ChapterImages, ChapterRail, ChapterSelect, StoryWidthSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
+
+// The server can't know the reader's saved width, so it renders the select at
+// 100%. This runs as the page is parsed and shows the saved size (put on <html>
+// by app/layout.tsx) before first paint, rather than once React has loaded.
+const storyWidthScript = `{const w=document.documentElement.dataset.storyWidth,o=w&&[...document.querySelectorAll('.story-width option')].find(o=>o.value===w);if(o)o.selected=true}`;
 
 function inlineText(value: string) {
   return value.split(/(\*[^*]+\*)/g).map((part, index) =>
@@ -99,6 +104,8 @@ export default function StoryReader({
             {story.title}
           </a>
           <ChapterSelect chapters={chapterLinks} activeSlug={activeSlug} />
+          <StoryWidthSelect />
+          <script dangerouslySetInnerHTML={{ __html: storyWidthScript }} />
         </header>
         <div className="rule" />
       </div>

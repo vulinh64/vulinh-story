@@ -37,6 +37,49 @@ function toggleNav() {
   window.dispatchEvent(new Event(navChangeEvent));
 }
 
+// The article width works the same way, through <html data-story-width>. Each
+// size other than 100 has a matching rule in reader.css.
+const storyWidths = ['50', '75', '100', '125', '150'];
+const defaultStoryWidth = '100';
+const storyWidthKey = 'story-reader:story-width';
+const storyWidthChangeEvent = 'story-width-change';
+
+function getStoryWidth() {
+  const width = document.documentElement.dataset.storyWidth;
+  return width && storyWidths.includes(width) ? width : defaultStoryWidth;
+}
+
+function subscribeStoryWidth(onChange: () => void) {
+  window.addEventListener(storyWidthChangeEvent, onChange);
+  return () => window.removeEventListener(storyWidthChangeEvent, onChange);
+}
+
+function setStoryWidth(width: string) {
+  document.documentElement.dataset.storyWidth = width;
+  try {
+    window.localStorage.setItem(storyWidthKey, width);
+  } catch {
+    // Storage can be unavailable (private mode); the setting still applies.
+  }
+  window.dispatchEvent(new Event(storyWidthChangeEvent));
+}
+
+// Desktop only: reader.css hides it on small screens and ignores the setting.
+export function StoryWidthSelect() {
+  const width = useSyncExternalStore(subscribeStoryWidth, getStoryWidth, () => defaultStoryWidth);
+
+  return (
+    <label className="story-width">
+      <span>Width</span>
+      <select value={width} onChange={(event) => setStoryWidth(event.target.value)}>
+        {storyWidths.map((size) => (
+          <option key={size} value={size}>{size}%</option>
+        ))}
+      </select>
+    </label>
+  );
+}
+
 export function ChapterSelect({ chapters, activeSlug }: { chapters: ChapterLink[]; activeSlug: string }) {
   return (
     <label className="mobile-chapters">

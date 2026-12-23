@@ -2,10 +2,10 @@ import type { Metadata } from 'next';
 import { Literata } from 'next/font/google';
 import './globals.css';
 
-// Runs before the page is painted, so a reader who hid the chapter list sees
-// every chapter page with it already hidden. Keep the key in step with
-// app/story-reader.tsx.
-const chapterNavScript = `try{if(localStorage.getItem('story-reader:chapter-nav-hidden')==='true')document.documentElement.dataset.chapterNav='hidden'}catch(e){}`;
+// Runs before the page is painted, so a reader who hid the chapter list or
+// changed the article width sees every chapter page already set that way. Keep
+// the keys in step with app/reader-controls.tsx.
+const readerSettingsScript = `try{if(localStorage.getItem('story-reader:chapter-nav-hidden')==='true')document.documentElement.dataset.chapterNav='hidden';var w=localStorage.getItem('story-reader:story-width');if(w)document.documentElement.dataset.storyWidth=w}catch(e){}`;
 
 // Downloaded at build time and served from this site.
 const literata = Literata({
@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={literata.variable} suppressHydrationWarning>
       <body>
-        <script dangerouslySetInnerHTML={{ __html: chapterNavScript }} />
+        <script dangerouslySetInnerHTML={{ __html: readerSettingsScript }} />
         {children}
       </body>
     </html>

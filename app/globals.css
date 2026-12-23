@@ -29,7 +29,6 @@ a {
 img,
 svg {
   display: block;
-  vertical-align: middle;
 }
 
 img {
@@ -46,12 +45,6 @@ select {
   border-radius: 0;
 }
 
-hr {
-  height: 0;
-  color: inherit;
-  border-top-width: 1px;
-}
-
 /* Site styles */
 :root {
   background: #181818;
@@ -64,11 +57,11 @@ hr {
 html,
 body {
   min-width: 320px;
-  background: #000000;
   color: var(--text);
 }
 
 body {
+  background: #000;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
