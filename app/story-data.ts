@@ -108,3 +108,18 @@ export function getImageCategories(storySlug: string): ImageCategory[] {
 export function getImageCategory(storySlug: string, categorySlug: string) {
   return getImageCategories(storySlug).find((category) => category.slug === categorySlug);
 }
+
+export type StoryImage = { src: string; name: string };
+
+// The images of one category, in file-name order. `name` is the file name made
+// readable ("leon_at-desk.png" -> "leon at desk").
+export function getCategoryImages(storySlug: string, category: ImageCategory): StoryImage[] {
+  const directory = `../stories/${storySlug}/images/${category.directory}/`;
+  return Object.entries(images)
+    .filter(([path]) => path.startsWith(directory))
+    .sort(([left], [right]) => left.localeCompare(right))
+    .map(([path, src]) => ({
+      src,
+      name: path.split('/').pop()!.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' '),
+    }));
+}

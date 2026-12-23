@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { getImageCategories, getImageCategory, getStory, images, stories, storyGalleryPath } from '../../../../story-data';
+import { getCategoryImages, getImageCategories, getImageCategory, getStory, stories, storyGalleryPath } from '../../../../story-data';
 import ImageGrid from '../../../../gallery/image-grid';
 import '../../../../home.css';
 
@@ -22,18 +22,11 @@ export default async function ImageGalleryCategory({ params }: {
   const category = story && getImageCategory(story.slug, categorySlug);
   if (!story || !category) notFound();
 
-  const directory = `../stories/${story.slug}/images/${category.directory}/`;
   return (
     <main className="gallery-page">
       <a href={storyGalleryPath(story.slug)}>← Image Gallery</a>
       <h1>{category.label}</h1>
-      <ImageGrid images={Object.entries(images)
-        .filter(([path]) => path.startsWith(directory))
-        .sort(([left], [right]) => left.localeCompare(right))
-        .map(([path, src]) => {
-          const name = path.split('/').pop()!.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
-          return { src, alt: name };
-        })} />
+      <ImageGrid images={getCategoryImages(story.slug, category).map(({ src, name }) => ({ src, alt: name }))} />
     </main>
   );
 }
