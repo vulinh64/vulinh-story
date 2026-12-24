@@ -3,314 +3,492 @@ slug: chapter-08
 title: "Chapter 08 | Quite a Lot of Gold, That Is"
 ---
 
-The Grand Cathedral of the capital city was at its most impressive after dark.
+The Grand Cathedral had been built to make people feel small.
 
-The nave rose to a height that daylight only suggested — at night, with the candelabras lit along the aisles and the high windows throwing their colors nowhere, the full vertical ambition of the building became apparent. Stone columns the width of old oaks ran the length of the floor and carried the vaulted ceiling sixty feet above. The architectural effect was intended to communicate something about the nature of the divine and the smallness of the mortal.
+White columns, as thick as ancient oaks, marched away into the darkness. Hundreds of candles burned along the aisles, and still their light couldn't reach the ceiling. Painted saints gazed down from the shadows. Every footstep echoed like a judgment.
 
-It communicated this very effectively to anyone standing on the floor.
+Vincent wasn't using the floor.
 
-Vincent was not standing on the floor.
+He lay flat on an iron beam, sixty feet up, with his hood over his silver hair. He'd come in through a high window. The builders had put it there for the sunrise, and it had never crossed their minds to lock it.
 
-He had entered from the east clerestory, through a window that the Cathedral's builders had placed for light and had not thought to lock, and had moved through the structural ironwork above the nave — the support bars and cross-members and brackets that held the vaulted ceiling together — with the quiet ease his enhanced body now made routine. The ironwork was solid, well-maintained, and offered a clear view of the Cathedral floor below through the gaps between the decorative stonework.
+Below him, through a gap in the stone carvings, he could see straight down into the vestry.
 
-He had been there for approximately thirty minutes when the Supreme Bishop arrived.
+He'd been there for half an hour when the door opened.
+
+Four men came in. Three wore the red of cardinals.
+
+The fourth wore gold.
+
+The Supreme Bishop of Faryn was a large, soft man with a kindly face and a ring on every finger. He locked the door behind him. He tried the handle, twice.
+
+Then he pulled a cloth off the table.
+
+*Well, now.*
+
+Gold. Stacks and stacks of it, shining in the candlelight, with two open chests beside it, both full to the brim.
+
+The Bishop sat down, rubbed his hands together, and began to count.
 
 ---
 
-There were four of them.
+"The southern parishes have done very well," said Cardinal Sarona, running a thick finger down a ledger. He had the build of a wrestler gone to seed. "We sold nine hundred Absolution Certificates in a month."
 
-The Supreme Bishop, who moved with the particular gravity of a man accustomed to rooms arranging themselves around his presence. Three cardinals in his immediate circle — Sarona, whose build suggested he had been athletic in an earlier decade and now channeled the same energy into management; Valtias, tall and thin and possessed of the kind of dry precision that made him either a good theologian or a good accountant, possibly both; Panilus, the youngest of the three, with the alert, careful expression of a man still learning the shape of the room he had recently been admitted to.
+"Of course we did," said Cardinal Valtias. He was as thin and dry as an old quill. "Tell a farmer he'll burn forever, and then tell him what it costs not to. He'll sell his plow."
 
-They crossed the nave without speaking, reached the vestry door to the left of the high altar, and went in.
+"One of them did sell his plow," said the third.
 
-Vincent moved along the ironwork with care and found a position above the vestry's secondary entrance, where the gap in the decorative register allowed a clear sightline down through the opening.
+He was much younger than the others. His name was Panilus, and he was looking at the floor.
 
-He looked down at four members of the Ecclesiarchy of the Kingdom of Faryn doing something that no member of the Ecclesiarchy of the Kingdom of Faryn was supposed to be doing.
+"Then he can pray for a good harvest," said Valtias.
 
-They were counting gold.
+The others chuckled.
 
-Not metaphorically. Physical coin, in stacks, on the vestry's secondary table, with two open chests beside it and a third being brought in by a young acolyte who was very carefully not making eye contact with anything.
+Up on his beam, Vincent's fingers dug into the iron. It bent.
 
-The acolyte left. The door closed.
+"And the girl?" asked Panilus. "The one at the Guild? Agnus came back without her. Shouldn't we let it drop?"
 
-"The figures from this quarter are significant," Sarona said, with the satisfied tone of a man reviewing results that had met his projections. He was looking at a ledger. "The Absolution Certificates moved considerably faster than we anticipated in the southern parishes."
+"Certainly not!" The Bishop held a coin up to the candle and admired it. "Our generous friend has promised us another chest if we keep up the pressure. We'll accuse her again next week. Perhaps we'll say she curdles milk."
 
-"People respond to incentive," Valtias said, and there was something in his voice that might have been dry amusement or simple professional acknowledgment of a fact. "When the alternative to purchasing absolution is the possibility of the burning stakes, the market tends to be quite motivated."
+"But is she a heretic?"
 
-"On that subject," Panilus said. He was looking at the Bishop rather than the gold. "The woman. The accusation we filed this afternoon."
+"Oh, I shouldn't think so." *Clink.* "They say she's a sweet little thing. But she's worth her weight in gold to us, my boy, and that's all she needs to be."
 
-The Supreme Bishop looked up from the stack he was counting. "A useful context," he said. His voice was unhurried. "And a certain party has indicated they will provide further gold in exchange for the Church continuing to press the matter."
+*Clink.*
 
-Valtias raised an eyebrow. "Any reservations?"
+*Clink.*
 
-The Bishop set a coin down with the precise click of someone accustomed to handling money carefully. "The woman," he said, "is as useful as the gold we will be receiving for her. That is her value to us." A pause. "I do not, personally, believe she is a heretic. But a useful context is a useful context."
+They laughed. All of them but Panilus.
 
-"She seemed genuinely gentle," Sarona offered, with the air of a man appending an observation that did not change his position. "Hardly the profile of a heretic. But the accusation serves its purpose regardless."
+Vincent had heard enough.
 
-"Indeed," the Bishop said.
+He let go of the beam.
 
-The four of them laughed. It was the specific laughter of people who shared an understanding and found it pleasantly confirming to hear it said aloud.
+---
 
-Then a figure dropped from the ceiling.
+He landed on the table.
 
-It landed between the door and the table with no particular drama — a controlled drop from the crossbar fifteen feet above, the impact absorbed in a crouch, and then a man in gray standing upright and looking at them with an expression of mild professional interest.
+Coins exploded in every direction. Sarona fell off his chair. Valtias shrieked. The Bishop sat frozen, with one gold piece still pinched between his fingers and his mouth hanging open.
 
-The laughter stopped.
+Vincent rose slowly to his full height among the rolling coins and pushed back his hood.
 
-Vincent looked at the gold stacked on the vestry table. At the two open chests. At the ledger in Sarona's hands.
+He looked down at the stacks. He looked at the chests.
 
 "Quite a lot of gold, that is," he said.
 
+"V-V-Vayne!" The Bishop's voice came out as a squeak. "How dare you! This is a holy place!"
+
+"I'd forgotten. It was hard to tell from up there."
+
+He stepped off the table. The Bishop scrambled out of his chair and backed away until he bumped against the wall.
+
+"I don't care much for politics," said Vincent. He was speaking very softly. "The Church has its business, and the Guild has ours. You can send me a rude letter every week. I'll use them to light the stove."
+
+He took one more step.
+
+"But today, you made a woman stand in the street and listen to thirty knights call her a monster. She'd been happy for exactly one day. And you did it for *that*."
+
+He picked the coin out of the Bishop's fingers and set it on the table.
+
+*Clink.*
+
+"Write," he said.
+
+The Bishop wrote. His hand shook so badly that he blotted the page twice. *All charges against the woman Marina are withdrawn. There was never any evidence.* He pressed his seal into the wax and pushed the paper across the table as though it were hot.
+
+"There!" he panted. Sweat was running down his cheeks. "You have what you wanted! Now get out! And if you breathe one word of this, I'll deny it. Who do you think they'll believe? A hired killer, or the Supreme Bishop of Faryn?"
+
+Vincent folded the paper and tucked it into his jacket.
+
+"That's a good point," he said. "Nobody would take my word for it."
+
+He clapped his hands, once.
+
+The panel behind the Bishop slid open.
+
 ---
 
-The Supreme Bishop had a talent for composure — it was, in many ways, his most professionally useful quality. That talent, Vincent observed, did not currently appear to be functioning.
+Four men stood in the side passage. All four wore cardinal's red.
 
-The Bishop had gone pale in the specific way of a man who had just had his private accounting witnessed by the last person he would have chosen to witness it. The three cardinals had the varying expressions of people deciding which response was correct, with insufficient information to make the decision.
+The one in front was tall and gaunt, with a shaved head, hollow cheeks, and eyes like black iron. His robe was patched at the elbows. In twenty years, nobody had ever managed to give him so much as a free lunch.
 
-"Vincent von Vayne," the Bishop said, and managed to keep his voice almost level. "What are you doing in this Cathedral?"
+High Cardinal Matthias.
 
-"Generally," Vincent said, "I have little interest in Church politics or Church policy. The Church runs its affairs, the Guild runs ours. I find this arrangement convenient." He did not move from where he had landed. "But when Church actions are directed against someone under my protection, I find that I become considerably more interested."
+The Bishop made a noise like a kettle.
 
-He looked at the Bishop.
+"High Cardinal," said Vincent. "Have you heard enough?"
 
-"You will drop the charges of heresy against Marina," he said. It was not a question and not a threat — it had the quality of an instruction being given to someone who had already, at some level they were only now processing, understood that compliance was what happened next.
+"I have heard every word," said Matthias. "And so have my brothers."
 
-The Bishop looked at the gold. At the ledger. At Vincent. At the door.
+The oldest of them held up a sheet of paper. It was covered from top to bottom in fresh ink.
 
-The door was behind Vincent.
+"We wrote it down," he said.
 
-He sat down, which was not what he had intended to do, but was what his legs decided. He reached for the writing materials that the vestry kept on the small side desk — because a vestry without writing materials was not a properly organized vestry — and wrote.
+Vincent had sent him the tip that same evening, before he left the Guild. It was only a few lines long.
 
-The document was brief. Charges against Marina: dropped. Basis for accusation: insufficient. Signed with the Bishop's seal, which he pressed into the wax himself with the mechanical compliance of a man operating slightly outside his own awareness.
+*The Bishop counts his money tonight. Come to the old passage behind the vestry. Bring three cardinals you'd trust with your life, and a pen. Don't come out until I clap.*
 
-He held it out.
+He knew the law of the Church. No outsider could accuse a Supreme Bishop, not a hunter, not a knight, not even the Queen. Only one thing could bring him down. Four cardinals had to hear his guilt with their own ears, from his own mouth.
 
-Vincent took it, examined it briefly, and nodded.
+So Vincent had found four cardinals, and he'd let the Bishop talk.
 
-Then he clapped his hands. Once. Sharply. The sound carried in the stone room.
+"For two years, I've heard whispers about those certificates," said Matthias. He walked into the room, and his worn sandals crunched on gold. "I asked you about them to your face. You wept. You swore to me on the altar that it was slander, and I had no proof." His voice was shaking with fury. "*Nine hundred*. In a month. You sold forgiveness, like *turnips*!"
 
-The side door opened.
+"Matthias, my dear friend, let me explain—"
 
-The man who came through it first was High Cardinal Matthias — a figure known throughout the Church of Faryn with a specificity that left no room for ambiguity: incorruptible was the word most commonly used, in the same way that a sword was most commonly described as sharp, as a simple statement of its defining quality. Behind him came three other cardinals, men whose reputations were similarly constructed on the solid ground of principle applied consistently over time.
+"By the law of this Church, and on the witness of four cardinals, I impeach you. You'll answer for every coin on this floor."
 
-They had been waiting in the adjacent passage.
+The Bishop's face turned gray. His eyes darted to the paper, to the open passage, to the door.
 
-They were not surprised by what they had heard.
+Something cornered and ugly came into them.
 
-"High Cardinal," Vincent said. "Have you heard enough?"
+"Guards!" he screamed. "*GUARDS!*"
 
-Matthias looked at the table. At the gold. At the ledger that Sarona still had not fully lowered. At the Supreme Bishop sitting in his vestry chair with the expression of a man watching a structure he had built over many years come apart in the specific, unstoppable way of things that had been built on foundations that did not hold.
+---
 
-"I have," Matthias said.
+The door burst open. Twelve cathedral guards poured in with their halberds lowered.
 
-He stood in the vestry with the particular weight of a man who was choosing his words with care because they were going to become history, one way or another.
-
-"This is," he said, "a matter of serious desecration. The sale of Absolution Certificates is a corruption of doctrine that this Church has formally rejected for two centuries. The acceptance of payment from an unnamed third party for the express purpose of applying Church authority as pressure against an innocent woman — against a registered member of the crown's own Guild — is an abuse of the office you hold and an offense against the very principles this institution claims to represent." He paused. "And the nature of that third party is not unknown to those of us who have been attending to the intelligence the Guild provided tonight."
-
-The Supreme Bishop opened his mouth.
-
-"Guards," he said.
-
-He said it with the reflexive authority of a man accustomed to rooms responding to his voice. Doors opened — the vestry's back entrance and the side passage simultaneously — and twelve cathedral guards entered at the double, hands on their weapons, moving toward the intruder.
-
-They saw Vincent.
+They saw Vincent. They saw Matthias. They saw the gold.
 
 They stopped.
 
-It was not cowardice. These were trained men, and they had experience with difficult situations and difficult people. The specific problem they had encountered was that twelve of them, in a stone room with limited movement options, against a man who had recently and comprehensively managed fourteen armed bandits in an open space, did not add up to an outcome that professional assessment suggested they should be confident about.
+"Seize them!" shrieked the Bishop. "All of them!"
 
-Matthias looked at the Bishop.
+"All of us?" Matthias turned to face the halberds, and he didn't take a single step back. "Four cardinals? Tell me, Your Grace. Do you mean to silence the witnesses?"
 
-"Are you," he said, with a precision that cut, "planning to silence the witness?"
+The Bishop opened his mouth. Nothing came out.
 
-The Supreme Bishop's mouth was still open.
+The guards looked at one another. One by one, the halberds began to droop.
 
-It remained open.
+But two of the men at the back didn't lower theirs.
 
-The answer to Matthias's question did not come.
+Vincent heard it. In a room full of pounding hearts, two were beating slow and steady.
 
-What came instead was sound.
+*Trained.*
 
----
+"Get down!" he shouted.
 
-The sound was metal. Specifically, it was the sound of steel under significant structural stress — the groan of a material being asked to perform beyond its designed tolerances, followed by the report of that material making its final opinion known. It came from the direction of the Cathedral's main nave, which was to say from behind the vestry door, which was to say from the direction of the building's main entrance.
+They moved together. One hurled a knife at Matthias. The other lunged for the old cardinal with the paper.
 
-Then the main steel door of the Grand Cathedral came off its hinges.
+The Hunter's Mercy sang out of its sheath. The knife rang against it and shot up into the ceiling. Vincent slid across the table in a wave of gold, hit the second man feet first, and drove him backward through the door.
 
-It did not fall. It came inward, as though pushed — which it had been — in a controlled arc, and landed on the nave floor with the specific, enormous sound of three inches of steel meeting ancient stone.
+They crashed out into the nave. Candles toppled. The agent rolled, sprang up, and hurled a candlestick as tall as a man. Vincent cut it in two. The other one was already sprinting down the aisle toward the great steel doors, with the witness's paper crumpled in his fist.
 
-Into the resulting space walked Marina.
+"He's got the testimony!" cried Matthias.
 
-She looked at the door where it had landed. Then at the gap in the Cathedral wall where it had formerly been. Then at the door again.
+*Too far.* Vincent reached for his crossbow.
 
-"I may," she said, "have used slightly more force than was necessary."
+There was a knock at the door.
 
-She walked through the arch, down the nave, through the vestry door, and was in the room.
+It was a very polite knock.
 
-Behind her, through the now-open main entrance of the Grand Cathedral, additional figures were crossing the threshold. Vincent saw them from where he stood and said nothing, because what he saw made saying anything temporarily unnecessary.
+The running man skidded to a halt.
 
-Queen Katherine of the Kingdom of Faryn entered the Cathedral with the particular manner of a monarch who had decided that the occasion required her personal attendance and had dressed accordingly. The royal guard came with her — not ceremonial, operational, the difference visible in how they moved. And beside her, in the robes of his office, walked a man whose age and bearing and the specific quality of authority he carried communicated his identity to anyone in the room who had ever seen his portrait on a document.
+"Hello?" called a muffled voice from outside. "Is anyone there? I heard fighting! Vincent? *VINCENT?*"
 
-The Cardinal Primate.
+**BOOM!**
 
-Head of the universal Church. The Faryn branch's Supreme Bishop answered to him. So did the Holy Arno Imperial Church's Cardinal Primate, in theory, though that theory had been contested for a generation. He was in his sixties, with a face that had the lines of a man who had read a very great deal and was tired of being disappointed by what he found outside the books.
+Three inches of solid steel came off its hinges.
 
-He and the Queen stood in the nave of the Grand Cathedral and looked at the vestry, where everything was already well in hand.
+The door sailed down the nave like a playing card. It whooshed over the agent's head, taking his hat with it, and hit the floor behind him with a crash that shook the dust from the saints.
 
-"Cardinal Primate," the Queen said, without looking away from the scene in front of her. "Have you heard enough?"
+The man stood there, bareheaded, with his hair blown back.
 
-"I have," he said. His voice was the quiet kind of deep — not performative, simply present, the way that old timber was present.
+He looked at the door. He looked at the hole where it had been.
 
-The Supreme Bishop dropped to his knees.
+Marina was standing in it, with her hand still raised and the moonlight behind her. A red glimmer ran through her dark brown hair. Her frying pan was in her other hand.
 
-The three cardinals — Sarona, Valtias, Panilus — went down with him in the automatic, collective way of people whose legs had made a decision before their minds did.
+The man put down the paper. Then he lay on his stomach and laced his fingers behind his head.
 
-The Cardinal Primate stood in the nave for a moment and said nothing. The Cathedral was very quiet except for the sound of the Bishop's breathing, which was audible.
-
-"I am sixty years in this life," the Cardinal Primate said at last. "I have served this Church for forty of them. In those forty years, I have encountered a great many failures of human character, and I have learned to extend a great deal of patience to human weakness, because patience is what the work requires." He paused. "The Absolution Certificate is not human weakness. It is a deliberate corruption of doctrine for profit, applied to people whose fear of damnation was used as a market. It is, by any reading of the doctrine this Church professes, a blasphemy." Another pause. "The use of the Church's authority to pressure an innocent woman — a woman I am now informed was confirmed pure by the Guild's own methods, by multiple independent readings — in exchange for payment from a foreign power, is a betrayal of everything the authority of this office is meant to serve."
-
-He looked at the twelve guards.
-
-"You will arrest the Supreme Bishop," he said. "And the three cardinals standing with him."
-
-The guards looked at each other. They looked at the Bishop. The Bishop was no longer giving orders. They moved.
-
-Matthias stepped forward.
-
-"High Cardinal Matthias," the Cardinal Primate said. "You will serve as Acting Spiritual Leader of the Church of Faryn until a proper installation can be conducted. I trust your judgment in the interim."
-
-Matthias nodded in the way of someone accepting a weight they had expected to carry and had made peace with.
-
-Then footsteps, rapid and slightly ragged in the way of a man who had been moving fast for some time, came from the main entrance.
-
-Aaron Ironshield crossed the nave at a pace that suggested he had been running more recently than his dignity entirely preferred. He stopped inside the vestry door, took a breath, and looked at Vincent.
-
-"As you requested," he said, in the tone of a man delivering a report under time pressure. "I communicated directly with Her Majesty. The letter to the Cardinal Primate went through his private correspondence channel. And the sweep of the capital for Arno agents — coordinated with the city watch and three senior hunter teams."
-
-He stepped aside.
-
-Through the open main entrance — through the gap where the door had been — hunters were arriving. Not in formation, because they had been moving quickly through city streets and formation was not what that required. But purposeful and together, and each pair of them escorted between them one or two men whose hands were bound with Guild rope, the silver thread dimly luminous against the Cathedral's candlelight.
-
-The captured Arno agents were brought into the nave in a line.
-
-There were eleven of them.
-
-Queen Katherine looked at them. Then at the Supreme Bishop, who had been guided to standing by the guards and who now occupied the specific personal geography of a man who had thought he was acting alone and was discovering that he had been a tool all along.
-
-"Your Grace," the Queen said. The title landed without warmth. "You received money from these men. From the Holy Arno Empire. To cause difficulty for the Guild and, through the Guild, for the security of this kingdom." She looked at him. "I am not primarily disappointed in what you did to Marina — that was unjust, and it has been corrected. I am disappointed because your greed made you a foreign empire's instrument against your own kingdom. Against the people who attend this Cathedral. Against the people you are meant to serve."
-
-The Supreme Bishop looked at the row of bound Arno agents with the expression of a man making a connection he would have preferred not to make.
-
-"I did not know," he said. "Who they were. I thought—"
-
-"I know," the Queen said. She said it without gentleness and without cruelty, in the flat, precise way of someone who had assessed the situation and arrived at her conclusion. "That is not better." She turned to Matthias and the Cardinal Primate. "I will leave the ecclesiastical matters in your capable hands. The agents will be held by the Guild and questioned formally." A glance toward Aaron. "Thank you both. Your coordination tonight made this possible."
-
-She turned, and her guard turned with her, and Queen Katherine of the Kingdom of Faryn walked back out of the Grand Cathedral through the space where its main door had recently been, with the efficiency of a woman whose schedule had not been designed to include this and who had several other things to attend to.
+"Oh no," said Marina. She was staring at a little brass sign on the doorframe. "It says *pull*."
 
 ---
 
-The Cardinal Primate followed a few steps behind, more slowly, with the gait of a man taking a moment to let the evening settle.
+"You were supposed to stay at the Guild," said Vincent.
 
-He paused at the entrance.
+"I know."
 
-He looked at the door — at three inches of steel lying flat on the ancient stone of the nave floor, its hinges bent in the particular way of metal that had been asked to flex in a direction it was not designed to flex.
+"I asked Aaron to keep you there."
 
-He looked at Marina.
+"He tried." She hurried up the aisle and looked him over from head to foot. Her hands were trembling. "I was on the steps, and I heard steel, and I was so frightened that I forgot to be careful. Are you hurt? Is that blood?"
 
-Marina was looking at the door with the expression of someone doing an engineering postmortem on their own work and arriving at conclusions that were equal parts accurate and mortifying.
+"It's candle wax."
 
-"I didn't intend to remove it completely," she said. "I thought — the steel would flex, the lock would give—"
+She sagged with relief. Then she looked past him.
 
-"I have been meaning," the Cardinal Primate said, "to replace that door for some years now. Steel is cold. It is not welcoming. It communicates the wrong thing to people who are approaching a place of sanctuary." He considered the gap in the wall. "You have accelerated the paperwork considerably."
+The Bishop had come stumbling out of the vestry. He saw her, and he stopped as if he had walked into a wall.
 
-Marina's expression moved through several registers very quickly and arrived at something that was deeply bashful and also trying not to be visibly relieved.
+Marina went quiet.
 
-The Cardinal Primate looked at her for a moment with the evaluating quality of someone who had spent forty years reading people and found this particular person straightforward to read.
+She walked up to him. She was a head shorter than he was, and he shrank back from her.
 
-"The charges against you were without basis," he said. "I want that stated plainly, without procedural language, to your face. You are welcome in this Cathedral. You are welcome in any institution this Church oversees, without reservation." A pause. "I am sorry that the authority of this Church was turned against you by someone who had no business using it this way."
+"You're him," she said.
 
-He left.
+He didn't answer.
 
-Marina stood in the nave with her hands clasped in front of her, looking at the space the Cardinal Primate had just vacated, and said nothing for a moment.
+"The spy told me that you never asked anything about me. Not one question." Her voice was soft, and it carried all the way to the painted saints. "So I thought I'd tell you. My name is Marina. I'm twenty-three. I like rain, and mushrooms, and old books. I'm afraid of large crowds. I talk to animals. I've never hurt anyone who didn't try to hurt me first."
 
-"Good kick," Aaron said, appearing at her elbow with the expression of a man who had run a very long way tonight and had decided that he had earned the right to have an opinion about it.
+Her eyes filled, but she didn't look away.
 
-She covered her mouth. The laugh that came through her hands was quiet and genuine and slightly helpless.
+"I had a name before you sold it," she said. "I wanted you to know what it was."
+
+There wasn't a sound in the cathedral.
+
+The Bishop stared at his rings. He couldn't meet her eyes.
+
+"Well said," spoke a clear voice from the entrance.
+
+Every guard in the nave dropped to one knee.
 
 ---
 
-Captain General Agnus came through the door last.
+A young woman stepped through the hole where the door had been.
 
-He had arrived after the arrests, after the Queen's departure, after the Cardinal Primate's exit. He stood in the nave and looked at the gold being formally catalogued by Matthias's people, at the Supreme Bishop in the custody of his own Cathedral guards, at the Arno agents bound in a row along the south aisle.
+She wasn't tall. Her pale gold hair was braided for riding, and she had thrown a white cloak over what looked very much like a nightgown and boots. But her back was as straight as a blade, and her eyes were a deep, piercing blue. When they swept over the room, grown men forgot how to breathe.
 
-He shook his head. It was a small movement, with a great deal in it.
+Queen Katherine of Faryn was twenty-six years old. She'd worn the crown for eleven of them, and she had never needed to raise her voice.
 
-He turned and found Marina.
+An old man walked beside her in a plain gray robe, leaning on a wooden staff. His beard was white, and his face was lined with a lifetime of reading by candlelight. He might have been anyone's grandfather.
 
-"I owe you an apology," he said. He said it with the directness of a soldier who had decided that this was the necessary thing and was doing it without preamble or softening. "I had reservations about the order. I expressed them. I was not heard, and I followed the order regardless." He met her eyes. "That was wrong. You were an innocent woman and I pointed the Silver Knights at you. I am sorry."
+The Supreme Bishop fell to his knees with a thud.
 
-Marina looked at him. Her expression was not cold — it was the expression she had for things that were complicated and deserved to be treated as complicated.
+"H-Holy Father," he whispered.
 
-"You were the victim of something you were placed in by someone else," she said. "The order came from above you and the pressure came from even further away than that." A pause. "I don't hold the instrument responsible for what the hand decides to do with it." Another pause, smaller. "But thank you for saying it. It matters."
+The Cardinal Primate, head of the whole Church in every land, didn't answer him. He was looking at a gold coin on the floor. It had rolled all the way out of the vestry. Slowly, with one hand on his staff, he bent and picked it up.
 
-Agnus nodded. The specific stiffness in his bearing — the tension of a man carrying something — eased by a degree.
+"I was a farmer's son," he said. "Do you know how long it took my father to earn one of these?"
 
-He turned to Vincent.
+"Holy Father, I beg you—"
 
-"I acted out of line this afternoon," he said. "I allowed personal history to compound a professional error." The jaw that had a habit of setting hard with grievance was level now, without that quality. "I am asking for your forgiveness."
+"Two years." He closed his fingers around it. "I've served this Church for forty. I've forgiven thieves. I've forgiven murderers, when they wept. Weakness, I understand. But you looked at frightened people, and you saw a *market*."
 
-Vincent looked at him.
+He turned to the guards.
 
-"Given," he said.
+"Take him away," said the Cardinal Primate. "And those three with him."
 
-He said it without ceremony and without conditions, because conditions would have made it smaller than it was.
+Sarona blustered. Valtias pleaded. Panilus held out his wrists before anyone had asked him to.
 
-Agnus nodded again. Then he looked at the row of Arno agents, and something in his expression shifted into the flat, operational quality of a military man identifying the actual problem behind the immediate one.
+"His name was Hobb," the young man said hoarsely. "The farmer with the plow. I'd like to give it back to him. If I may."
 
-"They will be more aggressive next time," Vincent said, as though finishing a thought Agnus was already having. "Every pretense is gone. The indirect approach through the Church is exposed and neutralized. Whatever they try next will be less subtle."
+The old man looked at him for a long moment.
 
-"Which means more direct," Agnus said.
+"That," he said, "is the first good thing I've heard tonight."
 
-"Yes."
+---
 
-Matthias had approached during this exchange, moving through his people with the quiet efficiency he had always had. He stopped beside them.
+"Your Majesty!"
 
-"The Church of Faryn," he said, "has not been a good neighbor to the Guild. I am aware of that. What happened tonight is partly the product of a relationship that had been allowed to become adversarial when it did not need to be." He looked from Agnus to Vincent. "I would like to change that. When the Arno moves again — and they will — the Church has resources and networks that the Guild does not, and the Guild has capabilities and intelligence that the Church does not." A pause. "It would be better if we were facing the same direction."
+Aaron Ironshield came puffing through the hole in the wall, purple in the face and holding his side. Behind him marched two dozen hunters, and between them stumbled a line of men with silver rope around their wrists.
 
-Vincent considered him.
+There was a baker, a groom, and a wine merchant. One was still wearing a waiter's apron.
 
-"That," he said, "is a conversation worth having."
+"We squeezed a few names out of the bandits' tavern," Aaron panted. "Nine of them. With your two, that makes eleven. *Arno*, every last one."
 
-The Cathedral's remaining candelabras burned steadily in the nave. The gap where the door had been let in the night air and the distant sound of the city's late traffic, honest and indifferent and ongoing.
+The Bishop twisted in the guards' grip. He was gaping at the wine merchant.
 
-The long evening was winding down.
+"But that's..." His lips moved without a sound. "That's my *friend*. He's the one who..."
 
-Outside, the Guild hunters were organizing the transfer of the Arno agents to the Guild's custody with the professional ease of people who had done prisoner escort before and expected to do it again. The Cathedral staff were beginning the quiet work of understanding what their institution was going to look like in the morning.
+"Who paid you," said the Queen.
 
-Marina was standing near the place where the door had been, looking out at the city lights.
+She walked over to him. She didn't look angry. It would have been easier to bear if she had.
 
-Vincent came and stood beside her.
+"I didn't know!" he wailed. "Your Majesty, I swear it! I never knew who they were!"
 
-"You were supposed to stay at the Guild," he said.
+"I believe you," said Katherine. "A stranger offered you gold to turn my own Church against my own Guild. And it never once occurred to you to ask why." Her blue eyes were cold. "Not knowing isn't your excuse. It's your crime."
 
-"I was," she agreed. "But Aaron said the Cathedral, and I thought — in case." She looked at the door still lying flat on the floor. "I may have misjudged the in case."
+He had no more words after that. They led him away past the candles, and his rings glittered until the dark closed over them.
 
-"The Cardinal Primate appeared genuinely pleased about the door," Vincent said.
+Katherine didn't watch him go.
 
-"He was being kind."
+One of the old cardinals had brought her the ledger from the vestry. She turned one page, then another, and her finger moved slowly down the columns of names. The cold left her face. Without it, she looked very young, and very tired.
 
-"He said paperwork. He meant it."
+"Two years," she said. "This went on for two years, under my nose, and I never knew."
 
-She considered this. Then she looked sideways at him with the particular expression she had when she was deciding whether to believe something she wanted to believe.
+"Your Majesty had the northern villages to save," said Aaron. "And the border, and the harvest. You've hardly slept since spring."
 
-"The door is still on the floor," she said.
+"I was busy," the Queen agreed. "I had reports stacked up to my chin. I saw that the Church's income had doubled, and I thought, *how nice, that's one thing I needn't worry about*. And I turned the page."
 
-"Someone will deal with it in the morning," he said.
+She closed the book.
 
-She looked at the gap in the Cathedral wall, the city lights beyond it, the cool night air coming through.
+"These people were robbed by a man they trusted, in a city I rule. Being busy explains it. It doesn't excuse it. I've just told a man that not knowing was his crime, and I won't hold myself to a kinder law. This was my mistake."
 
-"It is a bit more welcoming this way," she said.
+Nobody knew what to say. Kings and queens didn't talk like that.
 
-He said nothing.
+"I share it," said Matthias, low and rough. "I had suspicions, and no proof. I should have brought them to you anyway."
 
-Outside, the city continued.
+"Then next time, bring them. Wake me up, if you must." She tucked the ledger under her arm. "Everyone in this book gets their money back. If the Church's chests run dry, use mine. You'll have it in the morning. Tonight, I'm going to read every name in it."
+
+The Cardinal Primate laid a hand on Matthias's patched sleeve.
+
+"The Church of Faryn needs a shepherd," he said. "You'll do it until we can hold a proper council. And don't argue with me. I know you were about to."
+
+Matthias shut his mouth. He bowed his bald head.
+
+"I'd better go and find that farmer's plow," he said gruffly.
+
+---
+
+The Cardinal Primate stopped on his way out.
+
+He looked at the steel door, lying flat on the ancient floor. He looked at Marina.
+
+She turned scarlet.
+
+"I'm so sorry," she said in a very small voice. "I can carry it back. I can fix it. I once built a—"
+
+"I've been trying to get rid of that door for eleven years," said the old man.
+
+"...You have?"
+
+"It's ugly. It's cold. It says *keep out* to the very people we ought to be letting in. But there are forms, you see. So many forms." His eyes twinkled. "You've saved me a great deal of paperwork, my child."
+
+He tapped the fallen steel with his staff.
+
+"The new one ought to be wood, I think. Something warm. And I believe I know just the person to ask for it." He leaned closer. "You were about to tell me that you once built something."
+
+"A house," Marina admitted. "I cut all the timber myself. The beams, the floors, the doors..."
+
+"A whole house! Then you know your wood far better than I do. Would you find us some good timber?"
+
+Her eyes lit up. Then she glanced sideways at Vincent.
+
+"There's an oak," she said slowly. "A very old one, with a beautiful grain. It's already, um, out of the ground."
+
+*My lookout post*, thought Vincent.
+
+"It sounds perfect," said the Cardinal Primate.
+
+"But somebody else should hang it," she added in a hurry. "I'm good with the wood. I'm not so good at getting things straight."
+
+The old man laughed until he had to lean on his staff.
+
+When he had caught his breath, he grew serious. He took both of her hands in his own.
+
+"The charge against you was a lie," he said. "I want you to hear it from me, and not from a piece of paper. You're welcome in this house, and in every house I have. I'm sorry for what was done to you in our name."
+
+Marina tried to answer. She couldn't. She just nodded, again and again, with tears dripping off her chin.
+
+When he had gone, there was one more man waiting by a column.
+
+Captain General Agnus had taken off his helmet. Without it, he looked older. He walked up to Marina and stopped at three paces, like a soldier reporting for duty.
+
+"I had doubts about that order," he said. "I followed it anyway. I was given a chance to turn back, too, and I was too proud to take it." He swallowed hard. "You were innocent, and I set cavalry on you. I have no excuse. I'm sorry."
+
+Marina wiped her cheeks. She studied him.
+
+"Did all the horses get home?" she asked.
+
+Agnus blinked. "I... yes. All twenty."
+
+"And the man with his foot in the stirrup?"
+
+"...He's resting."
+
+"Then I forgive you," said Marina. "Somebody put that order in your hand. But thank you for saying it was heavy."
+
+Something in his stiff shoulders came loose. He turned to Vincent, and the two of them looked at each other for a while.
+
+"You warned me," said Agnus.
+
+"I did."
+
+"I've been angry about that duel for six years."
+
+"I know."
+
+"You didn't even take off your *cape*."
+
+"It was cold," said Vincent.
+
+A corner of Agnus's mouth twitched. He held out his hand, and Vincent shook it.
+
+"They'll come at us harder next time," Agnus said. "Arno, I mean. They've lost their quiet way in."
+
+"Then we should stop shouting at each other over a gate," said Matthias, coming up behind them. "The Church has ears in every town. The Guild has swords. I'd like to see them pointing the same way, for once."
+
+As the hunters led the prisoners off, the wine merchant slowed down beside Vincent.
+
+He was smiling.
+
+"You were so busy with the cracks in the wall," he murmured. "Nobody was watching the woods."
+
+Then the rope tugged him on, out into the night.
+
+---
+
+It was past midnight when the cathedral finally fell quiet.
+
+Marina was sitting on the top step, in the gap where the door had been. Below her, the lamps of the city glittered all the way down to the river. Vincent sat down beside her.
+
+"I broke a cathedral," she said.
+
+"Only a bit of it."
+
+"He was just being kind about the door, wasn't he?"
+
+"He told the Queen he wants to have you back to do the windows."
+
+She laughed, and it turned into a yawn. The night breeze slipped past them, into the great dim hall, and set the candles dancing. An old woman with a basket had stopped at the foot of the stairs. She peered up at the open doorway and the warm light spilling out of it. After a moment, she climbed the steps, nodded shyly to them, and went inside to pray.
+
+Marina watched her go.
+
+"It does look more welcoming like this," she said.
+
+Her head drooped. It came to rest against his shoulder, as lightly as a bird. In another moment, she was fast asleep.
+
+Vincent didn't move.
+
+He took the folded paper out of his jacket. *There was never any evidence.* He tucked it into her pocket, next to the last of the chestnuts.
+
+Then he raised his eyes and looked south, over the rooftops, over the walls, to where the lights ended.
+
+*Nobody was watching the woods.*
+
+Out there in the dark, Aldecap Forest was waiting.
+
+---
+
+The royal carriage rolled through the sleeping streets.
+
+Inside, a single lamp swung from its hook. Queen Katherine sat with the ledger open on her knees. She had reached the fourth page. Across from her, the Cardinal Primate had closed his eyes, but he wasn't asleep.
+
+"May I ask you something?" she said. "Not as a queen. Just as someone who can't sleep."
+
+"Those are my favorite questions."
+
+She laid a finger on the page to keep her place.
+
+"Have you had any word from the church in Arno?"
+
+The old man opened his eyes. He didn't answer at once. The wheels rattled over a bridge.
+
+"You know they have a Primate of their own," he said. "The old Emperor didn't care to have his bishops kneel to a man outside his borders. So he built himself a church that would kneel to him, and he called it the Imperial Church. That was thirty years ago. On parchment, they still answer to me. In truth, they haven't obeyed me since my beard was brown."
+
+"But they write to you."
+
+"Oh, constantly! They wrote to tell me I was wrong about the calendar. They wrote to tell me I was wrong about candles. Every winter, their Primate sent me eleven pages of insults in beautiful handwriting." He smiled faintly. "I used to look forward to it."
+
+"Used to?"
+
+The smile faded.
+
+"The letters stopped last summer," he said. "All of them. I wrote to ask whether he was ill. I've written six times since. I haven't had one line in reply."
+
+Katherine slowly closed the ledger.
+
+"Perhaps they're keeping quiet because Arno is getting ready to move," she said. "Spies in my city. Gold in my Church. They want more land, and they don't want us to see it coming."
+
+"I thought of that. It only troubles me more." He leaned forward, and the lamplight deepened every line in his face. "I've read a great deal of history, my child. When an empire means to grow, its church is never silent. It's the loudest voice of all. It blesses the banners. It preaches from every pulpit that heaven wants that river, or those hills. An emperor going to war *needs* his priests to shout."
+
+"And his aren't even whispering."
+
+"No."
+
+The lamp swung. Their shadows swayed on the velvet walls.
+
+"Then either they don't know what's being done in Arno's name," said Katherine, "or they do know."
+
+"And somebody has made very sure that they can't tell us," said the Cardinal Primate.
+
+Neither of them spoke again.
+
+Outside the window, the bells of the city began to toll one o'clock. They both listened until the last note had died away.

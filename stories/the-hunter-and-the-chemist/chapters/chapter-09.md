@@ -3,170 +3,280 @@ slug: chapter-09
 title: "Chapter 09 | Necromancy"
 ---
 
-Two days after the Grand Cathedral's main door was removed from its hinges and the Supreme Bishop was removed from his office, the Kingdom of Faryn had the particular quality of a city that had witnessed something significant and was still deciding how to feel about all of it.
+For two days, the city was happy.
 
-The Church of Faryn, under Acting Spiritual Leader Matthias, had issued a formal statement: the charges against Marina were without basis and were hereby withdrawn in their entirety. The statement did not enumerate the reasons with any specificity, which was the kind of institutional discretion that served everyone's interests in the short term. Within the Guild, the mood had settled into the warm aftermath of a confrontation that had gone well — the particular satisfaction of an institution that had been tested and found solid.
+The charges against Marina were read aloud in every square, and then they were torn up. People lined up outside the cathedral to get their money back. Children on the market road played a new game called Mounted Knights, and there was always a fight over who got to be the frying pan.
 
-The cooperation between the Guild and the Church, meanwhile, had begun in the quiet, practical way that cooperation between large institutions began when it was genuine: not with ceremony but with the exchange of information and the removal of obstacles.
+Then, on the third morning, a scout rode through the Guild gates on a half-dead horse.
 
-The Arno agent cell had been questioned. The intelligence extracted from them was being processed.
+Aaron read the report standing up. When he had finished, he handed it to Vincent without a word.
 
-And then, on the morning of the second day, the scout reports came in.
+*Wagon tracks. South side of Aldecap. Heavy loads, going in.*
 
----
+*Nobody was watching the woods.*
 
-Aaron read the reports at his desk with the focused attention of a man who had learned to treat coincidence as information rather than accident. He set them down and looked at Vincent across the desk.
-
-"The request for investigation into the Corrupted Wood has been open since before any of this started," he said. "And now we have unusual movement at its perimeter. Given everything—"
-
-"Yes," Vincent said.
-
-Aaron nodded. "Take Marina."
+"Take Marina," said Aaron. "Look, and don't touch. Whatever it is, I want you both back here by nightfall."
 
 ---
 
-They arrived at the Corrupted Wood's perimeter by late morning — the same edge they had reached on Marina's first assignment, where the ordinary forest gave way to the particular silence of a place that had been wrong for a long time. The treeline at the border had a quality that was difficult to put a name to: not threatening exactly, but attentive, as though the forest were aware of itself in a way that forests were not meant to be.
+The forest was wrong.
 
-They were still in the ordinary wood when Vincent stopped.
+Marina felt it before they reached the trees. She slowed down. Her hand crept into the crook of Vincent's elbow.
 
-He had heard them before he could see them. The sound of organized movement — the kind that had a shape to it, a discipline, the particular acoustic signature of armored men moving in coordinated formation rather than individuals moving through terrain. He touched Marina's arm briefly and they went to cover in the same moment, moving into the undergrowth without noise.
+"There aren't any birds," she said.
 
-Through the trees, perhaps eighty meters ahead, the convoy appeared.
+There weren't any crickets, either. The leaves hung limp in the gray light. Mist lay in the hollows like dirty wool, and the air had a taste to it, faint and sweet, like flowers left too long in a vase.
 
-They were large men in white plate armor — white edged with the deep blue of the Holy Arno Empire's military orders, and over the breastplate of each the emblem that anyone in the continent with an interest in military affairs would have recognized: the sunburst cross of the Indomitus Crusaders. The Arno Empire's finest knightly order, men bound by an oath that covered conduct in war, in peace, and in everything between.
+Something rustled in the ferns.
 
-They were escorting something.
+It was the deer. The fox was pressed against its legs, and three rabbits huddled behind them. They were thin, and they were shaking.
 
-Twelve ceramic containers — cauldrons, in the most honest description of their shape, though no kitchen had produced them. The material was ceramite: a fired compound that was not quite stone and not quite clay and that had specific properties related to the containment of things that reacted badly with ordinary materials. Each cauldron was sealed, and each was loaded onto a low cart that the Crusaders were guiding through the forest with the care of people handling something they had been told was fragile or dangerous or possibly both.
+"Oh, no," whispered Marina.
 
-From each sealed container, faint green smoke was finding the gaps around the lids and threading upward in thin, dissipating trails.
+She dropped to her knees. The deer pushed its nose under her chin. She stroked its neck, and Vincent saw her swallow hard.
 
-Beside Vincent, Marina had gone very still.
+"You can't stay here," she told them. "Go north. Follow the stream until you find a stone house with a boulder in its side. There's a garden, and it's safe there. Please. Go now, and don't come back."
 
-She was looking at the cauldrons with the fixed concentration of someone reading something they needed to read carefully and were reading carefully.
+The deer looked at her for a long time.
 
-Then a second group appeared from the east — coming from deeper in the forest, from the direction of the Corrupted Wood's interior. They wore hoods, dark and undistinguishing, with no visible insignia. They moved without military formation but with a purposefulness that was its own kind of discipline.
+Then it turned and walked away into the mist, and the others followed.
 
-The exchange was brief. The hooded figures took twelve of the cauldrons. The Indomitus Crusaders received in exchange what appeared to be three containers — smaller, and visibly less full, the fill lines suggesting they were perhaps half what they had been. The Crusaders secured these on their remaining carts and departed the way they had come. The hooded figures melted back into the direction of the Corrupted Wood's interior, the twelve cauldrons disappearing with them.
+The fox stopped once and looked over its shoulder. Then it was gone, too.
 
-The forest went quiet again.
+Marina wiped her eyes.
 
----
-
-Marina was pale.
-
-It was not the pale of someone who was afraid, exactly. It was the pale of someone whose analysis had arrived at a conclusion they had hoped, while running the analysis, would not be where it led.
-
-"You know what that was," Vincent said.
-
-It was not a question, but she answered it.
-
-"The substance in those cauldrons," she said. Her voice was careful, deliberate. "I know that compound. Not from practical experience — from reading. It was discussed in the texts as theoretical. Historical. Something that had been attempted in the distant past and was treated, in all serious scholarship, as a closed chapter." She paused. "It is of necromantic origin."
-
-The word sat between them in the forest for a moment.
-
-"Manipulating the dead," Vincent said. He said it flat, without inflection.
-
-"Controlling. Raising. Directing." Marina looked at the place where the cauldrons had been. "Depending on concentration and application method. There are variations." She turned a soil sample in her fingers — she had crouched and taken it without fully registering that she was doing it, the reflex of a scholar when evidence was present. "The texts treated it as myth because no one believed anyone had achieved industrial production of necromantic compounds. That would require resources, methodology, infrastructure — it would require treating the production of a substance for raising the dead as a *manufacturing* problem."
-
-She looked at the ruts left by the carts.
-
-"Those were twelve full cauldrons," she said. "Those were not an experiment. That is production at scale."
-
-Vincent was quiet, running the same calculation she had, arriving at the same terminus.
-
-"The Corrupted Wood," he said.
-
-"A testing ground," Marina said. She stood, the soil sample in her palm. She looked at it. "Or a collateral effect. Someone has been applying necromantic compounds to this forest — to the soil, the fauna, the flora. The effects on living organisms that are not human are different from the effects on the dead, but the vector is the same. It alters things. It corrupts them in a specific way that has a specific signature." She looked at the treeline. "The corrupted beasts. The deliberate alteration I sensed in them. This is what that was. This forest has been a testing ground, and whatever they learned here, they have now begun producing at the capacity those twelve cauldrons suggest."
-
-She closed her fingers around the soil sample.
-
-"I have the formula to counteract this compound," she said. "I developed it theoretically, years ago, as part of my study of the texts — it seemed like useful work even if the substance was supposedly mythological." A pause. "But the counteracting formula requires materials in proportion to the compound being neutralized. Against twelve cauldrons produced at industrial scale, I do not have enough of anything. Not even close."
-
-Vincent processed this. "What would you need?"
-
-"Evelyn. The Guild's resources. The Church's resources." She thought. "Time. And the ability to produce at a scale that matches theirs." She was quiet for a moment. "If they deploy this in a populated area—"
-
-She didn't finish the sentence.
-
-She didn't need to.
-
-He looked at the direction the Indomitus Crusaders had gone. The white plate, the sunburst cross, the Arno Empire's finest — doing a convoy job without apparent awareness of what they were carrying.
-
-"The Crusaders," he said.
-
-"They didn't know," Marina said. She had arrived at the same reading he had. "No knight of the Indomitus order would knowingly escort necromantic materials. Their oath covers this explicitly — it covers this more explicitly than almost anything else. If they had known what was in those cauldrons, they would have burned the convoy before they accepted the escort contract."
-
-"Which means someone within the Arno Empire's court arranged the escort without disclosure," Vincent said. "Someone who needed the military authority of an Indomitus Crusader convoy to move materials through territory safely, and who understood that the Crusaders would need to be kept ignorant to agree."
-
-"Someone with access to Indomitus escort contracts and an interest in the materials reaching their destination." Marina looked at the ruts again. "Not the Empire itself, necessarily. The Empire's court is not a unified thing. It is a collection of competing interests — that is what the patchwork structure produces. Someone within that court, with the resources to commission industrial necromantic production, who benefits from—" she stopped.
-
-She turned to look at him.
-
-"Warfare," she said. "Wide-scale warfare. A continent at war produces—"
-
-"Bodies," he said.
-
-The word was quiet and had a great deal of weight.
-
-"The Eastern Arno Empire," Marina said, working through it as she spoke. "If word of necromantic substances being deployed by the Holy Arno Empire reaches the Eastern Arno — the people who define themselves as the true Arno descendants, who have built an identity on the sanctity of that claim — the response would not be diplomatic. It would be war. And then war on a continent scale draws in every party with an interest or a border. And the dead from that war—"
-
-"Feed the production," Vincent said.
-
-"Fuel it," Marina said. "The more the conflict spreads, the more material becomes available. The more material becomes available, the more of the dead can be raised. The more the dead are raised—"
-
-She stopped.
-
-"This is not a weapon of war," she said. "This is a plan to end what war normally ends as. Someone is trying to make conflict self-sustaining."
-
-The forest was very quiet around them.
-
-Vincent looked at the samples Marina had collected — the soil, the dead leaf, the corrupted tiger's chitin claw, sitting in her careful hands.
-
-"We need to go," he said.
+"All right," she said. "Let's see what frightened them."
 
 ---
 
-They moved through the forest at pace. Marina was quiet for most of the return journey, in the way she was quiet when she was working something through — not withdrawn, just occupied.
+They heard the wagons an hour later.
 
-"Queen Katherine will know what to do," she said, when they were perhaps an hour from the city's edge. The statement had the quality of someone choosing to hold onto something solid while the larger thing around it was unstable.
+Vincent touched her arm. They sank down together behind a fallen trunk, shoulder to shoulder in the wet leaves, and peered through the ferns.
 
-"She will," Vincent said.
+A clearing lay far below them, a good two hundred paces down the slope. A line of soldiers was filing into it.
 
-"She can manage this in a way that doesn't—" Marina paused, assembling it. "Whoever did this wants the information to come out in an uncontrolled way. A leak. A rumor. The Eastern Arno hearing that the Holy Arno used necromantic compounds in their territory and responding before anyone can provide context or evidence or a measured account." She looked at him. "If Her Majesty is the one who controls how this information is delivered — to the Eastern Arno, to the other kingdoms, to the Indomitus Crusaders themselves — the response doesn't have to be war. It can be an investigation. It can be targeted accountability rather than continental conflict."
+They were huge men in white plate armor edged with deep blue. On every breastplate blazed a golden cross with the rays of the sun behind it. They moved in perfect step. Even their horses walked in time.
 
-"That depends on being first," Vincent said.
+"Who are they?" breathed Marina.
 
-"Yes," she said.
+"Indomitus Crusaders." The back of Vincent's neck had gone cold. "The finest knights in Arno. They swear an oath to protect the innocent, and they'd rather die than break it."
 
-He considered the intelligence they were carrying. The scout reports that had brought them out here. The Arno agents in Guild custody who, under questioning, had given them pieces of a picture that was now resolving into something considerably larger than internal sabotage.
+*So what are they doing in our forest?*
 
-"Matthias," he said.
+There were forty of them, and they had twelve carts.
 
-"The Church's networks," Marina said, following his logic immediately. "If the Cardinal Primate reaches the Eastern Arno Church through ecclesiastical channels before the political channels carry the news—"
+On each cart stood a cauldron as tall as a man's chest. It was made of something that was neither stone nor clay, pale as bone, with a heavy lid sealed in lead. Thin green smoke leaked from around the edges. Where it drifted over the grass, the grass lay down.
 
-"The Eastern Arno Church and the Holy Arno Imperial Church despise each other on doctrinal grounds," Vincent said. "But they both despise necromancy rather more than they despise each other."
+Marina's fingers dug into the bark.
 
-Marina almost smiled, in the grim way that precision sometimes produced a kind of dark satisfaction.
+No ordinary ears could have caught a word at that distance. But the tea had given them both something better. Vincent closed out the drip of the leaves and the creak of the carts, one sound at a time, until the voices floated up to him, thin and clear, as if from the bottom of a well.
 
-"The Cardinal Primate reaches the Eastern Arno Church's patriarch directly," she said. "The patriarch ensures the Eastern Arno Emperor receives this as intelligence rather than accusation. As a shared threat from a faction within the Holy Arno court rather than as an act of the Holy Arno Empire itself." She walked for a moment. "It does not guarantee peace. But it removes the trigger."
+"*Vitellius,*" grumbled one of them. "*Stop humming.*"
 
-"If it works," Vincent said.
+"*It keeps me awake,*" said a younger one, cheerfully. "*And it's my wife's favorite. I promised her I'd know the whole song by the time I got home.*"
 
-"If it works," she agreed.
+"*You've been gone for two years.*"
 
-She was holding the soil sample and the chitin claw carefully in her closed hand, the way you held things you needed to get intact to where they needed to go.
+"*It's a long song, Aitus.*"
 
-"Evelyn will be able to tell us more from these," she said. "And I need the library — the Guild's library and whatever the Church will now share access to. If I am going to produce a counteracting compound at scale, I need to know the full scope of what they have produced. The formula can be scaled, but I need to know the variables."
+A few of the Crusaders laughed. Their captain, a scarred man with gray at his temples, raised a hand, and they fell silent.
 
-"You'll have it," he said.
+Something was coming out of the trees on the far side.
 
-She nodded, and they walked, and the city appeared ahead of them through the trees in the late afternoon light — its walls, its rooftops, the distant flags of the Guild fortress visible above the other buildings.
+Marina had heard it, too. She held her breath to listen.
 
-He watched her look at it. At the city she had come back to after five years away from people, that had given her a hostile Church and a Guild that had opened its doors and hunters who re-enacted her greatest hits on the courtyard benches and a head apothecary who thought she would go very far.
+---
 
-That was now also the place where the work she had been teaching herself alone in a forest for five years was going to be needed in a way she had not anticipated.
+They wore black hoods, pulled down low. There were nine of them, and they walked in a line, without a word.
 
-She walked toward it without slowing down.
+Vincent listened.
 
-He kept pace beside her.
+*Forty heartbeats among the soldiers. Two behind this log.*
+
+He turned his ears to the hooded men.
+
+*Thump. Thump.*
+
+He frowned. He listened again.
+
+*Thump. Thump.*
+
+All the hair stood up on his arms.
+
+Nine figures were crossing the clearing. He could hear one heart.
+
+"Vincent?" whispered Marina. "What is it? You've gone white."
+
+He put his lips to her ear.
+
+"Eight of them are dead," he said.
+
+She stopped breathing.
+
+The one in front, the one with a heartbeat, held up a scroll with a red seal. The scarred captain didn't take it.
+
+"*My men have been asking me what we're hauling,*" he said. "*I'd like to be able to tell them.*"
+
+"*Medicine for the soil, Captain Pulius.*" The voice under the hood was smooth and pleasant. "*It says so on your orders.*"
+
+"*It makes the horses sick.*"
+
+"*Then you'll be glad to be rid of it.*"
+
+The captain's jaw worked. For a moment, Vincent thought he would refuse. But he looked at the seal, and he stepped back, like a man swallowing something bitter.
+
+The eight silent figures went to the carts. Each of those cauldrons should have needed four strong men and a hoist. The dead things picked them up, one apiece, and carried them away into the dark between the trees. They came back for the rest. Their steps never changed.
+
+One of the sleeves slipped.
+
+The hand underneath was gray, and there were only three fingers on it.
+
+They left three smaller cauldrons on the grass in exchange, only half full. The Crusaders loaded them up. Nobody was laughing now. The young one, Vitellius, was staring after the hooded figures, and he had stopped humming.
+
+"*Eyes front,*" said Captain Pulius quietly. "*We're going home.*"
+
+As the last cart turned, its wheel struck a root. The cauldron lurched. A single bead of green liquid squeezed out from under the lid and dropped into the leaves.
+
+Nobody noticed.
+
+The wagons creaked away to the east. Silence came down again like a lid.
+
+---
+
+They waited for a long time before they moved.
+
+Marina went straight to the place where the drop had fallen. She crouched beside it and held her sleeve over her nose. There was a tiny ring of black in the leaves, and it was smoking.
+
+A little brown wren lay next to it.
+
+It had been dead for days. Its neck was broken, and its eyes had sunk in.
+
+"Don't touch that," said Vincent.
+
+"I won't."
+
+The green stain crept outward by the width of a hair. It touched the tip of one wing.
+
+The wren twitched.
+
+Marina's hand flew to her mouth.
+
+The wing jerked. The tiny claws opened and closed. With a dry crackle, the bird rolled over and stood up. Its head hung sideways against its breast. A sickly green light was shining in its empty eyes.
+
+It took one hop toward her.
+
+It opened its beak. No song came out.
+
+Vincent's sword was already in his hand, but Marina moved first. She snatched a specimen jar from her pack, clapped it over the bird, and slid the lid beneath it. She screwed it shut. She did it all very fast and very neatly, and then she sat down hard in the leaves and began to shake.
+
+He knelt and took her by the shoulders.
+
+"Marina. Look at me."
+
+"I read about it," she said. Her teeth were chattering. "It was in an old book, a history. It had a chapter on impossible things. Flying carpets. The fountain of youth. And *necromancy*. Raising the dead, and making them walk, and making them obey." She stared at the jar. "It said that nobody had ever done it. It said it was a story to frighten children."
+
+*Tap*, went the beak on the glass.
+
+*Tap.*
+
+---
+
+"The whole forest," she said, a little later. She had stopped shaking. She was pacing back and forth, and her words were coming faster and faster. "The bear, the scorpion, all those poor wolves. That's what this stuff does to the living. It twists them. I thought someone was trying to make monsters, but they weren't. The monsters were *spills*. This place is a workshop, Vincent. They've been practicing here for years, on anything that wandered in."
+
+"And now they've finished practicing."
+
+"Twelve cauldrons." She stopped dead. "One drop did that. *One drop.* And they had twelve of them, on carts, like barrels of beer."
+
+He looked at the black ring in the leaves. He thought about a city graveyard, and then he wished he hadn't.
+
+"Can you stop it?" he asked.
+
+She bit her lip.
+
+"I think so. I worked it out, years ago. If necromancy were real, how would you cure it? It was just a puzzle. I used to do puzzles in the winter, when the snow was too deep to go out." She pulled her journal from her belt and leafed back through it, to pages gone soft with age. The ink on them was a girl's round handwriting. "Here. It's here. It might even work. But I'd need a roomful of Moon Mushrooms, and I've got half a basket."
+
+"You've got more than a basket now," said Vincent. "You've got Evelyn, and the Queen's alchemists, and a Church that owes you a door."
+
+She looked up at him. A little color had come back to her cheeks.
+
+"Yes," she said. "I keep forgetting. I'm not by myself."
+
+---
+
+They walked fast, and then they ran.
+
+"The Crusaders didn't know," said Marina, as they splashed across a stream. "Did they? The captain hated it. And that young one, with the song for his wife..."
+
+"They'd have burned those carts on the spot. That's why somebody lied to them. He needed knights that nobody would dare to search." Vincent held a branch aside for her. "It was someone with the power to give orders to the best soldiers in the Empire. Someone right beside the throne."
+
+"But what's it all *for*? If you want Faryn's land, you send an army. You don't need this."
+
+He'd been asking himself the same thing. He thought about dead hands, lifting what living men couldn't. They never tired. They never ate. They never asked what was in the cauldron.
+
+*Where would you get more of them?*
+
+He slowed down. Then he stopped.
+
+"Who hates Arno the most?" he asked.
+
+Marina blinked. "Eastern Arno, I suppose. The books say it was all one empire, long ago. It broke in two, and both halves say that they're the real one."
+
+"What would they do if they heard that their rivals were raising the dead?"
+
+"They'd march," she said at once. "They'd call it a holy war. Everybody would have to choose a side. We would, too. The whole continent would..."
+
+Her voice trailed off.
+
+He saw the moment when it reached her. All the light went out of her face.
+
+"There'd be battlefields," she whispered.
+
+"Yes."
+
+"Thousands of soldiers, just lying there. And he'd come along behind with his cauldrons, and they'd get up again. They'd go and kill thousands more. And *those* would get up."
+
+The mist slid between the trees. Somewhere behind them, a branch broke.
+
+"He doesn't care who wins," said Marina. "He just needs them to fight. It's a war that feeds itself. It would never have to stop. Not until there was nobody left alive to..."
+
+She couldn't finish.
+
+Vincent held out his hand.
+
+It wasn't much, against a thing like that. She took it anyway, and she held on tight.
+
+"He needs a rumor," he said. "One rumor, in the wrong ear, and it all goes up like dry straw. So we have to get there before it does. If the Queen tells Eastern Arno first, calmly, with proof, then it isn't Arno's crime. It's one man's."
+
+"And the Cardinal Primate could write to their patriarch," said Marina slowly. "The two churches can't stand each other. But no priest alive would stand for *this*."
+
+"No," said Vincent. "They wouldn't."
+
+*Not if they knew.*
+
+He thought of the captain's bitter face, and of that red seal. Somebody was working very hard to make sure that nobody did.
+
+---
+
+They came out of the trees at sunset.
+
+The plain lay golden below them. Far off, the capital shone on its hill, with its red roofs and its thousand threads of smoke. The white flags were flying over the Guild. If he listened, he could just hear the evening bells.
+
+Down there, people were sitting down to supper. Somebody was probably singing.
+
+Marina stood and looked at it. The wind tugged at her hair, and the low sun woke that hint of red.
+
+"I spent five years learning things all by myself," she said. "I used to wonder what it was for."
+
+She drew herself up. Her fingers were still wrapped around his.
+
+"I think it was for this," she said.
+
+They started down the hill together.
+
+From the bottom of her pack, muffled by cloth and glass, came a small, patient sound.
+
+*Tap.*
+
+*Tap.*
+
+*Tap.*

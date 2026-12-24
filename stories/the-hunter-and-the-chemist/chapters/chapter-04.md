@@ -3,196 +3,476 @@ slug: chapter-04
 title: "Chapter 04 | She is My Cousin"
 ---
 
-She came out of the house with a single pack on her back and left the door unlocked.
+Marina left the door unlocked.
 
-He noticed the unlocked door and said nothing at first. She must have read something in his expression because she answered the unasked question as they started down the path.
+"Someone might get lost out here," she said, before Vincent could ask. "There's firewood by the hearth and food in the pantry. It would be a waste to lock it."
 
-"Anyone who gets lost in the forest and finds the house is welcome to rest there," she said. "There is firewood by the hearth and preserved food in the pantry. It would be a waste to lock it." She glanced back once at the house — the unremarkable stone walls, the tilted chimney, the ivy already reclaiming the edges — and then she faced forward and did not look back again.
+She had changed into a black traveling dress with a straight collar and deep cuffs. It was modest and simple, and it fit her very well. Her dark brown hair was tied back with a ribbon. With a pack on her shoulders and a journal at her belt, she looked like a young scholar on her way to her first lecture.
 
-She had changed from last night's dark dress. What she wore now was black as well, but different in character — a traveling dress, long-skirted and neatly fitted, with a straight collar and deep cuffs. Modest and precise in its cut. But there was something in the fabric, in the line of it, that accomplished the peculiar trick of being both entirely proper and quietly striking. She moved in it the way someone moved in clothes they had made or chosen themselves, with no self-consciousness about how she appeared.
+Vincent noticed all of this in about one second. Then he studied a tree.
 
-A scholar, Vincent thought, was what it called to mind. Someone with somewhere to be and something to contribute when she arrived.
+At the edge of the clearing, Marina looked back.
 
-He adjusted the crossbow on his back and fell into step beside her.
+The house stood quietly in the morning light, a boulder sticking out of its side.
 
-The forest let them go without ceremony.
+"Thank you for looking after me," she told it.
 
----
-
-They came to the first village by midday of the second day.
-
-It had the particular quiet of a place that was healing but hadn't finished. The fields at the village edge were the color of ash in long patches — the blighted soil the Crimson Witch had left in her wake, where nothing grew and nothing would for some time yet without help. The cattle pens held half the animals that the register on the village gate listed. The people who came out to meet them moved with the careful energy of those who had been ill and were not quite past it.
-
-The village head, a tired man with capable hands and an expression that had learned not to hope too quickly, listened to what Vincent reported, confirmed the marks against the Guild contract, and pressed a small coin purse into his hands with a grip that communicated rather more than the money itself.
-
-"Her Majesty's restoration teams will follow," Vincent said. "Within the fortnight."
-
-The man nodded and said nothing, which was a kind of answer.
-
-Marina was already across the square.
-
-She had found the village's informal gathering point for the sick — a long bench along the wall of the community hall, where several people sat in various states of recovery from whatever the Crimson Witch's experiments had left in their bodies. She was crouched before an older woman, not touching, just talking, asking the kind of specific and interested questions that made people feel that their symptoms were worth describing precisely. She had produced a small journal from her pack and was writing things down with a stub of charcoal.
-
-He watched her work for a moment.
-
-By evening, she had made two separate preparations from what she was carrying — things she measured out carefully, brewed with water from the well she had tested first, and distributed with clear instructions on timing. She spent an hour with the farmer who had asked about the soil, walking the edge of the blighted field with him, crouching to examine samples, explaining in terms he could apply himself rather than terms that required her continued presence to implement.
-
-"She your partner?" the village head asked, coming to stand beside Vincent.
-
-"Cousin," Vincent said. "Chemist. Herbologist. I brought her for this specific mission — the Witch used alchemical methods, we needed someone who understood them from the other side."
-
-The man looked at Marina — now making a small child laugh by producing a pressed flower from her journal and balancing it on the tip of his nose — and then at Vincent.
-
-"Good call," he said simply.
+Then she turned around, and she didn't look back again.
 
 ---
 
-They followed the same pattern across the second village and the third. Three days of work, gradual and practical: Guild contract confirmed, money collected, Marina with her journal and her preparations moving through each community like something the community hadn't known it needed until it arrived.
+They smelled the first village before they saw it.
 
-She was tireless about it. Not in the manner of someone performing virtue, but in the way of someone who had spent five years teaching herself things that now had somewhere useful to go.
+Smoke. Sickness. And under it all, something dry and dead, like an old tomb.
 
-The people did not fear her. That was the thing he kept noticing.
+The fields lay gray on both sides of the road. There wasn't a weed in them. There wasn't an insect. In the square, people sat wrapped in blankets under the noon sun and shivered. A dozen physicians and alchemists in the Queen's blue coats moved among them with hollow eyes.
 
-She told no one about the oak tree, or about catching the axe, or about any of the events of that morning in the clearing. She was simply the cousin — the traveling chemist, the herbologist — and she helped with what she knew, and she listened to people talk, and she laughed easily at things that were actually funny, and she asked about their families and their fields with what appeared to be genuine curiosity.
+One of them, a young man with stained fingers, was pouring a bucket of silver liquid over a patch of soil. It hissed, bubbled, and sank in.
 
-He watched her grow, over those three days, in some way that was difficult to name precisely. Not taller. Not louder. Just — more present. More at ease. The careful stillness she had worn during their first conversation, that of a woman who had long practiced not taking up too much room, began to loosen at the edges.
+Nothing changed.
 
-She was, he concluded, someone who had been badly missed by the world, without the world knowing she was gone.
+He stared at it. Then he sat down beside the bucket and covered his face.
 
----
+"Is she dead?" somebody asked.
 
-On the fourth morning they turned south and east, toward the capital.
+It was the village head, a thin, tired man leaning on a stick. He had seen Vincent's sword.
 
-He encountered a pair of hunters he knew on the road before noon — former colleagues, working a contract in the region, heading back the same direction. They were surprised to see him with company, and said so with the frankness that hunters generally managed because tact was a luxury that the job rarely made time for.
+"She's gone," said Vincent. "She won't be coming back."
 
-"Cousin," Vincent said. "Marina. She joined me for this mission — herbology and chemistry. She's going to partner with me officially when we're back."
+A murmur ran through the square. One woman began to sob. The village head closed his eyes, and his grip on the stick trembled.
 
-He watched them greet her. Watched the way they adjusted, within about sixty seconds, from polite-to-the-boss's-relative to genuinely-including her in the conversation — because she asked two specific questions about their current contract that made clear she was paying real attention and had something worth offering, and that was always the currency that worked with hunters.
+"Thank you," he said. Then he looked at the gray fields, and his voice went flat. "It's good to know who won't be starving us next year."
 
-By the time their paths diverged at the crossroads two hours later, one of them had given her the name of a plant he'd been trying to source for his wife's chronic joint ailment, and she had promised to send a prepared batch through the Guild's internal post when she had the materials.
+Vincent had no answer. This was the part he had never been able to fight.
 
-She was quiet for a few minutes after they parted. Then she said, not looking at him: "They were kind."
+When he turned around, Marina wasn't there.
 
-"They're good hunters," he said.
+She was kneeling in the dead field, sleeves rolled to the elbow, with a pinch of gray dust on the tip of her tongue.
 
-"Yes." A pause. "It has been a long time since people were simply — kind."
+"Miss!" The young alchemist scrambled up in horror. "Don't *eat* that!"
 
-He didn't answer. There was nothing useful to add, and she hadn't asked him to add anything. She walked with her chin up and the morning light on her face, and after a while she started pointing out plants along the roadside and explaining what they were useful for, which she seemed to do when she was in a good mood.
+"How many times have you cleansed it?" she asked.
 
-He listened.
+"N-nine. We've tried everything. It must be some poison we've never seen, but we can't wash it out."
 
----
+"You can't wash it out because it isn't poison." Marina held up her fingers. "I watched her do this to my garden. She didn't put anything in. She drank it dry, and she sealed the wound behind her so nothing could get back in. This soil isn't sick. It's starving, and it can't open its mouth."
 
-The capital announced itself before it appeared — in the growing density of cart traffic on the road, in the smell of a thousand fires and a hundred thousand people that the wind carried ahead of its walls, and finally in the walls themselves, rising above the treeline with the calm, indisputable solidity of something that had been built to endure.
+The alchemist's jaw dropped.
 
-The city gate was managed chaos: merchants and travelers and carters and livestock and three different languages at once. Marina walked through it with the expression of someone recalibrating, taking everything in at a measured pace — the volume, the press of people, the sheer accumulated noise of civilization going about its business. She didn't seem overwhelmed. More like someone reading a text she had almost but not quite forgotten.
+"The fevers come back too, don't they?" she went on. "It's the same thing. You're giving them medicine, and it has nowhere to go."
 
-They moved through the crowded streets. He knew the route well enough to take it without thinking, which left him free to watch her take in the city — with the quiet, noting attention of a scholar in a new library.
+She was already pulling jars out of her pack. The shy woman who had tripped over her words at breakfast was gone. Her eyes were bright, and her hands were quick and sure.
 
-Then the Guild came into view above the rooftops.
+"I need a big pot," she said. "Clean water, wood ash, and someone who can grind quickly. Vincent, the mushrooms, please."
 
-He heard her go still for a half-step.
+He handed her the basket.
 
-The Hunter's Guild had not been built to be charming. It had been built to be unignorable. Five storeys of dressed stone, crenellated walls, an arched gate reinforced with iron banding, and four towers at each corner that served purposes both practical and declarative. In the right light and the right company, a person could easily mistake it for a military fortress — which it was, among other things, and which it had earned the right to look like.
-
-Above the gate, and from each of the four towers, flew the Guild's flag. White ground, clean and bright. A sword and a crossbow crossed beneath a crown. No border, no embellishment. The kind of design that did not need to explain itself.
-
-"It's enormous," Marina said.
-
-"It was smaller once," Vincent said. "In the fifth year of Queen Katherine's reign, Chancellor Robert led an insurrection. He had the city's garrison behind him and two of the three palace gates." He watched her face as he talked. "The royal family had perhaps forty minutes before the palace fell. The Guild took them in."
-
-"Here?"
-
-"Here. The fortress withstood the siege for eleven days until the loyalist forces could organize and move. Chancellor Robert was taken at the city's east gate. He is currently a permanent guest in one of Her Majesty's less comfortable towers." He nodded toward the walls ahead. "After that, the Queen expanded the Guild — funding, reinforcement, the new towers, the east wing. She said it was practical. The Guild said it was an honor." A pause. "Both things were true."
-
-Marina studied the flag above the gate.
-
-"She sounds like a remarkable woman," she said.
-
-"She is," he said, and said it simply, without elaboration, in the way one stated a thing that simply was.
+*So that's what she looks like when she isn't lonely.*
 
 ---
 
-Inside was the organized complexity of a large institution that had learned, over ten years, to function. Hallways with posted mission boards, apothecary smell from the east corridor, the clang of training in a courtyard somewhere below. Hunters moving through with the efficient, economical body language of people who were either resting or working and had little use for the space between.
+She worked until the stars came out.
 
-He introduced her to the ones they passed. Cousin, chemist, herbologist, prospective partner. She shook hands with a pair of brothers who worked exclusively together and competed on everything except mission success, where they were oddly cooperative. She was introduced to a young woman who had met her hunter husband mid-mission — something involving a nest of things that were better not described in a hallway — and they had been partners in every sense since. She nodded at a gray-haired man who had been hunting alone for twenty years and was visibly trying to remember whether he had manners.
+She ground the Moon Mushrooms into a paste that glowed faintly in the dark. She brewed and tasted and frowned, poured the whole pot away, and started again. The Queen's alchemists crowded around her with their notebooks. By midnight, they were arguing with her like old friends.
 
-Each time, Vincent watched her land with people. She was good at it — at the moment of adjustment, at finding what a person wanted from an introduction. With the brothers she was quick and specific. With the married pair she was warm. With the gray-haired solitary she was simply honest, and he appreciated that most.
+Vincent carried water and kept the fire going. Nobody had ever asked the Guild's finest hunter to stir a pot before.
 
-She was cheerful by the time they reached the main office. Not performed cheerfulness — the real variety, sitting differently in the shoulders and the step.
+He stirred it.
 
----
+"Good hands, that one," said the village head, lowering himself onto the bench beside him. He nodded at Marina. "Your wife?"
 
-Aaron Ironshield's office was at the building's center and had the air of a room that had accumulated its character through use rather than decoration. Maps on every available wall surface, notes in several hands layered over each other on the desk, two swords on a stand in the corner that he had stopped carrying five years ago but couldn't bring himself to put away. He was a broad man gone somewhat to solidity in his mid-fifties, with a face that had the lines of someone who had spent a long time paying attention to things and laughing at them in roughly equal measure.
+Vincent dropped the ladle.
 
-He looked up when they came in, and the lines around his eyes deepened.
+"Cousin," he said.
 
-"Vayne," he said. "Tell me something good."
+"Cousin?"
 
-Vincent set the Guild-sealed evidence pouch on the desk — documentation, the purification stone's log, the signed affidavits from each village head.
+"She's my cousin. She's a chemist. I brought her along for the mission."
 
-Aaron untied it, read the top document, and leaned back in his chair with the expression of a man who had just resolved something that had been bothering him at an hour of the morning when grievances accumulate weight.
+"Ah," said the old man. He looked at Vincent's ears, which had gone slightly red. "Of course."
 
-"I have never," he said, with great feeling, "wanted anyone neutralized quite as much as I wanted that woman neutralized. She caused me eleven weeks of paperwork, three emergency reports to Her Majesty, and a letter of complaint from a Duke whose estate was upwind of the worst-affected village." He opened his desk drawer and produced a substantial coin pouch, which he slid across the desk. "With the Guild's sincere compliments."
+Across the fire, Marina had stopped grinding.
 
-He then looked at Marina, who had been standing a polite half-step back during the professional portion of the exchange.
+She didn't say a word. She only raised her eyebrows at him.
 
-"And who is this?" he said, and his voice shifted register into the warmer, more interested key he used for most things that weren't administrative problems.
+*I'll explain later*, he tried to tell her with his face.
 
-"My cousin," Vincent said. "Marina. She joined this mission for the alchemical elements — the Crimson Witch's methods required someone with herbology and chemistry to properly assess the aftermath. She's proven more than capable."
-
-Aaron's eyebrows rose by a measured degree. "I did not know you had a cousin," he said, with the mild interest of someone who had known Vincent for a decade and was filing this detail in a space he had not previously reserved.
-
-"She keeps to herself," Vincent said.
-
-"Clearly a family trait," Aaron said pleasantly, and offered Marina his hand across the desk. "Aaron Ironshield. Guild Master. Second of that title, the first having retired to grow vegetables somewhere on the eastern coast. Welcome to the Guild."
-
-She shook his hand with the directness she brought to most things. "Thank you. The Guild's work in those villages — the restoration effort — the people speak well of it."
-
-"The people are generous," he said. "We are frequently too slow." He sat back. "Vincent tells me you're looking to come aboard."
-
-"I would like to be useful," she said. It was, Vincent thought, exactly the right thing to say to exactly this man.
-
-Aaron looked at her for a moment with the evaluating expression he used on contracts before he signed them. Then he nodded, as though something had resolved satisfactorily.
-
-She was registered as Vincent's field companion before the afternoon was done — official Guild status, stipend, the legal protections that came with the crown's charter. And, after a brief meeting in the apothecary wing that lasted longer than anticipated, she was additionally registered under the Guild's head apothecary, Miss Evelyn, for work during off-field periods.
-
-Evelyn was a compact woman of precise movements and an accent that placed her four provinces east, who had run the Guild's medical and alchemical operations for eight years without audible complaint about anything except the quality of the drying racks in the east storage room. She had examined Marina's journal during the meeting — the one with the notes from the three villages, with the preparations and their outcomes — with the focused silence of someone reading primary research.
-
-"Your methodology is entirely self-taught?" she asked, at one point.
-
-"Yes," Marina said. "From books, mostly. And trial and error."
-
-Evelyn looked at a particular page. Then another. "This combination here — the soil remediation compound — where did you derive this?"
-
-"I noticed that the specific contamination pattern the Witch used matched the residue of a particular dark alchemical process, so I looked for a compound that would neutralize that residue at the molecular level rather than try to outcompete it biologically." She paused. "I think I would have got there faster with a better library."
-
-Evelyn set the journal down. "Your knowledge is unorthodox," she said. "And very refreshing." Then, with the manner of someone making a business decision: "I think you will go very far under correct guidance. The question is whether you can tolerate being guided."
-
-Marina considered this seriously. "I think I can tolerate learning things," she said. "If that is what you mean."
-
-Evelyn appeared satisfied. The arrangement was confirmed.
+She bent over her bowl again. Her shoulders were shaking.
 
 ---
 
-Aaron himself led them to Vincent's quarters, which were in the building's west wing — a room that had always been spacious enough to suggest that the Guild had decided early on that its finest hunter should have the space to exist in without feeling stored.
+A shout woke him at dawn.
 
-It was larger now than when he had left for the northern contract. Someone had anticipated. A second bed stood against the room's far wall, neatly made. A vanity table with a small mirror had been added beside the window. A wardrobe had appeared that had not previously been there, solid and of better quality than the room's other furnishings, as though the Guild had reached for something appropriate.
+He was on his feet with his sword half drawn before he understood that it was a happy sound.
 
-Aaron indicated this with a sweep of his hand and said nothing about it, which was characteristic.
+The whole village stood at the edge of the gray field. No one was speaking. They had left a circle in the middle, and Marina knelt inside it with mud on her cheek and dark rings under her eyes.
 
-He left them to it.
+In front of her, the soil was brown.
 
-Marina set her pack down and stood in the room for a moment, looking at the new bed, the wardrobe, the vanity table. She ran one hand along the edge of the vanity and looked at the window, which faced west and would catch the afternoon light, and the view, which was a courtyard with a stone fountain that worked reliably except in deep winter.
+It was only a small patch, no wider than a tabletop. And in the center, thin as a thread, stood a single green shoot.
 
-"Rest," Vincent said. "However long you need. When you're ready, I'll show you around — the Guild, then the city."
+The young alchemist was crying openly.
 
-She turned from the window. The afternoon light was behind her, and her expression was one he had not quite seen before — not the warmth she had shown at the door of her forest house, not the careful practicality she had carried through the villages. Something quieter than either. Something that did not quite have a name, but that had the shape of a person who had come back, after a long time, to somewhere they belonged.
+"It'll take a season," Marina said, "and you'll need a lot of it. But I've written down every step. You can make it without me."
 
-"Thank you," she said. "For this."
+The village head let go of his stick. He got down on his knees, slowly and painfully, and touched the little leaf with one finger.
 
-"Get some rest," he said, and went to sit at his own desk, which had two weeks of notes to organize and one contract report to complete before morning.
+Then he took Marina's muddy hand and pressed it to his forehead.
 
-Somewhere outside, the city went about its considerable business.
+She went completely stiff.
 
-The fountain in the courtyard ran.
+She stared at the top of his gray head. She stared at the people around her, at all those faces.
+
+They were smiling at her.
+
+Her eyes found Vincent's over the crowd, wide and lost, as if she were asking him what to do.
+
+He smiled, too.
+
+*Get used to it.*
+
+---
+
+In the second village, there was a farm with an empty pasture.
+
+Sixty mounds of earth lay along the fence. An old man sat on the gate and looked at them. His skin hung loose on his big frame, and his hands were still blistered from the shovel.
+
+He watched Vincent come up the path.
+
+"Did you get her?"
+
+"Yes," said Vincent.
+
+The farmer nodded. He didn't smile. He just breathed out, long and slow, as if he had been holding it in for months.
+
+Marina brought him a cup of her tonic. She didn't tell him that things would be all right. She climbed onto the gate and sat next to him.
+
+"What were their names?" she asked.
+
+The old man turned to look at her.
+
+"Bess," he said, after a while. His voice was rough. "Bess was the first. My granddad's. They were all named after her, one way or another."
+
+He told her about every one of them. It took all afternoon.
+
+When he had finished, she showed him how to feed the soil. By morning, there was grass on the first grave.
+
+A neighbor came by with a calf on a rope, a skinny brown thing with enormous eyes.
+
+"She needs a pasture," the neighbor said gruffly. "Mine's no good. You'd be doing me a favor."
+
+The old farmer looked at the calf. The calf sneezed on him.
+
+He put his arms around its neck and hid his face there.
+
+Vincent had to go and check on something behind the barn. It took him several minutes.
+
+---
+
+On the road out of the third village, they found a cart in the ditch.
+
+Its wheel had cracked. Four men were heaving at the frame, red in the face, and it wasn't moving an inch.
+
+Marina's hands twitched.
+
+She could have lifted it with two fingers. She took half a step forward and stopped. The color drained out of her cheeks.
+
+Vincent remembered another cart, and a man who had never come back for it.
+
+He walked past her, took hold of the frame, and lifted. The cart came out of the ditch with a pop of mud.
+
+"Sir Vayne!" one of the men gasped. "They said you were strong, but..."
+
+"I ate a good breakfast," said Vincent.
+
+They walked on in silence. The road wound through a yellow field, and larks sang above it.
+
+"I should have helped them," Marina said at last. She was looking at her feet. "You told me I didn't have to hide. But they were so kind to me, Vincent. They gave me *jam*. I didn't want to see their faces change."
+
+"Then don't show them yet."
+
+"You aren't angry?"
+
+"It's your secret. You decide who gets to have it." He shifted the crossbow on his back. "When you're ready, tell them. Until then, I'll lift the carts."
+
+She didn't answer for a long time.
+
+Then something bumped against his arm. She'd moved closer, just a little, so that her sleeve brushed his as they walked.
+
+"So," she said. "*Cousin*."
+
+Vincent looked straight ahead.
+
+"He asked if you were my wife. I panicked."
+
+"You fought a witch without blinking."
+
+"I had a sword for that."
+
+Marina laughed so hard that the larks flew away.
+
+---
+
+The capital rose out of the plain like a mountain.
+
+White walls. Red roofs, climbing the hill in their thousands. The smoke of countless chimneys. The gates swallowed carts, cattle, and people by the hundred, and the noise of it rolled down the road to meet them.
+
+Marina grabbed Vincent's sleeve. She didn't let go of it for six streets.
+
+"There are so many of them," she breathed.
+
+"Too many?"
+
+She shook her head. A baker shouted. Children raced past with a barking dog. A flower seller winked at her, and she turned to watch the woman go by until she nearly walked into a horse.
+
+"No," she said. "I forgot how loud it was. I missed it."
+
+Then she looked up, and her mouth fell open.
+
+The Hunter's Guild stood above the rooftops, five floors of dark stone with a tower on each corner and a gate banded in black iron. White flags snapped in the wind, each marked with a sword and a crossbow crossed beneath a crown.
+
+"That's a fortress!"
+
+"It had to be," said Vincent. "Six years ago, Chancellor Robert turned the garrison against the Queen. She had less than an hour to get out of the palace. We took her in, and we shut the gate."
+
+"What happened?"
+
+"Eleven days of siege."
+
+He looked at the main stairway through the open doors. The new stone was still paler than the old.
+
+"On the ninth night, he sent things over the walls that weren't men. We put every civilian on the top floor and held the stairs until help came. We lost the stairs."
+
+He didn't say what else they'd lost.
+
+Marina squeezed his sleeve.
+
+"But not the Queen," she said softly.
+
+"No. Not the Queen."
+
+He nodded at the walls.
+
+"When it was over, she walked through the whole fortress with a notebook. She asked every survivor the same question. *What did we run out of? What broke first?* Then she rebuilt the place around the answers."
+
+He pointed them out as they crossed the yard.
+
+"The well went foul on the fourth day. Now there are three, all dug inside the walls. We were down to boiled leather by the eighth, so the new cellars hold enough grain for a year. The gate nearly gave way, so there's a second one behind it, and a killing ground in between."
+
+Marina turned in a slow circle, trying to see it all. "And the towers?"
+
+"There were blind spots under the old walls. That's how those things climbed up. From the four towers, there isn't a stone we can't see or shoot at." He paused. "There's an infirmary below ground now, too. And a second staircase."
+
+Every improvement had a day attached to it. Most of them had names.
+
+"The Queen called it practical," he said. "The Guild called it an honor."
+
+"Which was it?"
+
+"Both."
+
+Marina looked up at the dark walls again. This time, she didn't look frightened of them.
+
+"Eleven days," she murmured. "How long could it hold now?"
+
+"Nobody's been foolish enough to find out."
+
+---
+
+"Vayne's back!"
+
+"Hey, Vayne! Who's *that*?"
+
+The entrance hall smelled of leather, steel, and stew. Hunters looked up from the mission boards and the long tables, and every one of them stared at Marina.
+
+Vincent felt her shrink.
+
+"My cousin," he said. "Marina. She's a chemist."
+
+A broad-shouldered woman with a scarred lip leaned on the shoulder of a skinny man with an eyepatch. They wore matching wedding rings.
+
+"Cousin," said the woman.
+
+"Cousin," her husband agreed solemnly. "I used to be your cousin, didn't I, dear?"
+
+"For nearly a month."
+
+Vincent walked faster.
+
+But Marina had stopped. She was looking at the skinny man's hand, which he held curled against his chest.
+
+"Does that hurt more when it rains?" she asked.
+
+He blinked his one eye. "How'd you know that?"
+
+"The knuckles. I have a salve for it. It smells terrible, but it works." She was already digging through her pack. "Twice a day, with warm water, not hot."
+
+He rubbed some on. He opened his hand. He closed it.
+
+He opened it again, all the way, and his wife stopped smiling.
+
+"He hasn't done that in two years," she said quietly.
+
+After that, nobody asked about the cousin business. They were too busy forming a line.
+
+---
+
+Aaron Ironshield laughed for a full minute.
+
+He was a bear of a man in his fifties, with a gray beard, a broken nose, and deep lines around his eyes. Maps covered his office from floor to ceiling, and a pair of old swords rested on a stand in the corner.
+
+"I had to write *eleven* reports about that witch," he said, wiping his eyes. "And a duke sent me a letter because the smell ruined his garden party. Vayne, I could kiss you."
+
+"Please don't."
+
+Aaron chuckled. Then, little by little, the laughter went out of him. He laid his hand on a thick stack of papers at the corner of the desk.
+
+"I read every name in these," he said. "Every village. Every child."
+
+The room grew quiet.
+
+"I've signed hundreds of contracts since I took this chair. I never hated the things we hunted. You don't hate a wolf for being hungry. It's a job, and somebody has to do it." His fingers curled into a fist on top of the reports. "But her? I wanted her brought to justice, Vayne. In chains or in ashes, I didn't care which. It's the first time I've ever felt that way as Guild Master, and I didn't much like it."
+
+He glanced at the two old swords in the corner.
+
+"There were nights I nearly took those down and went after her myself."
+
+"She begged, at the end," said Vincent. "I asked her for the name of the first village. She couldn't remember it."
+
+Aaron shut his eyes for a moment. Then he picked up the whole stack, dropped it into a drawer, and pushed the drawer closed.
+
+"Then it's finished," he said. "Good."
+
+He let out a long breath, and his shoulders seemed to come down an inch. He tossed Vincent a heavy purse. Then he turned to Marina, and his gaze sharpened.
+
+"And you're the cousin."
+
+"Y-yes, sir."
+
+"Ten years I've known this man. He's never mentioned a cousin."
+
+"We're a quiet family," said Vincent.
+
+"Hm."
+
+Aaron held out his hand. Marina took it.
+
+He didn't let go right away. The humor left his face, and for a few heartbeats, the old hunter stood perfectly still, listening to something nobody else could hear.
+
+*He's reading her.*
+
+Marina knew it, too. She held her breath.
+
+Then Aaron smiled, and it reached all the way to his eyes.
+
+"Well," he said gently. "There's nothing in there but sunshine. Welcome to the Guild, Miss Marina."
+
+He pulled a thick leather book from a drawer and opened it on the desk. It was the companions' register. Vincent's name was there, near the top of a page. The space beside it had been empty for ten years.
+
+Aaron dipped a pen and offered it to her.
+
+"I'd nearly given up on that line," he said.
+
+Marina wrote her name. She did it slowly, in small, neat letters, and when she had finished, she kept looking at it.
+
+*Vincent von Vayne. Marina.*
+
+The door flew open.
+
+"Where is she?"
+
+A small woman marched in, waving a letter. She had round glasses, ink on her nose, and black hair pinned up with two pencils. The white coat of the Guild's apothecary nearly reached the floor.
+
+"The Queen's alchemists wrote to me," she said. "Three of them, on the same day! They say some girl walked out of the forest and fixed in one night what they couldn't fix in months. With *mushrooms*!"
+
+"Evelyn," said Aaron, "this is—"
+
+"You!" Evelyn seized Marina by both hands and glared up at her. "Who was your teacher?"
+
+"I d-didn't have one. I read books. And I made a lot of mistakes."
+
+Evelyn's glasses slid down her nose.
+
+"Self-taught," she whispered. She sounded as if she had found a dragon's egg. "Your methods must be a disgrace. I want to see all of them. You start tomorrow."
+
+Marina looked at Vincent. Her eyes were shining.
+
+"I start tomorrow," she told him, as if he might not have heard.
+
+Aaron cleared his throat.
+
+"If I may do *my* job for a moment," he said.
+
+Evelyn let go of Marina, with some reluctance. Aaron stood up, straightened his coat, and rested one hand on the open register. When he spoke again, it was in the deep, formal voice of the Guild Master.
+
+"Marina. By the charter of Her Majesty Queen Katherine, I name you field companion to Vincent von Vayne. When he takes a mission, you go with him. You share the danger, and you share the reward. The Guild will stand behind you as it stands behind any hunter."
+
+Marina's back went very straight.
+
+"And when you're not on a mission," he went on, "you'll serve as an apothecary of this Guild, under Miss Evelyn." The formal voice softened. "But only if you're willing to lend her a hand. That part is a request, not an order."
+
+"Say yes," hissed Evelyn.
+
+"Yes!" said Marina. "I'm willing. To both. To all of it!"
+
+"Then it's official." Aaron pressed the Guild's seal onto the page beside her name, a sword and a crossbow beneath a crown. "Heaven help you. You'll be working for the two most stubborn people in this building."
+
+"Who's the other one?" asked Vincent and Evelyn at the same time.
+
+---
+
+Aaron showed them to the west wing himself. He opened Vincent's door with a flourish.
+
+Vincent looked inside.
+
+There was a second bed. There was a wardrobe, and a small vanity table with a mirror. There was a vase of fresh flowers by the window.
+
+"We're short on rooms," said Aaron. He didn't look sorry at all. "I thought, well, since you're *cousins*."
+
+He strolled away, whistling.
+
+*I'm never going to hear the end of this.*
+
+Marina walked slowly into the room. She touched the mirror. She touched the flowers. Below the window, a stone fountain splashed in the courtyard, and hunters were laughing beside it in the evening sun.
+
+She sat down on the bed and bounced once.
+
+*Creeeak.*
+
+"Oh," she said. "It really is terrible."
+
+"I warned you."
+
+She bounced again, and smiled, and then all at once she was crying.
+
+Vincent froze in the doorway.
+
+"It's nothing," she said, rubbing her eyes. "I'm happy. It's just that when I sleep tonight, I'll be able to hear people."
+
+He didn't know what to say to that. So he sat down on his own bed, across from hers, and began taking off his boots.
+
+"Some of them snore," he told her.
+
+She laughed through her tears.
+
+Outside, the lamps came on, one by one, all across the city.
+
+---
+
+Three streets away, in a tavern with no sign, a man with a broken nose slammed down his cup.
+
+"I'm telling you, she took my own sword and hit me with it! And Rolf threw an axe at her. She *caught* it!"
+
+The other drinkers roared with laughter. Someone threw a crust at him.
+
+Only one man didn't laugh.
+
+He sat in the corner in a beggar's filthy rags, with his head bowed. Nobody had looked at him all evening. Nobody ever did.
+
+He got up, shuffled over, and set a silver coin on the table. His fingernails were very clean.
+
+"What a story," he said softly. "Let me buy you another drink, friend."
+
+He smiled.
+
+"Tell me more about this woman."

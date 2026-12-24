@@ -3,202 +3,388 @@ slug: chapter-05
 title: "Chapter 05 | Her Strength"
 ---
 
-Marina's first official assignment from the Guild came the morning after her registration, in the form of a brief, neat note slid under their room's door before dawn.
+The note came under the door before sunrise.
 
-*Herb collection — Aldecap Forest perimeter. Priority specimens listed below. See Head Apothecary for details. — E.*
+*Herb collection. Edge of Aldecap Forest. Seven plants, list below. Bring them back fresh or don't bring them back at all.*
 
-Below the note was a list in Evelyn's small, precise handwriting: seven plants, each with the common name, the alchemical notation, and a brief annotation about condition and quantity. The annotations themselves were informative, particularly the final one, which read: *do not approach the interior. The corruption does not respect credentials.*
+*Do NOT go into the interior. The corruption does not care how clever you are.*
 
-Marina read it twice over her morning tea, made a small note in her journal, and started organizing her pack.
+*— E.*
 
-Vincent had been assigned as escort. When Aaron had told him this, he had accepted it without comment, because there was nothing professionally objectionable about the assignment. He had also thought, privately, that the nature of the escorting might flow in an unexpected direction from what the paperwork described, given what he had seen Marina do to a bear-sized oak tree with her bare arms four days ago. But that was not the kind of observation one put in a formal response to the Guild Master.
+Vincent read it twice, yawning. Then he looked across the room.
 
-He buckled his crossbow, left the room, and found Marina already in the hallway with her pack settled and her journal clipped to her belt, looking alert and ready in the particular way of someone who had been waking up before dawn for five years and had no particular complaints about it.
+Marina was already dressed. Her pack was buckled, her journal hung at her belt, and she was sitting on the edge of her terrible bed with her hands on her knees.
 
----
+"How long have you been awake?" he asked.
 
-The city was not fully awake when they left.
+"Not long," she said.
 
-The main thoroughfares held the particular quality of early morning — the in-between hour when the previous day had genuinely ended and the next had not yet accumulated momentum. The only industry fully committed to operating was the blacksmiths along the market road, their forges already running, the sound of hammer on metal coming through the stone walls before you could see the light of the furnaces. The smell of hot iron was oddly pleasant in the cool air.
-
-The city gate watch came to attention when Vincent approached. He had the particular relationship with the city's official personnel that came from a decade of clearance — Her Majesty's direct order, which had been issued three years into his Guild service and renewed annually without discussion, and his own accumulated reputation, which had its own weight entirely separate from any paperwork. The watch officer gave a nod that was both greeting and acknowledgment, checked Marina's new Guild registration card briefly and returned it, and waved them through with the efficiency of people who had somewhere else to be and other things to watch.
-
-The road south opened ahead of them in the morning light.
+There were three empty teacups beside her.
 
 ---
 
-Aldecap Forest had been something else before it was the Corrupted Wood — something old and deep and simply itself, the kind of forest that accumulated names and stories over centuries by being present long enough for things to happen in it. Whatever had begun the corruption was not recent, and not, by most expert assessments, finished. The Guild kept a standing advisory on the interior, which advised hunters to treat it as an active threat zone and not to pursue contracts inside it without adequate preparation and explicit authorization.
+The city was still half asleep when they left it. Only the blacksmiths were up, and their forges glowed red along the market road. At the south gate, the guards took one look at Vincent and waved him through.
 
-The perimeter was different. The corruption had a shape, an edge, and outside that edge the forest was ordinary enough — dense, shaded, with the particular silence that deep canopy produced and the particular smell of a place that had been left alone.
+Marina stopped. "Don't you have to show them your papers?"
 
-They arrived at the designated collection area by midmorning.
+"The Queen gave me leave to come and go as I please, day or night," he said. "She signed the order in my third year with the Guild, and she's renewed it every year since."
 
-Marina stopped at the treeline, looked at the light filtering through the canopy, and then set down her pack and opened it with the methodical care of a person who had a system and trusted it. She produced collecting cloths, her small specimen jars, a folding-handled tool for root work, and her journal.
+"Why?"
 
-Then she walked into the trees.
+"I was chasing something with too many legs, and the gate captain wanted to see a stamp." He shrugged. "By the time he found the right form, it had climbed the wall. Her Majesty wasn't pleased."
 
-The first thing Vincent noticed, perhaps ten minutes in, was the deer.
+The oldest of the guards coughed and became very interested in his boots.
 
-It was a young one, still in its summer coat, standing about six meters off the path among the ferns. It had seen him — he was not that enhanced — and had the conventional deer posture of an animal assessing whether to flee. Then Marina walked past him along the path and the deer took two steps toward her, ears forward, as though it had heard something interesting.
+Marina had no such order. She held out her brand-new Guild card in both hands, as if she were presenting a royal treasure. The guard checked it, saluted, and handed it back.
 
-She didn't call to it. She simply kept moving, checking against her list, crouching to examine something low on a fallen log. The deer followed.
+She held on to that card for a full mile.
 
-By the time she had found her first specimen — a pale green herb growing in a dense cluster at the base of an old stump — there were also two rabbits sitting at a respectful distance, a red fox that was inexplicably ignoring the rabbits, and a pair of small brown birds that had decided her pack was a reasonable perch.
+"He saluted me," she said.
 
-Vincent stopped walking and watched this.
+"He did."
 
-"Does this happen often?" he asked.
+"I gather *mushrooms*."
 
-She looked up from where she was making a careful note on the first specimen. The deer had come close enough that it could have leaned down and read over her shoulder, which it was showing signs of considering.
+"Very dangerous ones," said Vincent.
 
-"I spent five years in a forest," she said. "I suppose they grew accustomed." She added something to her journal. "The nature of studying plants is that you spend a great deal of time not moving, not threatening anything, and not making unnecessary noise. Animals find that agreeable."
+By midmorning, Aldecap Forest rose in front of them.
 
-"Foxes don't generally find rabbits agreeable," he observed.
+From a distance, it was beautiful. Tall trees, deep shade, ferns as high as a man's waist. But past the first hills, the green turned dark, and then darker still, until it was hardly green at all. No birds flew over that part.
 
-"They're making an effort," she said.
+People called it the Corrupted Wood. It had been sick for years, and nobody knew why. The Guild had one rule about it.
 
-The fox, as if aware it was being discussed, sat down and appeared to focus on the middle distance.
+*Don't go in.*
 
-What followed was, by any measure, the most productive herb-gathering he had witnessed in his professional career, which admittedly had not featured much herb-gathering but had featured enough time in various wildernesses to have an opinion about it. The animals were not merely present — they were, in some fashion he could not entirely explain, helpful. A squirrel kept drawing Marina's attention to a cluster of something dark-leafed high in a branch fork, insistently, until she climbed up to look and came down with the kind of expression that meant *this is not on the list but it is going in the pack*. The deer, with apparent purposefulness, moved through one section of the undergrowth and flushed out a rare ground-growing specimen that Marina had noted on her list as *likely difficult to locate*.
+"We stay on the edge," said Vincent. "If I say run, you run."
 
-He stopped trying to explain it and started keeping watch on the perimeter, which was his actual function.
+"All right."
+
+"I mean it."
+
+"I know," said Marina. "Can I look at that moss?"
 
 ---
 
-By noon, her collection case held everything on Evelyn's list plus several items that had not been on it, which Marina had catalogued with the satisfied precision of someone who had found something better than expected and knew what to do with it.
+He noticed the deer first.
 
-They found a flat clearing and sat for lunch. Marina produced food from her pack with the quiet competence she brought to everything practical. The animals settled nearby — not demanding, simply present, with the ease of company that expected nothing.
+It stood among the ferns, a young one with a spotted back, trembling and ready to bolt. It had seen him.
 
-The deer had brought chestnuts. This was not a figure of speech. It had pushed them, with its nose, into a small pile near Marina's knee, and then stood in the manner of a creature that had completed a task.
+Then Marina walked by, humming, and the deer pricked up its ears. It took a step toward her. Then another.
 
-She scratched it between the ears without breaking the conversation, which was about Evelyn's cataloguing system and whether the notation for dried versus fresh specimens was sufficiently distinguished.
+Vincent looked away to check the trees. When he looked back, there were two rabbits as well.
 
-The fox contributed a berry cluster. Vincent had decided to simply accept this and eat his lunch.
+Then there was a fox, trotting along beside the rabbits and trying very hard not to look at them.
 
-Then the birds rose.
+Marina knelt beside an old stump and opened her journal. The deer read it over her shoulder. Two small brown birds landed on her pack and began to argue.
 
-Not gradually — all at once, in a single explosive burst of wingbeats, as though something had pulled a cord they were all attached to. The rabbits were gone before they were visibly leaving. The deer took one step back toward the trees, two, and then was gone between the trunks without sound. The fox vanished. The squirrel was not visible and had not been visible for some moments.
+"Does this happen a lot?" asked Vincent.
 
-The clearing went very quiet.
+"Does what happen?"
 
-Vincent was on his feet. Marina was on her feet. They had not needed to look at each other to arrive at the same conclusion: the animals knew something they did not yet.
+He pointed at everything.
 
-Then the roar came.
+"Oh." She scratched the deer behind the ear. "I suppose so. I spent five years sitting quietly in the woods. They were the only ones who came to visit."
 
-It was not the sound of a natural animal. It had the pitch of a bear and the volume of something considerably larger, with an undertone of wrongness — a rough, broken quality, like a sound made by a throat that had been altered from its original purpose.
+"Foxes eat rabbits."
 
-The treeline on the northern edge of the clearing shook.
+"He's being polite."
 
-It came through sideways, shouldering between two trees it should not have been able to fit between, and stood in the open air of the clearing.
+The fox looked off into the distance like someone thinking about taxes.
 
-The shape was a bear's. The scale was not. Its fur was dark and matted in unnatural patterns, and its eyes — the eyes were wrong. Too bright. Too deliberate. The yellow-green of something that had been interfered with at a fundamental level and was aware of it and furious about the fact.
+It only got stranger. A squirrel chattered at Marina until she climbed a tree, and she came down holding a rare black-leafed vine and beaming with joy. The deer walked into a thicket, stamped its foot, and uncovered the hardest plant on Evelyn's list.
 
-Behind it, and to its left, a scorpion emerged from the treeline: enormous, its carapace the deep amber-black of something diseased, yellow stripes running in unnatural straight lines across its segments. Its tail tracked back and forth with the mechanical patience of a creature that had not needed to learn caution because nothing had taught it to be cautious about anything yet.
+*I've trained with men who were less useful than that deer.*
 
-From the shadows behind both of them, wolves moved into the treeline's edge without entering the clearing — not approaching yet, circling, the drool-and-glaze of corrupted instinct visible even at this distance, the natural pack behavior stripped away and replaced with something simpler and uglier.
+He gave up trying to understand it and went back to keeping watch.
 
-Above, the shadow of corrupted eagles crossed the sunlight. And somewhere in the high branches, an ominous, rhythmic buzzing had begun.
+But his eyes kept drifting back to her. Sunlight dropped through the leaves and slid over her dark brown hair. There was dirt on her nose. She was explaining something about roots to a rabbit.
 
-Vincent's hand went to the Hunter's Mercy.
+"Can they understand you?" he asked.
 
-Marina stepped forward.
+"Not the words, I don't think." Marina considered it seriously. So did the rabbit. "But they might understand what I mean by them. If I'm calm, they know it. If I want to say *I won't hurt you*, I think that reaches them, whatever words I use."
 
-He stopped.
+"And what are you telling that one?"
 
-She reached over her shoulder and produced, from a loop on the back of her pack, a cast-iron frying pan. Black, well-made, the handle wrapped with leather cord for grip. It had the entirely honest look of something purchased from a cookware stall in a market, used regularly, and apparently also carried on Guild assignments as a matter of course.
+"That the roots on the left are bitter."
 
-It was, objectively, the least threatening object in the clearing.
+The rabbit hopped to the right and began to dig.
 
-"I'll handle this," she said.
+Vincent looked at the rabbit for a long moment.
 
-Her voice was entirely calm. Not the calm of someone suppressing fear. The calm of someone who had assessed the situation and arrived at a conclusion they were comfortable with.
+"It could be a coincidence," said Marina, but her eyes were dancing.
 
-The corrupted bear chose that moment to attack.
+He realized that he was smiling, and stopped.
 
-It moved with the disordered speed of a creature that had been given more aggression than its original body was designed to express — fast, lunging, the forepaw swing carrying a force that would have taken a stone wall apart at the mortar if it connected. Marina was standing directly in its path and did not step aside.
+---
 
-She brought the frying pan up.
+They ate lunch in a hollow where the branches met overhead like the roof of a green hall. It was cool and dim there, and only a few thin threads of sunlight reached the ground.
 
-The impact was not what physics suggested it should be. The bear's swipe connected with the pan, and what happened to the momentum was that it reversed — not absorbed, not deflected, but returned, violently, back into the creature's own arm, its own shoulder, its own trajectory, as though it had struck something that had its own opinion about force and had expressed that opinion decisively.
+The deer nosed a small heap of chestnuts up against Marina's knee.
 
-The bear staggered. It made a sound that was not a roar — something shorter and more confused. Its forepaw came back toward its own body reflexively.
+"Is that for me? Thank you!"
 
-Marina's right leg swung.
+The fox laid a sprig of berries on Vincent's boot. It gave him a long, meaningful look.
 
-The kick connected somewhere anatomically specific to large quadrupeds in a way that made Vincent, who had seen and done a great many things in his professional career, draw a sharp breath through his teeth and briefly sympathize with the corrupted bear, which had had a difficult enough morning already.
+"...Thank you," he said.
+
+Marina laughed into her sandwich. She had taken out her cooking things to fry some bread, and a black iron pan sat beside her, its handle wrapped in worn leather.
+
+"That's a heavy pan to carry around," said Vincent.
+
+"It's my good pan. I broke four others before I found it." She patted it fondly. "This one's never even bent."
+
+She leaned back on her hands and looked up into the leaves.
+
+"I like it here," she said. "I don't have to be careful."
+
+"Careful?"
+
+"In the city. I hold cups like this." She pinched the air between two fingertips. "I open doors with one finger. I shook sixteen hands yesterday, and I counted every one."
+
+"Doesn't the tea help?"
+
+"It does, very much. It didn't make me any stronger, but now I can *feel* how strong I'm being. Before that, I broke a cup nearly every week." She turned a chestnut over in her fingers, as gently as if it were an egg. "I don't really need to be this careful anymore. But I've done it since I was little, and it's a habit now. And I think I like it. Things last longer when you're kind to them."
+
+Her smile thinned a little.
+
+"It's only that some part of me is always holding on," she said. "Even when I'm asleep."
+
+Vincent remembered the way she'd stopped in front of that cart.
+
+"There's nobody here but me," he said. "You don't have to be careful."
+
+Marina turned her head and looked at him.
+
+She opened her mouth to answer.
+
+And every bird in the forest took flight.
+
+---
+
+They burst from the branches all at once, a storm of beating wings. The rabbits vanished. The fox was a red streak, and then it was gone.
+
+The deer stood frozen. It stared north, its eyes rolling white.
+
+"Go," Marina whispered to it.
+
+It fled.
+
+Silence dropped over the hollow.
+
+Vincent was already standing. The hair on his arms rose. He could feel it coming, cold and sour, the same stain Elyssa had carried. But this one was hot underneath. It was furious.
+
+A roar shook the leaves from the trees.
+
+Two trunks at the edge of the hollow bent, cracked, and toppled, and something forced its way between them.
+
+It had been a bear once.
+
+It was as big as a hay wagon now. Its fur hung in black, matted ropes. Its jaw had grown too large for its skull, so its mouth couldn't close, and its eyes burned a sickly yellow-green.
+
+Something clicked behind it. A scorpion the size of a horse crept out of the shadows with foul yellow stripes along its armored back. Its tail swayed, dripping. Where the drops landed, the ferns smoked.
+
+Then came the wolves. Six. Eight. They slid between the trees without a growl, foam hanging from their teeth.
+
+And above the leaves, wings were gathering, and something had begun to buzz.
+
+*We're only at the edge. They never come out this far.*
+
+Vincent reached for the Hunter's Mercy.
+
+"Marina, get behind—"
+
+She walked past him.
+
+She was carrying the frying pan.
+
+"Marina?"
+
+"They scared the deer," she said.
+
+Her voice was perfectly calm. She stopped in the middle of the hollow, a slender woman in a black dress with a kitchen tool in her hand, and looked up at the monster.
+
+"You said I didn't have to be careful," she said over her shoulder. "Did you mean it?"
+
+Vincent looked at the bear. He looked at her.
+
+He let go of his sword.
+
+"Every word."
+
+The bear charged.
+
+---
+
+The ground shook. A paw as wide as a door came down, with claws like sickles.
+
+Marina swung.
+
+**CLANG!**
+
+The sound rang through the forest like a church bell. The paw flew back so hard that the bear punched itself in the face.
+
+It stumbled. It looked confused.
+
+Marina hitched up her skirt with one hand, took a little hop, and kicked it.
+
+She kicked it squarely between the hind legs.
+
+Vincent sucked in a breath through his teeth. In all his years of killing monsters, he had never once felt sorry for one. Until now.
 
 The bear went up.
 
-That was the accurate description. It went up, in a clean arc, with the velocity of something that had been given considerably more than a natural kick's worth of departure energy, climbing above the treeline, diminishing with altitude, and then, at some point well above the canopy where the full sunlight fell on it without interruption, it ceased to be a bear and became a brief scatter of black mist that the high air dispersed in seconds.
+It tore through the leaves, legs waving, and shot into the open sky, smaller and smaller. The noon sun caught it. For an instant it blazed like a coal, and then it burst into black mist and was gone.
 
-Marina turned to the scorpion.
+*Sunlight. That's why they stayed under the trees.*
 
-The scorpion had watched this. Its tail had stopped tracking back and forth.
+A golden beam poured through the hole it had left in the leaves.
 
-It attacked anyway, because a corrupted beast did not have the equipment for reconsidering. The tail came around in a strike aimed at Marina's left side — fast, venom-loaded, the kind of strike that the Guild's standing notes described as *requires significant defensive preparation to safely neutralize*.
+Marina lowered her foot. She looked at her pan. She looked up at the hole.
 
-She swatted it.
+"Oh," she said. A smile was spreading over her face, a new one, wild and astonished. "*Oh.* I've never kicked anything that hard before."
 
-That was the word. She brought the pan across in a flat horizontal swing and the tail hit it and was displaced sideways with the same violent mechanical courtesy she had extended to the bear — the force arriving back at the scorpion faster than the scorpion had sent it out. The creature staggered, one full side lifting off the ground from the impact.
+The scorpion's tail had stopped moving.
 
-Then she brought the pan down.
+It attacked anyway. The stinger came whistling at her side, and she smacked it away. It came again, and she stepped in, raised the pan in both hands, and brought it down on the creature's head.
 
-The sound of the blow connecting with the scorpion's skull plate was something a person felt in their back teeth. The carapace cracked. The scorpion folded.
+*CRUNCH.*
 
-Marina looked back at him over her shoulder.
+The ground jumped. The scorpion lay down and did not get up.
 
-"The tail venom," she said. "If you want any, you should work quickly."
+"Vincent!" she called. "Evelyn would want that venom! You'd better be quick, the light's getting closer!"
 
-He was already moving. He had the vial kit from his belt pouch, and he worked at the tail section — scoring, pressing, drawing — with the practiced speed of someone who had done field extraction under time pressure before. Five full vials, the venom thick and correctly colored, before the sunlight that was already reaching the dying scorpion began its work and the creature disintegrated from the edges inward.
+He was already sliding to his knees beside it, a vial between his teeth. He scored the sac, pressed, and filled the first. The golden beam crept over the ferns toward him. Two. Three. The tip of the tail began to smoke. Four.
 
-He stepped back and stoppered the last vial.
+"Behind you!" cried Marina.
 
-The wolves had entered the clearing.
+He rolled. Jaws snapped shut where his neck had been.
 
-They didn't enter in a pack — they came from three directions, the calculated dissolution of coordinated formation into individual attack lines. Marina turned to face the first one, which pounced, and met it with the pan mid-arc. It cleared the treeline on the far side. The second came in low from the left and was redirected, with almost surgical economy, upward and outward. The third and fourth arrived simultaneously and were dealt with in two separate strokes that were close enough together to seem like one, the fluid efficiency of someone whose arm strength meant that the execution cost nothing.
+The wolves had come.
 
-The ones that reached altitude came apart in the sun.
+---
 
-Above — the eagles came in formation, which was unusual for corrupted birds, and the hornet bees behind them in a dense moving cloud, which was not something the Guild's briefing notes on Aldecap had mentioned as an observed behavior.
+They came from every side at once.
 
-Vincent unslung the crossbow.
+Vincent drew, and silver flashed. One wolf fell. He kicked the next one straight into the sunbeam, and it went up like paper.
 
-The enhancement Marina's tea had given his sight was not, technically, beyond what the human eye was designed to do. It simply operated at the absolute peak of that design without the imperfections of fatigue and variable focus that normally applied. At distance, against fast-moving targets, in variable light — his accuracy had always been exceptional. What it was now was something that did not have a convenient description, so he settled for *functional* and let it speak through results.
+A pan rang. A wolf sailed over his head, howling, and disappeared through the treetops.
 
-The corrupted eagles dropped. Not slowly, not gradually — the crossbow spoke in its efficient rapid-fire cadence, and the birds arrived at the ground as physics described, without the drama they had perhaps planned for. The hornet cloud dispersed in the same fashion, the bolts moving through the mass with a geometry that the hornets, being somewhat decentralized in their decision-making, could not adapt to quickly enough.
+"Sorry!" said Marina.
 
-The last of them hit the ground.
+"Aim higher!"
 
-The clearing was quiet again.
+"I'm *trying* to aim higher!"
 
-A different quality of quiet than before — not the ambient silence of a forest morning, but the particular quiet of a space that had recently held considerable noise and was adjusting to its absence.
+He stepped back from a snapping mouth, and his shoulders met something warm.
 
-Marina stood in the center of it, the frying pan at her side. Her hair had been displaced slightly by the speed of the last exchange. Otherwise she looked entirely composed. She looked, in fact, as though she had been collecting herbs, taken a brief interruption, and was now considering returning to that activity.
+It was her back.
 
-He walked up beside her.
+For one breath, neither of them moved. He could feel her heartbeat through his jacket, fast and strong. The wolves circled, growling at last.
 
-"Are you all right?" he asked.
+"Left," said Vincent.
 
-"Yes," she said. She was looking at the edge of the clearing where the scorpion had been — the last dark residue of it already thinning in the air. "But those creatures." She turned, and her expression had the focused quality it took when she was working something out. "The corruption in them wasn't natural. I could feel it when I was close to the bear. The way it was structured — it wasn't random degradation from the wood. It was deliberate." She looked at him. "Someone engineered this. Not the forest's own corruption. Something external, applied with intent."
+"Right," said Marina.
 
-He held this beside what he knew. The Corrupted Wood had its standing investigation, technically, in the form of a low-priority Guild inquiry that had been open for four years without significant progress. Random corruption, environmental factors, possibly the residue of old alchemical work from before the Guild's time. Those were the working theories.
+They moved together. He cut low, and she swung high. When he ducked, the pan whistled through the place where his head had been. When she turned, his blade was already covering her side. They hadn't practiced it. They hadn't needed to.
 
-Engineered alteration was a different category.
+He had fought alone for ten years, always with one eye behind him.
 
-"I'll request a formal investigation when we return," he said. "With your observations included in the brief — your read on the corruption's structure will carry weight with Evelyn and the senior hunters." He glanced at the vials on his belt. "For now, the herbs need to get back before the conditions change."
+He wasn't looking behind him now.
 
-She looked at her collection case, then at him, and the focused quality in her face eased back into something more practical.
+*So this is what they meant*, he thought, *all those fools in the register.*
 
-"The deer left their chestnuts," she said.
+The last wolf flew off into the sun.
 
-He looked. The small pile near where they had been sitting remained, undisturbed by the fight, waiting with patient irrelevance.
+"Up!" she shouted.
 
-"We should leave," he said.
+The leaves exploded. Eagles came diving through the hole, their feathers rotten and their claws spread wide, and a black cloud of hornets boiled after them, each one as long as his hand.
 
-"Yes," she agreed, and bent to pack the case with careful hands.
+"That's mine," said Vincent.
 
-They were on the road back to the capital before the sun had moved a full hour, with the herb case secured, five vials of scorpion venom stoppered in his belt kit, and something new and unpleasant settling at the back of his mind that had nothing to do with the morning's fight and everything to do with what it suggested about whatever was operating in Aldecap.
+He swept the crossbow off his back.
 
-He would put it in the report tonight. The right people would read it.
+The world slowed down. He could see every feather. He could count the wingbeats.
 
-But first the herbs.
+He fired, reloaded, fired. His hands were a blur. An eagle dropped, and then another. One bolt went through three hornets and pinned a fourth to a branch. The buzzing thinned, sputtered, and died, and small black bodies pattered down through the leaves like rain.
+
+The last eagle crashed at Marina's feet.
+
+She poked it with her pan. It crumbled into dust.
+
+It was over.
+
+---
+
+"Are you hurt?" asked Vincent.
+
+"No. Are you?"
+
+"No."
+
+They stood in the wrecked hollow, breathing hard. There were leaves in her hair. Her ribbon had come undone. She was flushed and shining, and she was still clutching the pan.
+
+Then she looked at the splintered trees, and the crack she'd left in the earth, and the hole in the sky.
+
+He saw the light in her begin to flicker.
+
+"That was..." She swallowed. "I got a bit carried away. I must have looked..."
+
+"Marina."
+
+She stopped.
+
+"You were magnificent," said Vincent.
+
+He hadn't planned to say it. It simply came out.
+
+She stared at him. Red climbed slowly from her collar to the tips of her ears.
+
+She lifted the frying pan and hid behind it.
+
+"...Thank you," said the pan.
+
+There was a rustle at the edge of the hollow. The deer had come back. It picked its way over the broken branches on shaking legs and pressed its nose into Marina's side.
+
+"It's all right," she murmured, stroking its neck. "They're gone now. It's all right."
+
+Then her hand went still.
+
+She crouched. The last scrap of the scorpion's shell was melting away in the sunlight, and she laid two fingers on it before it could vanish. The smile left her face.
+
+"Vincent," she said. "Come and feel this."
+
+He knelt beside her and touched it.
+
+It was cold and sour. He frowned.
+
+"It's corrupted. We knew that."
+
+"No, look at how it's *arranged*." Her eyes were moving quickly, as though she were reading a page. "If this were a sickness, it would be a mess. It would spread anyhow, like mold. But this goes along the muscle here, and stops. It thickens the shell. It leaves the heart alone, so the animal stays alive. It's tidy, Vincent. Somebody was *careful*."
+
+A cold finger ran down his spine.
+
+"You're saying that someone made them."
+
+"Yes." The shell crumbled away between her fingers. "And they've done it more than once. The bear was clumsier. This one was better."
+
+He looked north, to where the green turned to black. The wind had died. Nothing moved between those trees.
+
+Four years ago, the Guild had opened an inquiry into the Corrupted Wood. It had been marked as low importance and left at the bottom of a drawer. *Natural causes*, somebody had written on it.
+
+"We're going back," he said. "Aaron needs to hear this today."
+
+Marina nodded. She packed Evelyn's herbs with careful hands. She put the chestnuts in her pocket, because the deer was watching.
+
+At the edge of the hollow, she paused.
+
+"Could it have been the Crimson Witch?" she asked.
+
+Vincent thought about it. He thought of gray fields and poisoned wells, and a woman who couldn't remember the name of the village she'd destroyed.
+
+"I don't think so," he said. "She was reckless. She'd ruin a place, watch it die, and wander off to the next one. She never cleaned up after herself, and she never stayed." He nodded toward the dark trees. "This is a whole forest. It's been going on for years. Something this big takes patience."
+
+"Then it's somebody else," said Marina quietly.
+
+"Somebody worse, maybe."
+
+He was looking at the shadows under the black trees, and he couldn't shake the feeling that somewhere in there, somebody had just written something down.

@@ -3,176 +3,316 @@ slug: chapter-02
 title: "Chapter 02 | The Enhancement Tea"
 ---
 
-The cottage, as she called it, took about five minutes to reach on foot.
+Five minutes later, Vincent stopped walking.
 
-Vincent saw it through the trees before he fully registered what he was looking at, and then he stopped walking.
+"That," he said, "is a house."
 
-It was a house.
+"It's a cottage," said Marina.
 
-Not a hermit's shack. Not a woodsman's lean-to. Not a shelter cobbled together from salvaged timber and wishful thinking. It was a proper, two-storey house — mortared stone foundation, timber framing, a pitched roof with actual slate, shuttered windows on both floors, a door with iron hinges. The kind of structure that would have looked entirely unremarkable on any residential street in any city of decent size.
+It had two floors.
 
-Here, in the deep forest, with ancient trees crowding its walls on three sides and a carpet of roots and undergrowth coming right to the edge of its small cleared yard, it looked like someone had picked up a house from a city block and simply set it down in the wilderness without bothering to explain itself to the forest, or the forest to it.
+It had stone foundations, thick timber beams, a slate roof, and shutters on every window. It would have looked perfectly normal on a city street. Here, ancient trees crowded it on three sides, and roots crept right up to its little garden fence.
 
-It was the most strangely charming thing he had seen in some time.
+It looked as if someone had stolen it from the capital and hidden it in the woods.
 
-"That," Vincent said, "is a house."
+Vincent studied the neat lines of stone. There was no road. No cart tracks. Nothing a builder could have used to bring in a single block.
 
-"It might as well be a cottage," Marina said, setting her basket down by the door and working the latch. "Given how out of place it is." She said it with the same mild, matter-of-fact tone she seemed to apply to most things — as though the absurdity of a full stone house in the middle of the wilderness had long since settled into the category of *simply how things were*.
-
-He looked at the walls. At the mortared joints. At the even, deliberate coursework of the stone.
+He looked at the slender woman beside him.
 
 "You built this yourself."
 
-She glanced back at him, the door already open. "The strength makes it straightforward. Stone is heavy, but not for me. Timber neither." A faint shrug. "It took two weeks. The hardest part was getting the slate up to the roof without cracking it."
+"It took two weeks." Marina lifted the latch. "Carrying everything was easy. I could bring a whole wall's worth of stone in one trip."
 
-Vincent looked at her — at this young woman who had uprooted an oak tree with her bare arms and apparently spent two weeks building herself a house in the woods because she needed somewhere to live and there was no one to stop her — and filed this information alongside everything else the evening had already given him.
+"And the rest?"
 
-He followed her inside.
+"Awful." Her shoulders drooped. "Being strong doesn't help you put things in the right place. I had to redo the first wall four times because it leaned. And the slate! If I pressed even a little too hard, it cracked."
+
+*Two weeks.*
+
+The Guild had once taken three months to fix a staircase.
+
+Granted, that staircase had been wrecked on an awful night, when the civilians were rushed to the top floor while the hunters held off the dark creatures below until reinforcements arrived.
+
+But still...
+
+She pushed the door open, then stopped on the threshold and glanced back at him. Her fingers fidgeted on the basket handle.
+
+"It's a bit messy," she said. "I wasn't expecting anyone."
+
+*For five years*, she didn't say.
 
 ---
 
-The interior was as ordinary as the exterior had promised. A hearth on the main wall, cold ash from an earlier fire still pale in the grate. A small kitchen area with dried herbs hanging from the low beams in careful bundles — dozens of them, labeled in small, neat handwriting. Shelves of glass jars and small crocks along one wall, all methodically arranged. A reading table near the window with a stack of books and a half-burned candle. Modest furniture, well-made, nothing that couldn't be found in any comfortable city home.
+It wasn't messy at all.
 
-The only thing that set it apart, once you looked closely, was the sheer density of the herbology. It was everywhere — drying, jarred, pressed flat between sheets of parchment that hung from a cord strung across one corner. The whole room carried the layered smell of it: something green, something faintly sweet, something deeper and more mineral underneath.
+Bundles of dried herbs hung from the beams, each with a tiny handwritten label. Glass jars lined the shelves in perfect rows. Books stood in stacks beside a half-burned candle, and the whole room smelled of mint, smoke, and something sweet he couldn't name.
 
-A studious woman's home. Nothing more and nothing less.
+Marina knelt at the hearth and blew on the coals. Flames leaped up, and the warm light found that hint of red in her dark brown hair.
 
-Vincent took the chair closest to the hearth while Marina started the fire from banked coals with the ease of long practice. The warmth reached him quickly, and he let his traveling cold ease out of his shoulders. His crossbow he leaned against the chair arm. The Hunter's Mercy he left on his hip, as he always did — an old habit, and an honest one.
+Vincent looked away before she could catch him staring.
 
-She moved around the kitchen with quiet efficiency, and he listened to the sound of water and vessels and the particular care someone took with ingredients they had reason to respect.
+He unhooked the crossbow from his back, leaned it against a chair, and sat down. The Hunter's Mercy stayed on his hip.
 
-He waited.
+That was when he noticed the furniture.
 
-After a while, she came out carrying a plain ceramic pot and two cups on a small tray. She set them on the low table between them and poured with an easy, practiced hand.
+One chair by the hearth had a worn cushion and a blanket thrown over the arm. The other, the one he was sitting in, looked brand-new.
 
-"This is my tea," she said, setting the cup in front of him.
+*Nobody has ever used it.*
 
-He looked at it. The liquid was a soft amber, nearly gold, with a faint steam rising from it. It smelled — good. Not in a complicated way. Just genuinely, quietly good, the way something did when it was made well from honest materials.
+She had built a second chair anyway.
 
-"I want to tell you what it does before you decide," she added, and sat across from him with her own cup.
+Cups clinked in the kitchen. Something rattled. He heard a small, panicked "oh no," followed by furious scrubbing.
 
-He waited.
+"Is everything all right?"
 
-"It enhances the drinker," she said. She was watching the cup, not him, with the focused look of someone choosing their words deliberately. "Strength, agility, reflexes — it expands what is already there. What I have observed is roughly tenfold, in some cases considerably more, depending on the person." She picked up her cup. "I tested it on myself first. My senses sharpened considerably. My strength—" a small pause— "did not change. I suspect there is a ceiling, and I had already reached it."
+"Fine! The second cup was just a little dusty!"
+
+Vincent hid a smile behind his glove.
+
+---
+
+Marina set the tray on the low table and poured.
+
+The tea was a clear amber, almost gold. Steam curled above it. It smelled like honey and rain.
+
+He reached for it.
+
+"Wait."
+
+She had both hands wrapped around her own cup. The shyness was gone from her face. Her amber eyes were steady and serious.
+
+"You should know what it does first," she said. "This isn't ordinary tea. It makes you stronger. Faster, too. Your eyes, your ears, your reflexes, everything you already have."
+
+"By how much?"
+
+"About ten times."
+
+The fire popped.
+
+"Maybe more," she added. "It depends on the person."
 
 Vincent looked at the cup.
 
-Tenfold. Possibly more. From a woman who had pulled a tree out of the ground.
+There were nobles who would burn down a city for a thing like this. There were kings who would do worse.
 
-"And the effects last?"
+"You've tested it?"
 
-"As far as I can determine, yes. One night's rest to let it settle fully. After that, it appears to hold."
+"On myself. My senses became much sharper. My strength didn't change at all." She gave a tiny shrug. "I think I'd already reached the top."
 
-He considered this for approximately two seconds.
+He remembered an oak tree hanging above her head.
 
-Then he picked up the cup and drank it in one long, steady pull.
+*Yes. I should hope so.*
 
-It was exceptional. Smooth and warm, with layers that opened as it went down — first something floral, then something with more weight to it, like good bread, then a clean finish that left no aftertaste at all, only a pleasant warmth spreading from his chest outward.
+"And how long does it last?"
 
-"Good tea," he said, setting the cup down.
+"Forever, as far as I can tell. You sleep for one night, and it settles." She bit her lip. "You don't have to drink it. I'd understand. I have normal tea as well, I could just—"
 
-Marina blinked at him. Then one corner of her mouth curved upward. "You didn't hesitate."
+Vincent picked up the cup and drained it.
 
-"You drank yours," he said. "And I read you in the church. If you wanted to do me harm, that was the more efficient opportunity."
+Marina's mouth fell open.
 
-She accepted this logic without argument and poured herself a second cup.
+It was delicious. Flowers first, then something rich and warm, like fresh bread on a winter morning. The heat slid down his throat and spread through his chest.
 
-He sat with the warmth of the fire and the warmth of the tea and waited to see what would happen. He didn't wait long.
+He put the cup down.
 
-It began in his fingertips. A subtle sharpening, like the difference between a room before your eyes adjusted and after — not a sudden burst, but a refinement, a coming into focus. He became aware of the individual sounds of the forest outside the walls, things he had already filtered as background noise now resolving into distinct layers: an owl somewhere northeast, the creak of a branch settling, a small animal moving through underbrush thirty yards out. The fire's warmth against his face. The texture of the chair's arm beneath his right hand.
+"Good tea."
 
-Then, deeper — something structural. Like a door he hadn't known existed opening quietly in a room he had always occupied.
+"You didn't even hesitate!"
 
-He raised an eyebrow.
+"You held my hand to your heart and let me look for darkness," he said. "There wasn't any. And if you wanted me dead, you had a tree."
 
-Marina was watching him with her cup in both hands, expression open and curious. "How do you feel?"
+She stared at him.
 
-He stood up.
+Then she laughed.
 
-There was an empty side table against the far wall, solid oak, four legs, the kind of table that had weight to it. He walked over, bent, and picked it up with one hand.
+It burst out of her, bright and startled, and she clapped a hand over her mouth as if she'd forgotten she could make that sound.
 
-It had no weight.
+Vincent decided he liked it.
 
-He turned it slightly, examining it, feeling for the mass that he knew should be there and wasn't. He set it back down with the same careful attention she had given the uprooted oak — no sense damaging her furniture.
-
-He looked at his hands.
-
-"This tea," he said, "is extraordinary."
-
-Marina made a sound that was not quite a laugh — something smaller and warmer, escaping before she thought to hold it back. The delight on her face was genuine and unguarded, the expression of someone who had been working alone for a very long time and had just seen their work confirmed by exactly the right test.
-
-"It works best on someone whose potential is already significant," she said, and there was a care in how she said it — not flattery, but observation. "I believe the tea does not add something new. It removes the limits on what was already there."
-
-He sat back down. Looked at the remaining warmth in the ceramic pot.
-
-He poured himself another cup, took a measured sip, and held it for a moment.
-
-"Why?" he said.
-
-She looked at him.
-
-"You built this yourself. You have lived out here for five years. You have never offered this to anyone." He set the cup down. "Why give it to me?"
-
-She was quiet for a moment. Outside, the owl called again, further away now.
-
-"Because it has been five years since I spoke to someone," she said at last. The light from the fire moved across her face. "And because the first person I finally met was Vincent von Vayne." A small smile, self-aware but not self-deprecating. "Consider it a welcome gift. For a remarkable guest."
-
-He started to wave the hand — the old reflex, the dismissal.
-
-"The stories are exaggerated," he said.
-
-"Perhaps." She looked at him with that calm, steady expression. "But a gift should be befitting. And I think this one was."
-
-He didn't argue further. There was nothing to argue. He knew what he had been before the tea, and he knew what he was now — could feel it in the ease of his breathing, the new sharpness behind his eyes, the sense that the gap between intention and action had been shortened to almost nothing. His previous self, already the Guild's finest, looked from this side of the threshold like a man standing outside a building he had not yet realized he could enter.
-
-He drank the rest of the cup.
+Then his fingertips began to tingle.
 
 ---
 
-"You should sleep," Marina said, some time later. The fire had settled into deep red coals. "One night, and the full effect will be fixed. It doesn't work properly if you fight through it." She nodded toward the far end of the house. "There is a guest room. I keep it made up."
+The world came into focus.
 
-He stood. At the edge of the low table, he paused.
+It started with the fire. He could hear each crack and hiss inside it, every one separate from the next. Then the walls seemed to fall away.
 
-He reached over and took her hand — briefly, not with any ceremony — and held it for a moment.
+An owl shook out its feathers, far to the northeast.
 
-"Thank you," he said. "For the tea. For all of it."
+A mouse ran through dry leaves. Thirty yards away. No, thirty-two.
 
-The color that crossed her face was subtle and quick. She recovered it with the ease of someone who had long practice at composure, but not before he had seen it.
+A single drop of water slid off the roof and hit the grass.
 
-"May it serve you well," she said, her voice entirely steady. "In your hunt for your Crimson Witch."
+*What is this?*
 
-He released her hand and was halfway to the hallway before he stopped and turned back.
+His heart kicked. Heat raced down his arms and into his hands. Somewhere deep inside him, a door he had never known about swung open, and behind it was a room without walls.
 
-She deserved to understand why the contract mattered. Not just what was written in the Guild report, but what came after — what was left behind.
+He gripped the arm of the chair.
 
-"The Crimson Witch," he said, "is not someone who kills and moves on. The deaths are incidental to her. What she leaves is worse." He leaned against the doorframe. "Her Majesty's restoration teams follow the reports when they come in. They move into each village after I am done and they begin the work. The soil — the contaminated soil takes years to recover, even with the best alchemical treatment the crown can provide. People who survived the illness recover, most of them, but some do not come back to full strength." He paused. "The worst of it, the part that never makes the official reports, is the animals. Farmers' livelihoods. Breeding stock for entire villages, gone. Families who had been building something for three generations, finished."
+*Crack.*
 
-Marina had gone still, the warmth she had been wearing all evening shifted into something quieter and harder.
+They both looked down.
 
-"All of it," he said, "so that she could observe the results. That is what the investigators concluded. It was not cruelty. It was not ideology. She simply wanted to see what would happen."
+There were four finger-shaped dents in the wood.
 
-A long silence.
+"...Sorry," said Vincent.
 
-"Then find her," Marina said, quietly.
+"Don't be sorry!" Marina was already leaning over the table, her eyes shining. "How do you feel? Is it your hearing? Can you see the grain in that beam? Try lifting something!"
 
-He nodded, once, and went to bed.
+He stood up. The floor felt strangely far beneath him, as if his body had forgotten how to be heavy.
+
+A side table stood against the wall. It was solid oak, big enough for two men to curse over. He bent down, took hold of one leg, and braced his back.
+
+He pulled.
+
+The table shot up and stopped a finger's width from the ceiling.
+
+A bundle of lavender dropped onto his head.
+
+Vincent stood there, holding the table over himself with one hand. It weighed no more than a hat.
+
+For fifteen years, he had trained until his hands bled. He had thought he knew exactly where his limits were. He had been proud of how far away they were.
+
+They were gone.
+
+Slowly, he set the table back in its place.
+
+"Marina," he said. "This is incredible."
+
+She had pressed both hands to her cheeks. Her whole face glowed.
+
+"It worked," she whispered. "It really worked on someone else."
+
+Five years of study. Hundreds of jars, thousands of tiny labels. And there had never been anyone to tell her it was good.
+
+She reached up and picked the lavender out of his silver hair.
+
+Then she realized what she was doing, turned pink, and sat down very fast.
 
 ---
 
-The guest room was plain and clean and small. A narrow bed, a window that looked into the dark of the forest, a single candle stub on the sill.
+"Why me?"
 
-Vincent lay down without removing his jacket, as was his habit anywhere he might need to move quickly in the night. The Hunter's Mercy he set on the floor beside him, within arm's reach.
+Marina looked up from her tea.
 
-He had slept in ruins, in ditches, in borrowed haylofts and once, memorably, in the rafters of a building while the thing he was hunting moved through the floor below. He was not particular about beds.
+"You could have sold this to a king," said Vincent. "You could have kept it secret. You've known me for an hour."
 
-This was, without question, the best sleep he had in years.
+The firelight moved over her face. Outside, the owl called again.
 
-He was out in minutes, carried under by the warmth and the deep, structural settling of the tea working through him — that sense of something being organized at a level below thought, below effort, finding all the available capacity and opening it.
+"When I left home," she said, "I told myself it didn't matter. I had my books. I had the garden. If nobody was near me, then nobody had to be afraid."
 
-He did not dream. There was simply the dark, and then the morning light coming gray through the small window, and the distant smell of something cooking from the direction of the kitchen.
+She turned the cup in her hands. It was old and chipped, and the glaze had worn thin where her thumb rested.
 
-He lay still for a moment before he rose, taking stock.
+"I talk to the mushrooms sometimes," she admitted. "They're terrible listeners."
 
-He felt well.
+He waited.
 
-He felt, in fact, extraordinarily well.
+"Then you saw me lift that tree. And you gave me back my basket." Her voice shook, just a little. "So it's a welcome gift. That's all. Five years without a single guest, and the first one turns out to be *the* Vincent von Vayne. I couldn't just serve him ordinary tea."
+
+"The stories are exaggerated."
+
+"You fell through a roof and landed on your feet."
+
+"...Some of the stories are exaggerated."
+
+Her smile returned, small and warm.
+
+"A remarkable guest should have a remarkable gift," she said. "I think I chose well."
+
+Vincent's chest tightened.
+
+He'd been paid in gold for killing monsters. He'd been thanked by dukes, and once by a queen.
+
+None of it had ever felt as heavy as that dusty cup.
+
+He held it out.
+
+"Then I'd like some more," he said. "If my host doesn't mind."
+
+Marina filled it all the way to the brim.
+
+---
+
+By the time the pot was empty, the fire had burned down to red coals.
+
+"You should sleep," she said. "The tea needs one night. There's a guest room at the end of the hall. I change the sheets every week."
+
+She said it lightly, as if it were nothing.
+
+*Every week. For a guest who never came.*
+
+Vincent stood. Then, before he could talk himself out of it, he reached down and took her hand.
+
+It was small and warm, with ink on the fingers. It was hard to believe it had torn an oak out of the earth.
+
+"Thank you," he said. "For all of it."
+
+Color rushed to her cheeks. She straightened her back and tried very hard to look calm.
+
+"M-may it serve you well," she said. "Against your Crimson Witch."
+
+The name turned the room cold.
+
+Vincent let go of her hand. He made it as far as the hallway, then stopped.
+
+"She doesn't kill for money," he said. "Or for revenge. The investigators found the places where she'd stood and watched. She poisoned the wells, and then she took notes."
+
+Marina went still.
+
+"There was a farmer in the second village. His grandfather had started the herd with two cows. By the time I got there, he had sixty." Vincent's hand closed on the doorframe. "He was burying them. He'd been sick for a month and could hardly stand, but he wouldn't let anyone else hold the shovel."
+
+"Why?" Marina whispered. "Why would she do that to them?"
+
+"She wanted to see what would happen."
+
+The coals hissed in the hearth.
+
+"And the people she left behind?" Marina asked at last. "Is anyone helping them?"
+
+"Queen Katherine sent her best. Once the witch had moved on, physicians and alchemists went into every village." He shook his head. "They've worked day and night, but it's barely made a difference. The fevers ease, then come back. They've treated the soil again and again, and it's still gray. Nothing will grow in it."
+
+Marina looked at her shelves, at the jars and the careful labels. Everything in this room had come from the same kind of knowledge. Every bit of it had been made to help someone.
+
+When she turned back, there was no shyness left in her eyes.
+
+"Find her," she said.
+
+"I will."
+
+---
+
+The guest room was small and spotless. It had a narrow bed, a window facing the dark trees, and a vase of fresh flowers on the sill.
+
+Vincent lay down in his jacket and set the Hunter's Mercy on the floor, within reach of his hand.
+
+He had slept in ditches, in ruins, and once in the rafters above the thing he was hunting. He never slept well. In his line of work, that was how you stayed alive.
+
+But the pillow smelled of lavender. Down the hall, someone was washing two cups and humming.
+
+Warmth rolled through him like a tide.
+
+*Just for a moment*, he thought.
+
+He was asleep before the song ended.
+
+---
+
+Miles away, a torch flared among the trees.
+
+A woman in a red dress crouched beside the path and touched one pale finger to the mud. Dark hair slid over her shoulder.
+
+A boot print. Fresh.
+
+"Hunter's boots," she murmured.
+
+Behind her, steel clinked. Fourteen men waited in the dark, in stolen armor that didn't match.
+
+"You sure it's him?" one of them asked. His voice wasn't quite steady. "Vincent von Vayne?"
+
+The woman stood and wiped her finger clean.
+
+"He's come such a long way to find me," she said.
+
+Elyssa, the Crimson Witch, smiled.
+
+"It would be rude to keep him waiting."

@@ -3,230 +3,326 @@ slug: chapter-07
 title: "Chapter 07 | A Mole"
 ---
 
-The courtyard had settled into the comfortable noise of an evening that had decided to be a celebration.
+"Somebody talked," said Vincent.
 
-Marina was at the center of it — not by design but by the natural physics of a crowd that wanted to be near someone it had just watched scatter twenty warhorses with a single footstep. The hunters who had been on the battlement had all apparently decided that the indoor version of their earlier enthusiasm was equally valid, and they were performing it with commitment. Someone had produced a bench as a stage. The pantomime was ongoing and gaining in ambition.
+Aaron didn't answer right away. He leaned against the courtyard wall with a mug in his hand. Lanterns swung overhead. On the bench, the man in the tablecloth was taking his fourth bow.
 
-Vincent left her to it and found Aaron at the edge of the yard, near the door to the main building, watching the proceedings with the particular expression of a Guild Master who was permitting something officially rather than simply letting it happen.
+"I know," he said at last. The laughter had gone out of his eyes. "I've been standing here trying not to think about it."
 
-"The Church moved fast," Aaron said, without looking at him.
+"She signed the register yesterday. This afternoon, Agnus was at the gate with cavalry."
 
-It wasn't the opening Vincent had expected, but it was the right one. He considered the timeline as Aaron had framed it.
+"The register's posted in the main hall. Anyone could have read her name."
 
-"Four days ago I was in the forest northeast of the Aldecap road," he said. "Marina was there. I took the Crimson Witch down the following morning." He watched a hunter in the courtyard attempt to represent, with one arm and a chair, the moment Marina had caught the thrown axe. The accuracy was poor but the commitment was genuine. "Three days treating the damaged villages with her. Yesterday she was registered. This morning — before dawn — we were out at the Corrupted Wood. By this afternoon, the Church had the Silver Knights deployed."
+"Her name," said Vincent. "Not her strength. She didn't show that to a soul."
 
-Aaron nodded slowly.
+Aaron looked out over the yard. The married couple were dancing, badly. Three young hunters were asking Marina for her autograph on a soup pot.
 
-"Registration is processed by the main office," he said. "Three staff members handle the documentation. But the form itself goes to the general board." A pause. "The general board is accessible to anyone with a reason to visit the main hall."
+"I know every one of these people," he said quietly. "I've been to their weddings. I've carried some of their coffins." His knuckles whitened on the mug. "Tell me it wasn't one of mine, Vayne."
 
-"Which is everyone," Vincent said.
+Vincent wanted to. He turned it over in his mind instead.
 
-"Which is everyone," Aaron agreed. He was quiet for a moment. "I do not want to suspect my hunters. Or the supporting staff."
+*Who saw her? Who was there, before the city? Before the villages?*
 
-"The open hall," Vincent said.
+A gray morning. A garden turning to ash. A man sitting in the dirt, howling, with both hands over his nose.
 
-The Guild's open hall was one of Katherine's original design provisions — a large room off the main entrance, free food and fire for anyone who needed it, no questions asked. It was used by travelers, by people between contracts, by the genuinely destitute, by occasional merchants who wanted a neutral location for a conversation. It was also, by design, porous. It had to be.
+"The bandits," he said.
 
-"Even so," Aaron said. "A new member registration is not remarkable. No one knew about Marina's particular capabilities until this afternoon, when she demonstrated them publicly and comprehensively." He looked sidelong at Vincent. "So someone either witnessed the demonstration outside the walls — which many did — or had prior information from another source."
+"What bandits?"
 
-"The bandits," Vincent said.
+"The witch brought fourteen men with her. Marina broke one man's nose with his own sword, and she caught an axe that another one threw at her. They ran for their lives." He shook his head slowly. "They'd have run straight to the nearest city. And men like that can't keep a story to themselves. Not when somebody's buying the drinks."
 
-Aaron was quiet, putting the pieces into their order.
+Aaron breathed out. It was half relief and half dread.
 
-"The Crimson Witch's men," Vincent continued. "The ones Marina sent home the hard way. She caught one man's sword and drove the pommel into his face. She caught another man's thrown axe and lobbed it back flat-end first into his stomach. Men do not forget that kind of experience, particularly when they expected an easy mark." He watched Aaron's expression settle into understanding. "They had every reason to tell anyone who would listen, and every reason to hold a grudge against the Guild."
+"So who was buying?"
 
-"And someone in the open hall was listening," Aaron said.
+"Someone who knew what it was worth. Someone who read her name on that board the same day and put the two together."
 
-"Highly likely."
+They both turned their heads.
 
-Aaron exhaled. "The question," he said, "is who."
+Across the yard, warm light spilled from an open door. It was never shut. Queen Katherine had insisted on it when the Guild was built: one hall with a fire and free bread, for anyone who was cold or hungry, and no questions asked.
 
-Vincent looked toward the open hall's entrance. Its door, as always, stood open. Light from inside fell into the corridor in a warm, indiscriminate rectangle.
+Anyone at all.
 
-"I'll take a look," he said.
-
----
-
-The open hall was at half capacity in the early evening — the overlap hour between the travelers stopping for the night and the regulars who used it as a matter of routine. The fire in the central hearth was high, the smell of bread and something savory cutting through the usual ambient character of a large room with many people in it.
-
-He walked in slowly, in the manner of someone who had no particular agenda.
-
-His enhanced senses, by now as natural to him as breathing, opened to the room.
-
-He read it the way he read a forest — not by looking for something specific but by becoming aware of everything and letting the specific thing separate itself from the ambient. Heartbeats. The slight variations in breathing rhythm that corresponded to the difference between someone at rest and someone performing rest. The subcutaneous changes — blood pressure, the tiny muscular microshifts around the eyes and jaw — that weren't visible at normal resolution but were entirely readable now.
-
-He came to the door on the far side.
-
-There was a man near the frame. Sitting against the wall, knees up, head slightly lowered. The posture of a beggar resting — which was to say, the posture of someone doing an excellent impression of a beggar resting. The clothes were right. The grime was right. The position was right.
-
-The pulse was not right. The breathing was not right. Neither was the deliberate, trained stillness of the man's hands, which had none of the natural restlessness of someone sitting in genuine discomfort.
-
-Vincent's mouth moved in something that was not quite a smile.
-
-*A mole.*
-
-He walked across the room at the same unhurried pace.
-
-He walked past the man.
-
-Then his right arm moved.
-
-It was not a complicated motion. His hand went to the man's collar, closed on it, and lifted. The man came off the floor before he had finished registering what was happening, his feet clearing the ground by several inches, his hands going immediately to the grip on his collar and finding it immovable.
-
-Vincent looked at him from a distance of approximately eight inches.
-
-"How long," he said, through his teeth, "have you been here?"
-
-The open hall, which had been generating its usual evening noise, went quiet in the radiating way of a room that had suddenly decided to pay attention.
+"Finish your drink," said Vincent. "I'm going to get some bread."
 
 ---
 
-He heard her before he heard the question.
+The open hall smelled of onion soup and wet wool.
 
-Marina's footsteps were light — not deliberately quiet, just naturally economical in the way of someone who had spent years moving through a forest — and she came through the door from the courtyard side at a pace that suggested she had seen the commotion and was heading directly toward it.
+A fire roared in the great hearth. Fifty people or so sat at the long tables, travelers, porters, old soldiers, a mother with two small boys. An old man was playing a fiddle with three strings.
 
-"Vincent — what are you—"
+Vincent took a piece of bread from a basket. He leaned on a pillar and began to eat.
 
-She stopped.
+And he opened his ears.
 
-The sentence stopped with her. A short, involuntary sound replaced it.
+The noise of the room fell apart into threads. Spoons. Boots. Fifty heartbeats, all tapping away at once.
 
-"Oh," she said.
+He went through them one at a time.
 
-"You can sense it," he said. It was not a question.
+A porter's, slow and strong. A sick woman's, fluttering. The little boys', quick as birds.
 
-She was standing two meters away, looking at the man Vincent was holding, and her expression had the focused quality it took when information was arriving and being processed.
+*No. No. No.*
 
-"His pulse," she said, working it out as she said it. "It's elevated in the wrong way — not from fear, that's different, this is — it was like this before you grabbed him, wasn't it. And the breathing. He's been regulating it." She looked at Vincent. "He's been trying to look like he's at rest for a long time."
+By the far door, a beggar sat slumped against the wall with his chin on his chest. He was wrapped in filthy rags. His mouth hung open. To all the world, he was fast asleep.
 
-"Yes," Vincent said.
+*Thump. Thump. Thump.*
 
-He looked back at the man. The man had stopped struggling, which was the intelligent choice given that his feet were off the floor and the hand holding him had not moved by any perceptible degree.
+His heart was wide awake.
 
-"Tell me everything," Vincent said. "Or I will ensure that the structural integrity of your neck becomes a subject of some academic interest."
+Vincent chewed his bread.
 
-The man looked at the room around him — at the hunters, some of whom had followed the noise from the courtyard and were now filling the doorway with the collective expression of people who had already had a satisfying afternoon and were open to more.
+The breathing was good. It was deep and slow, just as it should be. But it was *too* even. No sleeper in the world breathed like a clock.
 
-He made a decision.
+He looked at the man's hands. They were smeared with soot to the wrist.
 
-"I work for the Church," he said.
+The fingernails were clean.
 
-Vincent's enhanced perception read the sentence and the body that produced it simultaneously. The words: technically true. The body: elevated cortisol at the moment of deciding to speak them, the particular micro-pattern of someone who is offering a true thing in place of a true thing, hoping the exchange is not noticed.
+*There you are.*
 
-He tightened his grip.
+Vincent brushed off the crumbs. He strolled toward the door like a man on his way to bed. He passed the fiddler. He passed the mother and her boys. He passed the beggar without so much as a glance.
 
-"No one," he said, "lies to me. I can feel the shift in bloodstream and breath when the story isn't complete." He held the man's gaze. "Try again."
+The heartbeat slowed, relieved.
 
-The man's composure, which had been professional, cracked in the particular way of composure that knows it has been seen through.
+Vincent's arm shot out.
 
-"I am an agent of the Holy Arno Empire," he said.
+He caught the beggar by the collar and lifted him straight off the floor with one hand.
 
-The open hall produced a sound. Not words — just the collective inhale and shift that happened when a name landed in a room and everyone in it recognized its weight.
+The fiddle screeched and stopped.
 
-The Holy Arno Empire. A sovereign entity beyond the kingdom's eastern border, formally at peace with the Kingdom of Faryn, theoretically allied in the continental accords, actually playing the long game that large empires played and had always played when smaller kingdoms sat on useful territory.
-
-Vincent set the man down.
-
-His feet found the floor. He made no move to run, which suggested he had the intelligence to calculate odds accurately.
-
-"What business," Vincent said, "does Arno have with Guild matters?"
-
-The man looked at him, then at the room, then appeared to arrive at the conclusion that the inventory of escape options was insufficient to justify continued concealment.
-
-"My mission," he said, "is to report on anything of strategic value within the Kingdom of Faryn. And to cultivate fractures." He said it with the flat professionalism of someone reading from a document. "Internal fractures. Between organizations. Between organizations and the crown. Between organizations and each other." A pause. "The Guild is a significant independent force loyal to the crown. That makes it a priority target for cultivation."
-
-"And the Church?" Vincent said.
-
-"The local Church branch holds grievances against the Guild that are well-documented and genuine. I cultivated a secondary identity as a Church informant. They accepted it without investigation." Something moved through the man's expression that might have been professional disdain for the ease of it. "The Supreme Bishop's interest in the Guild's activities is consistent enough that reporting a woman of unusual strength within the Guild was sufficient to trigger the response you observed this afternoon."
-
-The door from the main building opened and Aaron was there. He had followed rather than led, which was characteristic — Aaron's value had always been in the moment after, when assessment was more useful than action.
-
-He looked at the man. Then at Vincent.
-
-"The Bishop didn't investigate at all," Aaron said. It was the question underneath the statement.
-
-"He didn't care whether the report was accurate," the man said. "The accusation of heresy was a pretext. The Bishop understood it as such. The pretext was useful to him, so he deployed it." The man paused. "This is not an unusual dynamic. It has been cultivated."
-
-"By you," Aaron said.
-
-"Over eighteen months," the man said, without evident pride or shame. It was simply the work.
-
-Vincent was watching him. The man's readings had stabilized — the specific profile of someone who had made peace with disclosure and was now operating in a register that felt, paradoxically, calmer than concealment. Telling the truth, in its own way, was easier on the body than maintaining a performance.
-
-"Are there others?" Vincent said. "Other Arno agents operating in the kingdom."
-
-The man looked at him. He took the measure of the question and the person asking it, and he arrived at the conclusion that attempting deception was not, given the last five minutes, a viable strategy.
-
-He nodded.
-
-"How many," Vincent said.
-
-"I don't have that information. We operate in cells. I know my own function and my own handler." He met Vincent's gaze. "That is not evasion. It is simply how the organization works."
-
-Two hunters had appeared at Vincent's shoulder. They had the specific readiness of men who had been wordlessly assigned a task and were confirming its parameters.
-
-"Guild prison quarter," Vincent said.
-
-The hunters took the man, with the professional courtesy of people who were doing a job and had no particular personal feeling about its contents, and escorted him out of the open hall.
-
-The room let out a collective breath.
+"How long," asked Vincent softly, "have you been listening to us?"
 
 ---
 
-Aaron stood beside Vincent in the now-quiet corridor outside the open hall.
+The man was very good. He whimpered. He blinked. Tears actually welled up in his eyes.
 
-"None of my people," Aaron said, quietly. The relief in it was real.
+"P-please, sir! I only came in for the soup!"
 
-"None of them," Vincent confirmed. "The information came in from outside — from the bandits, to a man who was already positioned to exploit it." He looked at the closed door of the hall. "The open hall is a vulnerability. It always has been. This is the cost of keeping it open."
+"Your heart's beating twice as fast as your lungs," said Vincent. "You should work on that."
 
-"The cost is acceptable," Aaron said, in the tone he used for decisions that had been made and were not up for reconsideration. "We will manage the specific risk."
+The tears stopped.
 
-He was quiet for a moment.
+It was like watching a mask slide off. The face behind it was smooth and cold, and it belonged to nobody in particular.
 
-"I need to inform Her Majesty," he said. "If Arno has agents embedded in the kingdom at this scale, and they're actively cultivating fractures between the crown's institutions — this isn't idle intelligence gathering. This is groundwork." He said the last word with the weight of someone who had seen enough history to know what groundwork usually preceded.
+Steel flashed.
 
-"I'll speak to the Church," Vincent said. "The Bishop used Marina as a pretext and the Church as a tool. Neither of those facts will reflect well on the Supreme Bishop's ecclesiastical judgment when presented formally to the Church's higher authority."
+A blade sprang from the man's sleeve and slashed at Vincent's eyes. He jerked back. Cloth ripped, the rags tore away in his fist, and the spy hit the floor, rolled, and came up running.
 
-"The Cardinal Primate," Aaron said.
+People screamed. Benches crashed over.
 
-"He and I have met," Vincent said. "He is a man of genuine principle. He will not appreciate his institution being used as a foreign empire's lever."
+He was fast. He vaulted a table, kicked a pot of soup into the path of two hunters, and snatched up the smaller of the boys.
 
-Aaron nodded. He looked toward the courtyard, where the sounds of the evening — quieter now, the earlier energy settled into something warmer and more sustained — were still carrying.
+"Back!" he shouted.
 
-"She's well, in there," he said.
+He had an arm around the child's chest and a knife under his chin. The mother shrieked.
 
-Vincent looked through the courtyard door.
+Everyone froze.
 
-Marina was sitting on the bench that had served as the pantomime stage, now repurposed as a seat. She was treating a hunter's forearm — a cut from an earlier mission, cleaned and being dressed with the focused efficiency she brought to work she knew well. The hunter was talking, and she was listening, and the specific quality of her attention — the genuine, present kind, the kind that made people feel their story was worth telling — was visible even at this distance.
+"I'm going to walk out of here," said the spy. He was hardly even breathing hard. "Nobody's going to follow me. If I see that crossbow move, Sir Vayne, the boy dies."
 
-Another hunter was showing her something on his crossbow, a modification, talking through the mechanism. She was looking at it with real interest, asking questions Vincent could not hear but could read from the exchange.
+Vincent stopped with his hand on his shoulder.
 
-She had been alone for five years.
+*Twelve steps. I could be there before he blinks. But the knife's already touching.*
 
-She had not forgotten how to be among people. She had perhaps only needed the opportunity to remember.
+He didn't dare.
 
-He watched her for another moment.
+The little boy didn't make a sound. His eyes were enormous.
 
-Then he turned back to Aaron.
+The spy took one step back toward the courtyard door, then another.
 
-"I'll draft the formal communication to the Cardinal Primate tonight," he said. "And a full brief on the Corrupted Wood — the corrupted beasts Marina identified as deliberately altered. That needs investigation before it compounds."
+"Excuse me," said a voice behind him.
 
-"Two reports in one evening," Aaron said.
+He half turned his head.
 
-"I had a productive day," Vincent said.
+Marina was standing in the doorway with a paper hat on.
 
-Aaron made the sound he made when he found something genuinely amusing but preferred not to show it fully, which was a habit he had maintained for thirty years without it becoming any less transparent.
+Somebody at the party must have put it there. She'd plainly forgotten about it. She was looking at the knife, and there was nothing gentle in her amber eyes.
 
-"Get some sleep after the reports," he said. "Both of you."
+She put a hand into her pocket and took out a chestnut.
 
-He went back to the main building.
+She flicked it.
 
-Vincent stood at the courtyard door a moment longer.
+*Crack!*
 
-Inside, Marina had finished with the forearm and had moved on to something — she had produced, from the small bag she kept on her belt, a tin of some compound that she was explaining to a hunter who had an obviously uncomfortable hand, the joints swollen in a way that suggested a chronic condition rather than a fresh injury. She was showing him how to work it in, explaining the timing and the temperature of water she would want him to use with it.
+The knife spun away and buried itself in the ceiling. The spy screamed and clutched his fingers. By the time he drew breath to scream again, Vincent had crossed the hall, scooped the boy out of his arms, and slammed him flat against the wall.
 
-The hunter looked like a man receiving information he hadn't expected to need and was now unsure how he had managed without it.
+The stones shook.
 
-She was, Vincent thought, going to be very busy.
+"I told you," Marina said to no one in particular. Her voice wobbled. "I told that deer they'd come in useful."
 
-He went inside to write his reports.
+She knelt down and held out her arms, and the little boy ran into them and burst into tears.
+
+---
+
+Nobody was laughing in the courtyard anymore.
+
+Hunters filled both doors, shoulder to shoulder. The mother sat by the fire, clutching her sons. Aaron had come in without a word, and his face was like stone.
+
+"Talk," said Vincent.
+
+The spy hung from his fist. His toes scraped the floor.
+
+"I work for the Church," he said, through his teeth.
+
+*Thump-thump. Thump.*
+
+There it was. A tiny stumble.
+
+"He's lying," said Marina.
+
+She had come up beside Vincent, still in her paper hat. She tilted her head, frowning, as if she were listening to a sour note.
+
+"No, not lying. It's true, but it isn't the *whole* truth. His heart jumped. He's holding something up in front of us so that we won't look behind it."
+
+The spy stared at her. For the first time, he looked uneasy.
+
+"She's right," said Vincent. "And she's the kind one. So I'll ask you again, and I'd think very carefully about your neck."
+
+His fingers tightened a little.
+
+The spy looked at the doors. He looked at the wall of hunters, at the scars, the crossbows, the soup pot with Marina's name on it. He looked at Marina.
+
+She was flicking a second chestnut up and down in her palm.
+
+He seemed to come to a decision. All the tension went out of him at once.
+
+"I serve the Holy Arno Empire," he said.
+
+His heartbeat was perfectly steady.
+
+A chill swept the hall. Somebody swore under his breath.
+
+Everyone knew that name. Arno lay beyond the eastern border, ten times the size of Faryn, with a hundred banners and a very long memory.
+
+It was nothing like Faryn, which had one crown, one law, and one Queen. Arno was a patchwork. Dukes, counts, prince-bishops, and petty lords with a single castle each ruled their own little realms, and they had been feuding over bridges and borders for centuries. By rights, it should have torn itself apart long ago.
+
+But above them all sat the Emperor, and his government held the reins in an iron grip. The lords could squabble as much as they liked. When the throne called, all hundred banners marched together.
+
+On paper, the two countries were friends. There were treaties. There were banquets.
+
+Vincent let the man's feet touch the floor.
+
+"What does an empire want with us?"
+
+"Cracks," said the spy.
+
+"What?"
+
+"You don't knock down a strong wall. That's expensive. You look for the cracks in it, and you widen them." He sounded almost bored, like a clerk reading out a list. "The nobles and the crown. The merchants and the army. The Guild and the Church. I've been working on that last one for eighteen months. They already hated you. I only had to feed it."
+
+"And Marina?" Aaron's voice was dangerously quiet.
+
+"She was a gift. A drunk with a broken nose told me about a woman who caught axes, and that same evening, I read her name on your wall. I took it to the Bishop before midnight."
+
+"What did he say?" asked Marina.
+
+It was the first time she had spoken directly to him. The spy glanced at her.
+
+"I'm sorry?"
+
+"The Bishop. When you told him about me." Her fingers had closed around the chestnut. "Did he ask what I was like? Did he ask whether I'd hurt anyone?"
+
+For a moment, the man seemed honestly puzzled.
+
+"No," he said. "He didn't ask anything. I don't believe he thought you were a heretic at all. He just smiled and sent for Agnus."
+
+Marina stood very still.
+
+Vincent knew what she was thinking about. Silver charms. Polite faces. All her life, she had believed that people were afraid of her, and she had forgiven them for it.
+
+This man hadn't even been afraid.
+
+"I see," she said.
+
+The chestnut crumbled to powder in her hand.
+
+---
+
+"Are there others?" asked Vincent.
+
+The spy hesitated. He looked at the clean, pale line where the ring of soot ended on his wrist.
+
+Then he nodded.
+
+"How many?"
+
+"I don't know. None of us knows. I have one man above me, and I've never seen his face."
+
+*Thump. Thump. Thump.*
+
+It was the truth. Somehow, that was worse.
+
+"One more thing," said Vincent. "You brought the Bishop a story. That's a thin reason to send thirty knights against the Queen's own Guild. What else did he get?"
+
+The spy smiled. It was a small, sour smile.
+
+"You should ask him what he counts at night," he said.
+
+Aaron jerked his thumb. Two hunters took the man by the arms and marched him off toward the cells. The crowd parted to let them pass, and nobody spoke until the iron door had clanged shut somewhere below.
+
+Then the whole hall let out its breath.
+
+The old fiddler picked up his bow with trembling fingers. Hunters began to set the benches back on their feet. The mother was trying to thank Marina and couldn't get the words out. The little boy had stopped crying.
+
+He pointed at her head.
+
+"I like your hat," he said.
+
+Marina reached up. She found the paper hat. A blush spread over her entire face.
+
+"How long have I been wearing this?" she whispered to Vincent.
+
+"The whole time."
+
+"During the *interrogation*?"
+
+"It was very frightening," he assured her.
+
+She took it off with great dignity and put it on the little boy.
+
+---
+
+Vincent and Aaron walked out into the corridor. Behind them, the fiddle had started up again, thin and sweet.
+
+"It wasn't one of mine," said Aaron. He leaned on the wall and passed a hand over his eyes. "Thank God. It wasn't one of mine."
+
+"No. But he got in through the open door."
+
+"I know what you're going to say."
+
+"I wasn't going to say it."
+
+"That door stays open," said Aaron. "Tonight, that woman's boys had a hot meal. I won't have Arno taking that away from us as well." He straightened up, and the Guild Master was back. "I'm going to the Queen. Now, tonight, if I have to drag her out of bed. You don't plant spies for eighteen months for the fun of it. Somebody over there is getting ready for something."
+
+"There's more," said Vincent.
+
+He told him about the Corrupted Wood. He told him about the bear, and the scorpion, and the careful, tidy hand that had made them.
+
+By the time he'd finished, Aaron looked ten years older.
+
+"One thing at a time," he muttered. "God help us. One thing at a time."
+
+"The Cardinal Primate is staying at the palace, isn't he? For the harvest rites?"
+
+"Until the end of the week. Why?"
+
+"He's the head of the whole Church, and he's an honest man. The Bishop answers to him." Vincent pulled his gloves tight. "Tell him everything, and bring him to the cathedral tonight. The Queen, too, if she'll come. I'm sending a note to High Cardinal Matthias myself."
+
+Aaron's eyes narrowed.
+
+"And what are they all going to find there?"
+
+Vincent glanced back through the doorway.
+
+Marina was kneeling on the floor of the open hall. A porter with a scalded arm sat in front of her, and she was wrapping it in clean linen, one gentle turn after another. She was telling the boys about the fox who was too polite to eat rabbits. She was smiling.
+
+But her eyes were red.
+
+She'd lost her home to people who were afraid of her. Today, she had almost lost another one, because a man in a golden robe had found her *useful*.
+
+"Keep her here," said Vincent. "She's had a long enough day."
+
+"Vayne." Aaron took hold of his arm. "Where are you going?"
+
+Vincent swung the crossbow onto his back and pulled up his hood. In the dark of the corridor, his gray eyes gleamed like a cat's.
+
+"To church," he said.

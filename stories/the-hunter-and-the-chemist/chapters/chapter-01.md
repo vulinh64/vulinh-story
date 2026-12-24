@@ -5,152 +5,258 @@ title: "Chapter 01 | Midnight Encounter"
 
 The church had been dead for a long time.
 
-Its stone walls, once proud and mortared tight, had long since surrendered to the creeping green — moss climbing the flanks like slow fire, ivy threading through collapsed windows, roots buckling the floor beneath. The roof was more holes than slate. The bell tower leaned at an angle that suggested confession rather than proclamation. And the forest, indifferent and patient as only forests can be, had swallowed everything whole.
+Moss covered its stone walls. Ivy spilled through the broken windows, and the bell tower leaned over the clearing as if one good push would finish it. Moonlight fell through the holes in the roof and painted the cracked floor silver.
 
-It was, by most measures, an ideal place to investigate.
+Vincent von Vayne watched it from the branch of an old oak.
 
-Vincent von Vayne sat perfectly still in the crook of an old oak at the church's edge, one boot resting on a thick branch, the other dangling freely in the dark. His gray leather jacket absorbed what little moonlight fell through the canopy. The cape draped over his left shoulder barely stirred in the windless night. His crossbow rested against the branch beside him, loaded, within easy reach. The Hunter's Mercy hung at his left hip — a silver arming sword with a blade that had tasted things most men only whispered about in taverns.
+He was a tall, lean man in a gray leather jacket, with a short cape over his left shoulder. Silver hair fell across his forehead, and beneath it, his gray eyes seemed to shine in the dark. A crossbow hung diagonally across his back, its stock jutting up behind his shoulder. A silver sword rested at his hip.
 
-He had been waiting for three hours.
+The Hunter's Mercy. It had killed things most men only whispered about in taverns.
 
-He did not mind the waiting. In his profession, impatience was a faster killer than any quarry.
+Tonight, it was waiting for a witch.
+
+Three hours. Not a sound.
+
+*Come on. I know you came this way.*
+
+Three villages in eight months. Cattle dropping dead without a wound. Crops rotting black overnight. People burning with fevers no physician could name.
+
+And the soil. Vincent had knelt in one of those fields and let it run through his fingers.
+
+Gray. Like ash.
+
+Before each disaster, someone had seen a stranger near the village. Nobody could agree on her face. They only remembered something red.
+
+So they had given her a name.
+
+*The Crimson Witch.*
+
+Finding monsters like her was the reason the Hunter's Guild existed. Queen Katherine had founded it eleven years ago, when she was a girl of fifteen with a brand-new crown. The court had laughed at her.
+
+Then the hunters started bringing back proof.
+
+Nobody laughed now.
+
+A twig snapped.
+
+Vincent reached over his shoulder and drew the crossbow.
 
 ---
 
-The Hunter's Guild had been established eleven years ago, in the first year of Her Majesty Katherine's reign. She had been fifteen. Some at court had dismissed the initiative as the impulsive fancy of a child-queen who had read too many adventure chronicles — a sentiment that evaporated swiftly once the Guild's hunters began returning from assignments with proof of things that should not exist, and once it became clear that those things had stopped killing people.
+A woman stepped out of the trees.
 
-The Guild answered only to the crown. Its mandate was simple and absolute: find supernatural threats against humanity, eliminate them, and present a bill for the work.
+She came along the eastern path, stepping lightly over the roots, with a small rattan basket swinging from her wrist.
 
-There had never been a shortage of work.
+Vincent raised the crossbow. He found her over the sights.
 
-Her Majesty was twenty-six now. Vincent had served the Guild since near its founding, and in those years he had watched Katherine grow from a young sovereign who signed his contracts with careful, deliberate handwriting into something more formidable — twelve years of rule layered over a Lightbearer bloodline that the history books described in respectful, slightly frightened tones. She had earned every word of those descriptions.
+And forgot to breathe.
 
-But tonight's contract had nothing to do with queens.
+Dark brown hair spilled down her back. Then she passed through a patch of moonlight, and a faint red tint seemed to wake in it. Her skin was pale, her face gentle, her eyes a warm amber. She wore a plain dark dress with a modest neckline, like any woman on her way to market.
 
-Tonight was about the Crimson Witch.
+*She's beautiful.*
 
-The Guild's reports were methodical, if grim. Three villages across the northern reaches, struck in sequence over eight months. Cattle dead without mark or wound. Crops blackened and collapsed into their furrows overnight. Wells turned brackish. Men and women falling ill with symptoms no physician could name, let alone treat. And the soil — the soil in the worst-affected areas had turned a faint, awful gray, as though something had leached the life out of it at the root.
+He scowled.
 
-The pattern was not natural. The pattern was not accidental.
+*Focus.*
 
-The Guild's investigators had traced the common thread, eventually: a figure seen near each village in the days before disaster struck. Never close enough for a clear look, never twice in the same description, but always noted by someone with an uneasy gut and a good memory. The title had come from the villagers themselves — *Crimson Witch* — born from rumor and fear and the vague sense that the figure had something red about her.
+Her hair was brown. He was almost sure of it. But each time the moonlight slid across it, he caught that hint of red again.
 
-Dangerous. Needed to be eliminated. The Guild's judgment was rarely wrong on such matters.
+*They only remembered something red.*
 
-She had last been reported in this direction, drifting toward the deeper forest. And a derelict church, isolated and forgotten, was exactly the kind of place that attracted those who preferred not to be found.
+And she was alone, at midnight, in a forest nobody visited.
 
-Vincent watched the moonlight fall across the broken flagstones below and waited.
+But she wasn't sneaking. She wasn't even looking around. She was humming.
+
+She walked straight into the church.
+
+Vincent hooked the crossbow onto his back again and dropped from the oak. He crossed the clearing without a sound, dug his fingers into the crumbling wall, and climbed. A moment later he was crouched on the roof, looking down through a gap in the slates.
+
+*Now, then. A ritual? A curse?*
+
+She was kneeling in a pool of moonlight, where a cluster of pale mushrooms grew from a crack in the floor. She picked one, turned it over in her fingers, and smiled at it.
+
+Then she put it in her basket.
+
+*...Mushrooms?*
+
+She picked another.
+
+Vincent gave it three more seconds.
+
+Then he jumped.
 
 ---
 
-Then he saw her.
+His boots struck stone behind her.
 
-She came from the east path — from the direction that led, eventually, back toward the distant flicker of village lamplight. She moved without hurry, without particular stealth, her steps light on the root-ribbed ground. In her hands she carried a small rattan basket, the handle looped over one wrist.
+The woman froze.
 
-Vincent went still in a different way.
+Slowly, she turned around. Her gaze went from his boots to his silver sword, then to the crossbow behind his shoulder, and finally up to the hole in the roof.
 
-His first thought, unbidden and immediately inconvenient, was that she was breathtaking.
+She should have screamed. Most people would have.
 
-The moonlight fell on her generously. Dark brown hair — or was it brown? In this light it carried something warmer, a reddish undertone that shifted when she moved her head. Pale skin with the kind of evenness that made painters reach for their brushes. A face that was neither sharp nor soft, but balanced, with an ease of feature that required no effort to arrange. She was wearing a simple dark dress, modest neckline, nothing adorned — the sort of practical garment a woman in any decent-sized city might wear to market.
+Instead, her eyes lit up.
 
-She looked nothing like the creature of plague and malice his contract described.
+*Why does she look happy to see me?*
 
-She also didn't match the Crimson Witch's descriptions. What few of them existed.
+Vincent kept his hand near his sword.
 
-Vincent watched her walk directly into the church.
-
-He gave it a moment, then moved. Silently, he crossed to the church's side wall and went up — gripping the eroded stonework, fingers finding old handholds, until he was on what remained of the roof. He found a gap in the slates near the center and looked down.
-
-She had knelt beside a cluster of pale mushrooms growing from a crack in the old floor, right where moonlight fell through the ruined ceiling above. She was examining them with quiet attention, turning one carefully between her fingers, then setting it into the basket. Her expression was focused. Unhurried. A woman at a small and pleasant task.
-
-Vincent considered this for three seconds.
-
-Then he dropped down behind her.
-
-He landed softly — trained silence — but the impact was not nothing, and the old flagstone carried the sound. She heard it. She went still for half a beat, then turned around with the deliberate calm of someone who had decided not to panic before they knew whether panic was warranted.
-
-Her expression, when she saw him, was an open book: a small flicker of surprise, genuine but not deep, followed almost immediately by something warmer. Curious. Mildly amused.
-
-She looked at a man in gray hunter's gear with a crossbow on his back and a silver sword on his hip, who had just fallen through a church roof to land behind her, and her first response was to look genuinely pleased to see him.
-
-"Are you," Vincent said, keeping his voice level and his hand loose near his sword, "the Crimson Witch?"
+"Are you the Crimson Witch?"
 
 She blinked.
 
-Then she looked down at herself — at the dark brown dress, at the rattan basket with its small collection of pale mushrooms, at her hands, which were entirely unremarkable. She looked back up at him. Something between amusement and mild offense moved across her face, and she settled on a small, tilted smile.
+She looked down at her dress. At her basket. At her empty, slightly muddy hands.
 
-"My name is Marina," she said. Her voice was unhurried, with the kind of easiness that came from someone who had long since stopped performing anything for anyone. "I am twenty-three years old." She glanced briefly at her dress, then back at him. "My clothes do lean a little dark, I suppose, and my hair can look red in certain light. But I have not adopted such a ridiculous title."
+"My name is Marina," she said. "I'm twenty-three years old. My clothes are a little dark, I suppose, and my hair does look red in some lights." Her lips curved. "But I would never pick such a ridiculous title."
 
-She said *ridiculous* the way someone said it about a hat that didn't suit the wearer — not with scorn, but with the mild bafflement of a person who found the whole concept ill-fitting.
+She said it as if he'd offered her an ugly hat.
 
-Vincent had been prepared to respond. He was not prepared for what happened next.
+Vincent opened his mouth to answer.
 
-She rose from her crouch, basket in hand, and walked toward him. Not quickly. Not with any apparent agenda. She simply closed the distance with the easy movement of someone who had not yet learned to be nervous in the presence of armed men who dropped from ceilings.
+Marina stood up and walked toward him.
 
-She stopped close enough that he could have touched her without extending his arm.
+"Stop there," he said.
 
-Then she reached out, took his hand — his right hand, which had been hovering near his sword — and pressed his palm flat against the skin above her neckline. Not low. Not deliberately provocative. Just — there, against the warmth of her collarbone, her heartbeat steady and unremarkable beneath his fingertips.
+She didn't. She came closer, step by step, until he could smell the herbs on her sleeves. Then she reached for his sword hand.
 
-"Feel it," she said simply. "If I carried any sort of darkness, you would know."
+He could have broken her grip. He could have drawn.
 
-He would. That was the thing — he would.
+He did neither.
 
-Vincent was still for a moment. Then, carefully, he did as she suggested. He opened the part of himself that the Guild had spent years training, the internal sense that most hunters called *the read*, the ability to feel the particular wrongness that clung to things that had turned against the natural order.
+She pressed his palm flat against her skin, just below the collarbone.
 
-There was nothing.
+"Feel it," she said. "If I carried any darkness, you would know."
 
-She was warm and alive and entirely, unremarkably human. No taint. No shadow. No residue of the corrupting work that had blackened three villages' worth of earth.
+Warm.
 
-He withdrew his hand and stepped back.
+That was his first thought, and it was no help at all.
 
-"You know who I am," he said. It was not a question. She had been watching his face.
+*Focus, damn it.*
 
-"Vincent von Vayne." She said the name without weight, without awe — recognition, the same way one names a tool or a landmark. "The Hunter's Guild's finest. Even out here, your name travels." Something in her smile shifted, became briefly softer. "Even *here*."
+He closed his eyes and reached out with the sense every hunter spent years training. They called it the read. Evil left a stain on the living, cold and sour, and no disguise could hide it from a hunter's touch.
+
+He searched for it.
+
+Her heart beat under his fingers. Steady. Unafraid.
+
+There was nothing else. No curse. No shadow.
+
+She was human.
+
+Vincent pulled his hand back a little too quickly.
+
+"You know what I am," he said.
+
+"I know *who* you are. Vincent von Vayne, the finest hunter in the Guild." Her smile softened. "Your name travels far. Even here."
 
 "What do you mean, even here?"
 
-Her smile faltered. Just slightly. Just enough to notice, if you were watching — and Vincent was always watching.
+The smile slipped.
 
-"Come," she said, and turned toward the church entrance. "Let me show you something first."
+It was gone for only a heartbeat, but he saw it. Behind it was the face of someone who had been asked a question she'd stopped expecting to hear.
 
-He followed her out into the moonlit clearing.
+"Come outside," Marina said quietly. "There's something you should see first."
 
-She walked to the oak tree at the forest's edge — his oak tree, where he had spent the last three hours watching the church. She set her basket down, rolled her shoulders once, and wrapped both arms around the trunk.
+---
 
-The tree was old. It was wide. It was the kind of tree that had been standing longer than anyone present had been alive, rooted in deep earth that had been packed and settled over decades.
+She led him across the clearing and stopped in front of his oak.
 
-She pulled it up.
+It was a giant. Three men couldn't have joined hands around its trunk, and its roots gripped the earth like fingers.
 
-Not quickly. Not effortlessly. She braced, her shoulders dropping, her arms tightening, and he heard the earth groan and pop as the roots tore loose — a wet, structural sound like old timber giving way. The tree came up slowly, trailing clods of dark soil and severed roots, and she held it overhead for a moment before setting it back down on its side with the careful deliberateness of someone moving a piece of furniture they didn't want to damage.
+Marina set down her basket. She rolled her shoulders.
 
-The night went very quiet.
+Then she hugged the tree.
 
-She turned back to him. Her expression was steady, and in it he could read the shape of an old explanation — one she had given before, or had rehearsed giving, in the years when she had still expected to need to give it.
+*What is she—*
 
-"I have had that since I was young," she said. "Whatever reason there is for it, I don't know the reason. Neither did the physicians. Neither did the priests." She picked up her basket again. "My village was afraid. Understandably." A breath. "My parents had arranged a suitor. I lifted their cart to show him where the wheel had cracked." The smallest, driest pause. "He did not come back."
+The ground groaned.
 
-"How old were you?"
+Vincent took a step back.
 
-"Seventeen. When I was eighteen, I came here." She looked at the forest around them — the dark, indifferent, enormous trees, the silver-edged underbrush, the high and permanent stars. "I have been here five years. I study herbology. Chemistry, as best I can teach myself from books. I keep a garden." She looked back at him. "The Moon Mushroom only blooms on full moon nights. Two nights per month, I come here for them. They are useful."
+*No.*
 
-Vincent looked at her. At the basket. At the uprooted oak lying in the clearing with its roots in the air.
+Roots burst from the soil, snapping one after another like ropes. Birds shrieked and scattered into the night. Dirt rained over the grass as the trunk rose.
 
-"The Crimson Witch is still out there," he said.
+One foot. Three. Six.
 
-"Then I suppose you have more searching to do." She tilted her head. "Unless you would like to come in first. My cottage is not far." She said it without artifice, without particular significance — the same voice she'd used to tell him her name and her age. "It has been five years since I have spoken to anyone. The tea is decent. The mushrooms I already have will make something worth tasting."
+Marina lifted the entire oak above her head.
 
-He considered it.
+She stood there beneath it, a slender woman in a dark dress, with moonlight on her face and leaves drifting down around her. She wasn't even breathing hard.
 
-The contract was still open. The Crimson Witch was still loose. He had a duty and a direction and a Guild waiting for his report.
+*I was sitting in that.*
 
-He also had no quarry here. No threat. No reason to stay, and no reason, particularly, to leave.
+With great care, she laid the tree on its side. The earth shook under Vincent's boots.
 
-The woman stood in the moonlight with her basket of pale mushrooms and an uprooted oak behind her, watching him with the patient, uncomplicated expression of someone who had made an offer and was comfortable with any answer.
+Silence settled over the clearing.
 
-Vincent picked up his crossbow from where it had landed when he dropped from the roof, slung it across his back, and nodded.
+Marina brushed the bark from her sleeves. She didn't look at him.
+
+"I've been like this since I was little," she said. "The physicians couldn't explain it. Neither could the priests. And my village..."
+
+Her fingers tightened on the fabric.
+
+"They were afraid of me. I can't blame them."
+
+Vincent said nothing.
+
+"My parents found me a suitor once. His cart had a cracked wheel, so I picked it up to show him where." She paused. "The cart, I mean. Not the wheel."
+
+"And?"
+
+"He didn't come back for the cart."
+
+It was a joke. She'd even timed it like one.
+
+But her smile didn't reach her eyes.
+
+"How old were you?" he asked.
+
+"Seventeen. I left when I was eighteen." She looked up at the black wall of trees and the narrow strip of stars above it. "I've lived in this forest for five years. I grow a garden. I study herbs, and as much chemistry as I can learn from books. And when the moon is full, I come here for Moon Mushrooms. They only bloom two nights a month."
+
+Five years.
+
+Vincent thought of the way her eyes had lit up when a stranger with a sword fell through the ceiling.
+
+*So that's why.*
+
+Now she stood with her shoulders drawn in, very still. She was waiting for him to take another step back.
+
+He walked past her, picked up her basket, and held it out.
+
+"You dropped a mushroom," he said.
+
+Marina stared at him.
+
+She took the basket in both hands, as if it might break.
+
+"You aren't afraid?"
+
+"I hunt monsters for a living. I know what one feels like." He met her eyes. "You aren't one."
+
+Her lips parted. For a moment, she seemed to have forgotten how to talk.
+
+Then she turned away and became very interested in her mushrooms.
+
+"The Crimson Witch is still out there," Vincent said, giving her time.
+
+"Then you have more searching to do." She cleared her throat. "Unless you'd like to rest first. My cottage isn't far. The tea is good, and I can make something with these."
+
+She hesitated.
+
+"You're the first person I've spoken to in five years. I'd like it to last a little longer."
+
+He should have refused. The contract was open. The witch was out there somewhere, and every hour gave her time to find a fourth village.
+
+But the trail was cold tonight. And Marina was holding that basket so tightly that the handle creaked.
+
+Vincent glanced at the fallen oak. So much for his lookout post.
 
 "Lead the way," he said.
 
-Her smile returned — wider this time, with something in it that looked almost like relief — and she turned into the trees.
+Her smile came back, wide and bright and so full of relief that it hurt to look at.
 
-He followed her into the forest.
+She hurried into the trees, and he followed.
+
+*A woman who can rip up an oak with her bare hands just invited me home for tea.*
+
+He really hoped she was careful with the cups.

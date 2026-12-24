@@ -10,14 +10,24 @@ import './reader.css';
 // has loaded.
 const readerSettingsScript = `for(const s of document.querySelectorAll('select[data-setting]')){const v=document.documentElement.dataset[s.dataset.setting],o=v&&[...s.options].find(o=>o.value===v);if(o)o.selected=true}`;
 
+// ***bold italic***, **bold** and *italic*, longest marker first.
 function inlineText(value: string) {
-  return value.split(/(\*[^*]+\*)/g).map((part, index) =>
-    part.startsWith('*') && part.endsWith('*') ? (
-      <em key={index}>{part.slice(1, -1)}</em>
-    ) : (
-      part
-    ),
-  );
+  return value
+    .split(/(\*{3}[^*]+\*{3}|\*{2}[^*]+\*{2}|\*[^*]+\*)/g)
+    .map((part, index) => {
+      // split() puts the captured (marked) parts at the odd positions.
+      if (index % 2 === 0) return part;
+      if (part.startsWith('***')) {
+        return (
+          <strong key={index}>
+            <em>{part.slice(3, -3)}</em>
+          </strong>
+        );
+      }
+      if (part.startsWith('**'))
+        return <strong key={index}>{part.slice(2, -2)}</strong>;
+      return <em key={index}>{part.slice(1, -1)}</em>;
+    });
 }
 
 const markdownImage = /^!\[([^\]]*)]\(([^)]+)\)$/;

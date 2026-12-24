@@ -3,242 +3,404 @@ slug: chapter-03
 title: "Chapter 03 | Please Take Me with You"
 ---
 
-He was awake before the light.
+Vincent opened his eyes before dawn.
 
-The sky outside the guest room window was still the deep, undecided blue of pre-dawn — not night, not morning, but the unresolved hour between them. Vincent sat up without hurry and took stock of himself.
+He couldn't remember the last time he had slept like that. He had always been an early riser, but he usually woke up stiff and tired, with one hand already on his sword. This morning, his body felt light. Every old ache was gone.
 
-The tea had finished its work while he slept. He could tell immediately, the way you could tell the difference between a blade that had been properly set and one that only looked sharp. Everything was simply... more. The cold blue light coming through the window. The texture of the blanket under his hands. The distant, dense smell of the forest — damp earth and bark and the particular sharpness of early morning air that never quite made it into cities, where a hundred other things had already claimed the nose.
+He closed his hand. The strength was still there, coiled and quiet, as if it had always belonged to him.
 
-He dressed quietly. Jacket, gloves, boots. The Hunter's Mercy back at his hip. The crossbow across his back. He buckled each fastening with the same unhurried precision he always used in the quiet before a day's work.
+*So it wasn't a dream.*
 
-The house was silent.
+The window was deep blue. Cool air slipped in through the shutters, carrying the smell of damp earth and cold bark. Down the hall, slow and peaceful, Marina was breathing in her sleep.
 
-He stood still for a moment and listened to it.
+It would have been a lovely morning to stay in bed.
 
-A woodpecker somewhere in the near canopy, its rhythm staccato and businesslike. Birdsong in overlapping layers — he could distinguish six distinct calls without trying, could place them roughly in the trees to the north and east. The cool air shifting through the gap beneath the door, a half-degree change he felt against the back of his hand. The faint creak of a branch settling.
+But it wasn't the morning air that had woken him.
 
-He walked out of the house as quietly as he could, pulled the door to behind him without letting the latch click, and took up a position near the fence.
+*There.*
 
-The morning was still and wide and clear.
+Footsteps.
 
-He had been standing there perhaps ten minutes, learning the sounds of this particular corner of the forest, when he began to count.
+They were still far off, deep among the trees, where no ordinary man could have heard them. Twigs cracked. Metal scraped on metal. There were a lot of them, and they weren't lost.
 
-Footsteps. Fourteen separate gaits, plus one. He turned that one over in his mind as the sounds grew gradually less distant — there was something in its quality, a certain deliberateness, a weight of intent beneath the physical noise that his sharpened read now parsed without effort.
+They were getting closer.
 
-He knew that quality.
+Vincent sat up and reached for the Hunter's Mercy.
 
-He had been hunting it for three weeks.
-
-He stood at the fence and waited, expression neutral, and watched the treeline.
+Outside, the birds stopped singing.
 
 ---
 
-They came out of the forest in a loose, unhurried spread — fourteen men in the kind of mismatched armor that told you they had acquired it piecemeal over time, from wherever it could be sourced. Swords and axes and a few shortened polearms. They had the look of men who had done this before and expected to do it again, which was to say, the look of bandits.
+By the time he reached the garden fence, he had counted them.
 
-Walking slightly ahead of them was a woman.
+Fourteen men. Heavy boots, loose straps, bad discipline.
 
-Elyssa, the Crimson Witch.
+And one more, walking ahead of them. Light steps. Unhurried.
 
-The reports hadn't been wrong about the malice — it sat on her like a second skin, the particular weight of someone who had spent a long time making choices that bent certain things inside a person past recovery. She wore red, which was perhaps a deliberate choice or perhaps simply honest. Her hair was dark. Her expression, when she saw him standing at the fence alone, shifted from focused to something that might have been satisfaction.
+A sour chill crawled up the back of his neck. The read had always needed a touch. Now he could feel her through a hundred yards of forest.
 
-"I was looking for you," Vincent said mildly.
+He had followed that stain for three weeks.
 
-The Crimson Witch tilted her head. "And here we both are." Her voice was smooth, unhurried. The kind of voice that expected to be listened to. "You have a reputation, Vincent von Vayne. I won't pretend I could match you alone." She gestured, without looking back, at the fourteen men behind her. "I believe in practical solutions."
+*There you are.*
 
-He looked at the men — their stances, their weapons, the way a few of them were already assessing him and not liking their read of the situation. Hired blades with someone else's confidence, which was always a shakier foundation than their own.
+Mist curled between the trees. Behind him, Marina's little garden slept in its neat rows, beaded with dew. Vincent rested one hand on the fence and waited.
 
-"Bandits," he said.
+They came out of the gray light together. The men wore scraps of stolen armor and carried swords, axes, and a couple of sawn-down spears.
 
-"Capable men," she corrected pleasantly.
+In front of them walked a woman in red.
 
-"Even the Guild's finest," she went on, and said it with a certain relish, as though the phrase tasted good in her mouth, "would find fourteen opponents difficult to manage simultaneously. I am a practical woman."
+Her dress trailed over the wet grass without a sound. Long black hair framed a white, lovely face, and yet the moment he glanced away, he couldn't have said what that face looked like. Only her eyes stayed with him. They were bright and curious, like a child's.
 
-"You have made that clear," Vincent said.
+A child holding a jar with something trapped inside.
 
-The front door of the house opened behind him.
+"Vincent von Vayne," said Elyssa, the Crimson Witch. "I hear you've been looking for me."
 
-He didn't turn around, but he heard it — the quiet sound of Marina stepping outside, the slight hesitation when she saw what was in the yard, then her footsteps coming to stand somewhere a few feet behind and to his left. She was quiet for a moment.
+"Three weeks," he said. "You're hard to find."
+
+"I was preparing. I've read every report on you I could steal." She said it without a trace of shame, like a scholar reading out a measurement. "Even at the peak of my strength, I could never beat you alone."
+
+She waved a hand at the men behind her.
+
+"So I brought help."
+
+She trailed her fingertips along Marina's fence.
+
+The wood went gray. The gray ran down the post and into the soil, and it spread. Lavender crumbled. Mint curled up and turned to dust. Row by row, without a whisper, half the garden died.
+
+Elyssa tilted her head and watched it go.
+
+"Eleven seconds," she murmured. "Quicker than wheat."
+
+Vincent's jaw tightened.
+
+"There was a farmer in the second village," he said. "He buried sixty cattle with his own hands."
+
+"Was there?" She thought about it. "Did he recover? I never got to see the end."
+
+She meant it. She truly wanted to know.
+
+*There's nothing left in there.*
+
+Behind him, a door opened.
+
+---
+
+"Vincent? Why are you up so—"
+
+Marina stopped on the step.
+
+She had a shawl around her shoulders, and her dark brown hair was loose and tangled from sleep. She looked at the armed men. She looked at the woman in red.
+
+Then she saw her garden.
+
+She didn't scream. She only made a tiny sound, as if someone had stepped on her hand.
 
 "Is that her?" she asked.
 
-"Yes," he said.
+"That's her," he said.
 
-The Crimson Witch's eyes moved to Marina, and something shifted in them — the particular, cold brightness of someone who had just spotted an opportunity they hadn't planned for. A slow smile opened across her face.
+Elyssa's bright eyes slid past him, and she began to smile.
 
-"Well." She looked at her men. Her voice carried. "If any of you takes that hunter's head, the woman is yours. I'll add a bonus to what I've already paid."
+"My, my. One night in these woods, and you've already found such pretty company." She turned to the men behind her. "I'll double your pay for the hunter's head. And whoever takes it can keep the girl."
 
-The men behind her reacted the way men like that reacted to such an offer. The sound was not pleasant.
+Laughter rolled through the bandits. It was an ugly sound.
 
-Vincent glanced briefly to his right at Marina.
+Vincent's hand left the fence.
 
-He was not particularly worried about her. He had felt her read in the church — there was no darkness, no power, nothing that would protect her from a crossbow bolt or a sword thrust. But he had also watched her pull a full-grown oak tree out of the ground with her bare hands and hold it overhead without strain. The bandits were armed and dangerous and would cause him significant trouble if left to roam freely.
+"She has nothing to do with this," he said. "Touch her, and you'll regret it."
 
-He doubted they could touch a hair on her head.
+"Fourteen against one," said Elyssa. "I'm a practical woman, Vincent. I don't fight fair."
 
-He still didn't intend to let them try.
+*Neither do I. Not since last night.*
 
-"The woman is not part of this contract," he said, and said it without particular emphasis, as one states an obvious fact. "Touch her, and you will regret the decision."
+She raised one white hand and let it fall.
 
-The Crimson Witch glanced at Marina with an expression of bright, theatrical interest. "My, my. You've only just arrived in the area and you've already acquired such a beautiful companion." She almost sounded approving. "I didn't know you had such taste."
-
-"I said," Vincent repeated, without raising his voice, "don't touch her."
-
-The Crimson Witch raised her hand and let it fall.
-
-Fourteen men came forward.
+They charged.
 
 ---
 
-This was not, Vincent reflected, particularly fair.
+They were so *slow*.
 
-Not to the bandits.
+The first sword came for his neck. Vincent watched it travel. He had time to notice the rust on the blade.
 
-He had spent twenty-eight years building the capabilities that had made him the Guild's finest before last night. Even at his prior level, he had been a man that seasoned professionals thought carefully about engaging. With the tea settled fully into his bones — with the door Marina had opened now standing wide — the gap between what he had been and what he was now was not a matter of degree.
+He leaned aside, caught the man's wrist, and twisted. The sword dropped. His knee came up.
 
-The first bandit swung at him from the left. He stepped past the blade the way a man steps past a lamppost, except he hadn't needed to look to know exactly where the swing would end. He took the man's sword arm at the wrist, applied pressure, heard the weapon drop, and put the man down with his knee in one motion. Second and third came from ahead — he went between them, an elbow to one jaw, a controlled shove that sent the other into a third man coming from the right, and both went down.
+One.
 
-They were slow. Not truly slow — these were men who had survived long enough to get paid for violence. But to him, now, they moved through air that seemed to have thickened around them while everything about him moved with a clarity and ease he had never before had access to.
+Two more rushed in, shoulder to shoulder. He stepped between them. His elbow met a jaw, his palm met a chest, and the second man flew backward into a third. They went down in a tangle of arms and cheap iron.
 
-He was not unkind about it. Where he could disarm rather than harm, he did.
+*Too hard. Careful.*
 
-He was working his way through the fifth and sixth when he heard a rush of footsteps go past him — one of the bandits, breaking off from the group, cutting hard around his right side. Not coming for him.
+He had only meant to push him.
 
-Going for Marina.
+An archer drew at the back of the pack. Vincent's hand flashed over his shoulder, the crossbow bucked, and the bow burst apart in the man's fingers.
 
-Vincent didn't stop him.
+"What the hell is he?" somebody yelled.
 
-He finished the man in front of him, spun to his left for the next two, and in his peripheral vision tracked the bandit closing in on Marina with a sword drawn back for a wide, theatrical arc — the kind of swing a man made when he expected no resistance.
+A spear thrust at his ribs. He snapped the shaft with one hand and tapped its owner on the forehead with the broken end. The man's eyes rolled up.
 
-What happened next was extremely efficient.
+Vincent wasn't even breathing hard.
 
-Marina sidestepped the swing without rushing, let it pass her by a comfortable margin, then reached over and took hold of the man's sword hand — wrist and forearm — with both of hers. She reversed the momentum, guided the man's own arm, and drove the pommel of his own sword squarely into his face.
+Then boots pounded past on his right.
 
-The sound was definitive.
+One of them had broken away. He was sprinting for the house, his sword held high and a grin on his face.
 
-The bandit sat down heavily on the ground, dropped the sword, and produced a series of pained and incoherent sounds at considerable volume.
+He was going for Marina.
 
-The bandit nearest to him had been moving in to assist. He stopped. He looked at his colleague sitting in the dirt, then at Marina, then back again. He had an axe. He threw the axe — the last-resort move, the gesture of a man who had decided that *more distance* was the correct tactical adjustment.
+Vincent could have stopped him.
 
-Marina caught it.
+He thought of an oak tree, hanging in the moonlight.
 
-She didn't reach for it. She just raised her hand and caught it, the same way you caught a thrown roll of bread across a kitchen table, the kind of catch that required no particular effort because you had already judged where it would be.
-
-She looked at the axe. Then she looked at the bandit.
-
-"Did you drop this?" she asked, in the same mild, pleasant tone she might use to return a dropped glove.
-
-She flipped it lightly in her hand and threw it back, gently, underhand. It tumbled end over end and struck him flat-first in the abdomen. He made a noise like a punctured bellows and folded at the middle, sitting down in the grass with an expression of profound personal defeat.
-
-Somewhere behind Vincent, the bandit leader had gone very quiet.
-
-"That's it." His voice had the particular quality of a man making a decision he should have made earlier. "I'm done. I am *done*."
-
-"I paid you," the Crimson Witch said, and the smooth voice had developed an edge.
-
-"You paid me to fight Vincent von Vayne," the leader said. He was already backing toward the treeline, and two of his men were following. "You didn't say anything about *her*. I didn't come out here to fight two—" he stopped, seemed to reach for a word, and settled for the most honest one available. "—*monsters*. Keep your money."
-
-He was gone into the forest. Most of the men who could still walk went with him. The ones who couldn't were occupied with sitting on the ground and reconsidering their professional choices.
-
-The Crimson Witch stood alone.
-
-Her expression had moved from satisfaction through anger through something harder and flatter. Then she raised both hands.
-
-The first fireball came at him. He stepped aside and watched it pass. The second he deflected with a flat swipe of the Hunter's Mercy, the silver blade scattering it into nothing on contact. A bolt of lightning she threw high and wide, her aim off in her anger. An ice shard he stepped away from, then another, then he simply walked toward her while she threw everything she had at him, and the gap closed regardless.
-
-A fireball struck the wall of the house. Stone cracked. A section above the left window blew inward.
-
-"Sorry," Vincent said, without turning around.
-
-"It's fine," Marina called from behind him. "Focus."
-
-The Crimson Witch's attacks were becoming erratic. She had the power — she had the considerable, lethal power of someone who had used it to lay waste to three villages — but power required direction, and direction required composure, and her composure was coming apart at the seams as he kept walking.
-
-He stepped inside her last throw. His right hand brought the pommel of the Hunter's Mercy around in a short, precise arc and struck her at the hip. It was not a killing blow. It was a measured one — enough force to send her down, to take the legs from under her, to put her on the ground.
-
-The Crimson Witch hit the earth hard and did not get up.
-
-Vincent crouched and worked quickly. The Guild-issue rope from his belt — braided silver thread through hempen cord, with specific properties that the Guild's artificers had spent considerable effort developing. He bound her wrists and watched the rope's faint light pulse once as it made contact. The malice in her settled, dulled, like a fire suddenly starved of air.
-
-She knew what the rope was. The fight went out of her eyes and something else came in — something rawer, without the composure the power had given her.
-
-"Please," she said. Her voice was nothing like it had been a minute ago. "I can pay. I can tell you things. I can—"
-
-Vincent reached into the pouch at his belt and withdrew the purification stone.
-
-It was white. Plain. Roughly the size of a large coin, worn smooth from use. He pressed it against her forehead.
-
-The light that came from it was quiet and total. Not violent — there was no sound, no explosion, no dramatic finality. The Crimson Witch's voice cut off mid-breath. The light held for three full seconds, and when it faded, there was nothing where she had been. No body. No trace. Only a faint drift of black mist already dissolving into the morning air, gone before it had time to settle.
-
-Vincent stood. He looked at the empty air for a moment, then put the stone back in its pouch.
+*...Good luck to you.*
 
 ---
 
-Marina walked up beside him.
+The bandit swung.
 
-She looked at the place where the Crimson Witch had been. Her expression was quiet and precise — the face of someone assembling information.
+Marina took one step to the side. The blade hissed past her shawl and hit nothing.
 
-"Is it finished?" she asked.
+She frowned at him. Then she took hold of his sword arm with both hands, bent it back the way it had come, and introduced his nose to the pommel of his own sword.
 
-"Yes." He turned the rope in his hands and coiled it back carefully. "The darkness had consumed her completely. The stone doesn't distinguish — it purifies. When there is nothing left beneath the darkness to protect, the stone takes everything." He paused. "The Guild does not use it lightly."
+*Crunch.*
 
-Marina looked at him.
+He sat down in the dirt and began to howl.
 
-"So your mission here is complete," she said. "You will go back to the Guild. Report. Collect the bounty." A statement, not a question.
+A second man skidded to a halt. He stared at his friend. He stared at Marina. He looked at the axe in his hand, made a very poor decision, and threw it.
 
-"That's right."
+It spun end over end, straight at her face.
 
-She was quiet for a moment. Something was working behind her expression, something she was deciding whether to say. He waited.
+She caught it.
 
-"Take me with you," she said.
+She didn't even seem to think about it. She just put up a hand and plucked it from the air, like a bread roll tossed across a kitchen.
 
-He looked at her.
+The whole yard went quiet.
 
-"I know how to look after myself," she said, before he could speak. "I've had five years to practice." She said it without bitterness, simply factually. "And you saw this morning that I am hardly helpless."
+Marina looked at the axe, then at him.
 
-"My work is dangerous."
+"Did you drop this?" she asked politely.
 
-"Your work was dangerous," she said. "I have been watching you for the past few minutes. I think the nature of the danger has changed somewhat."
+She tossed it back underhand.
 
-That was, he had to concede, accurate.
+The flat of the blade hit him in the stomach. All the air left him in one long wheeze, and he folded up and sat down next to his friend.
 
-She went on, more quietly. "I had grown accustomed to it. The solitude. I thought I had. But you arrived last night and—" she stopped, chose again. "I want to see the civilization again. I want to be useful. What I know — the herbology, the chemistry, the teas — it could help people." She looked at him steadily. "Let me help people."
+"That's it," said a hoarse voice. "I'm done."
 
-She paused.
+It was the leader, a big man with a scar through one eyebrow. He was already backing toward the trees.
 
-"I could cook," she said, and there was something almost endearingly practical about the way she said it, like she was building a list of credentials. "I could wash your clothes. I could make healing teas. I could—"
+"I paid you," said Elyssa.
+
+"To fight *him*! You never said a word about her!" He jabbed a shaking finger at Marina, then at Vincent. "I'm not dying for a couple of monsters! Keep your gold!"
+
+He ran. The others ran after him, limping and swearing and dragging their friends by the collar.
+
+Vincent barely noticed them go.
+
+He was looking at Marina.
+
+She hadn't moved. Her hand was still half raised, and all the color had left her face.
+
+*Monsters.*
+
+She'd heard that word before.
+
+"Marina," he called.
+
+She looked up.
+
+"He said a couple," said Vincent. "That means he was counting me, too."
+
+She blinked. Slowly, her shoulders came down, and the corner of her mouth twitched.
+
+That was when the air caught fire.
+
+---
+
+The first fireball screamed at his head. He ducked, and heat seared the back of his neck.
+
+He drew the Hunter's Mercy. The second burst against the silver blade and scattered into sparks.
+
+"Fascinating," said Elyssa.
+
+All around her feet, the grass was turning gray. The ring grew wider with every breath she took. She was drinking the life out of the ground, and it poured from her hands as flame, as lightning, as ice.
+
+Vincent walked toward her.
+
+Lightning split the mist. He sidestepped it. Ice hissed past his cheek. He kept walking.
+
+Her smile thinned.
+
+"You weren't this fast in the reports," she said. "What changed? What did you *do*?"
+
+He didn't answer.
+
+Those curious eyes darted past him, to the doorway.
+
+"Was it her?"
+
+She threw everything at Marina.
+
+It came as a roaring white spear of fire, faster than an arrow. Marina's eyes went wide. There was nothing to catch.
+
+*No!*
+
+The ground cracked under Vincent's boot.
+
+He crossed the yard in a heartbeat. He landed in front of her, braced his feet, and swung. Silver met flame. The spear broke in two around the blade, and one half slammed into the house. Stone exploded inward beside the window.
+
+Smoke rolled over them. The edge of his cape was burning.
+
+He stood with his back to her and his heart slamming against his ribs.
+
+"Are you hurt?"
+
+"N-no."
+
+He slapped out the flames and glanced at the hole in her wall.
+
+"Sorry about the house."
+
+Two weeks of work. A wall she'd rebuilt four times.
+
+"It's fine," said Marina. Her voice was shaking. Then it wasn't. "Vincent? Go get her."
+
+He went.
+
+---
+
+Elyssa hurled fire. She hurled ice. Her aim was wild now, and her hair whipped around her face. For the first time, she took a step back.
+
+He was already inside her reach.
+
+He turned the sword in his hand, and the pommel cracked against her hip. Her legs gave way. She hit the gray earth hard.
+
+Before she could lift a hand, he had the rope around her wrists. It was Guild-made, hemp braided with silver thread. It pulsed once with pale light, and the flames between her fingers went out.
+
+She stared at the rope. She knew what it was.
+
+"Wait," she said.
+
+He reached into the pouch at his belt.
+
+"Wait. Please. I can pay you. I can tell you things, so many things, you have no idea what I've *learned*—"
+
+"What was the name of the first village?" asked Vincent.
+
+Her mouth opened.
+
+Nothing came out. She wasn't hiding it. She'd simply never thought it was worth remembering.
+
+He took out the purification stone.
+
+It was small, white, and worn smooth, no bigger than a large coin. It burned away darkness and left the person underneath unharmed.
+
+If there was still a person underneath.
+
+He pressed it to her forehead.
+
+There was no scream. Light bloomed without a sound, soft and white, and filled the yard from the fence to the trees. One second. Two. Three.
+
+When it faded, he was kneeling alone.
+
+A wisp of black mist drifted up from the grass. The morning breeze carried it off.
+
+Vincent stayed where he was for a moment, the stone cooling in his palm.
+
+*It's over*, he told the farmer, wherever he was. *She's gone.*
+
+A bird began to sing.
+
+---
+
+Marina came to stand beside him.
+
+The sun had cleared the trees, and gold light lay across the ruined yard. She knelt at the edge of the dead soil and picked some up. It ran through her fingers like ash.
+
+"There was nothing left of her?" she asked.
+
+"Nothing. The stone would have saved it if there were."
+
+She was quiet for a while. She closed her fist around the gray dust.
+
+"I think I can fix this," she said. "The soil. It wouldn't be fast, but I can see how she did it. The villages look like this too, don't they?"
+
+"Worse."
+
+She nodded. He could see her fighting with something, trying to line up the words.
+
+"So you'll go back now," she said. "To the Guild. For your report."
+
+"Yes."
+
+"And then there'll be another contract."
+
+"There always is."
+
+"That's good. I mean, not good, but..." She stopped. She twisted the end of her shawl. "I should let you go, then."
+
+Neither of them moved.
+
+"I washed two cups last night," Marina said suddenly.
+
+Vincent looked at her.
+
+"I've only ever washed one." Her voice cracked. "I stood there holding the second one like an idiot, and I didn't want to put it away. I thought I was used to this. I really did. And then you fell through a roof."
+
+She turned to face him. Her amber eyes were wet, and she was gripping that shawl like the edge of a cliff.
+
+"Please take me with you."
+
+The wind stirred the ashes of her garden.
+
+"My work is dangerous," he said.
+
+"Someone threw an axe at me before breakfast."
+
+He had no answer to that.
+
+"I can help," she rushed on. "I can heal that soil. I can make medicine. I can cook, and wash clothes, and carry things, I'm *very* good at carrying things. I don't take up much space, and if people are frightened of me, I'll stay out of sight, I'll keep quiet, I'll—"
 
 "Marina."
 
-She stopped.
+She stopped. She squeezed her eyes shut, as if waiting for a blow.
 
-He looked at her for a moment. At the house she had built herself, stone by stone, in two weeks, in the middle of a forest, because she had had nowhere else to go. At the basket she had carried to the church last night for a simple, honest, practical purpose. At the way she had caught the axe.
+Vincent thought of the Guild's long halls, and of the companions' register. Queen Katherine had started it because hunters who worked alone burned out quickly and died young. Ever since, the Guild had encouraged every hunter to find a partner.
 
-The Guild's statutes on companions were clear and generous — it had been Katherine's design, in the second year of her reign, recognizing that hunters who worked entirely alone burned out faster and died sooner. Companions were registered, vetted, and provided certain Guild protections. Many hunters had them. Some had spouses who hunted beside them, and those pairs had the Guild's highest mission success rates, something that the administrative records noted with the quiet satisfaction of a policy working as intended.
+Some had found more than that. There were husbands and wives in that register who had met on a mission, saved each other's lives a few times, and come home engaged. They fought back to back, bickered over the maps, and brought home more finished contracts than anyone else.
 
-Vincent himself had never taken one.
+Every year, Aaron asked Vincent whether he had a name to put in it.
 
-He considered what Marina had shown him in the past twelve hours. The read in the church — clean, completely clean. The tea, which had opened something in him that he hadn't known was closed. The calm with which she had handed a man his own sword pommel in the face without raising her voice.
+Every year, he said he worked better alone.
 
-He made his decision.
+He looked at the woman who had built a second chair for nobody.
 
-"When we return to the Guild," he said, "I'll register you as my companion. It gives you Guild protection — legal standing, access to their resources, a stipend."
+"You won't stay out of sight," he said. "And you won't keep quiet. If you come with me, you'll come through the front gate, as my registered companion. You'll have the Guild's protection, a proper wage, and a terrible bed."
 
-Her eyes went wide. The steadiness she had been holding so carefully for the past minute came apart slightly at the edges, and what replaced it was simply, openly delighted.
+Marina's eyes flew open.
 
-"I'll make breakfast," she said immediately, turning toward the house. Then she turned back. "And pack my things. I'll be quick." Then turned again. "The essentials only." A pause. "And the mushrooms, I should bring a supply—"
+"Really?"
 
-"Marina."
+"It's a very terrible bed."
 
-She stopped, halfway to the door.
+"*Really?*"
 
-"Take the time you need," he said.
+"I'd be a fool to leave you here," said Vincent. "You make good tea."
 
-She smiled at him — the full, unguarded version of it, the one that did not appear to calculate how it landed — and went inside.
+She laughed. The tears spilled over at the same moment, and she scrubbed at them with both hands, laughing and crying and trying to talk all at once.
 
-Vincent turned back to look at the forest. The morning was well up now, the light coming gold through the canopy, birdsong settling into the comfortable patterns of full day. The black mist from the purification stone was long gone. The bandits who could walk had walked. The ones who couldn't were beginning to stir and make sounds that suggested they would be someone else's problem shortly.
+"I'll make breakfast! And pack! Just the important things. And the mushrooms, and the seeds, and my journals, and, oh, the *wall*—"
 
-From inside the house came the smell of a fire being kindled, and then, a little later, something cooking.
+She spun around, marched to the edge of the trees, and picked up a boulder the size of a cow.
 
-He sat down on the fence and waited.
+She carried it across the yard, squinted at the hole in her house, and pushed the boulder in.
 
-The day was going to be fine.
+It didn't fit. It stuck out by at least two feet.
+
+Marina took a step back and studied it.
+
+"Good enough," she decided, and she ran inside.
+
+Vincent sat down on what was left of the fence. Pots clattered. The smell of frying mushrooms drifted out through the cracks around the boulder. Someone was humming, slightly off-key and much too loud.
+
+He'd come to this forest to kill a witch. He was leaving it with a companion.
+
+*How am I going to explain this to Aaron?*

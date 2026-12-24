@@ -3,116 +3,194 @@ slug: chapter-12
 title: "Chapter 12 | Unholy Casualties"
 ---
 
-The pyre burned high against the gray afternoon.
+Thirteen bodies burned beneath a gray sky.
 
-Marina's arms were around him, her face turned toward the fire. He had not moved when she reached for him, and he did not move now. He simply stood and let her hold on, because some things required holding on to something, and there was nothing else useful he could do at this moment for the people burning on that pyre.
+There was no wind. The smoke went straight up, thin and dark, over the thatched roofs and the little stone well and the bare brown orchards. The whole village stood around the fire. Nobody spoke. There was only the crackle of the wood, and the sound of people weeping.
 
-Thirteen of them.
+Marina clung to Vincent. Her knuckles were white against his jacket, and her face was turned toward the flames. She wouldn't let herself look away.
 
-The Church officials had begun the rite — the words that were older than the building that employed them, the words for returning the dead to whatever waited past the boundary of the living. They spoke in the register that the rite required: not loudly, not for the living's benefit, but steadily, and the sound of it ran under the crackle of the fire and under the sound of the village weeping, which was also steady.
+"Four hours," she whispered. "We were four hours late."
 
-A hundred and sixty people lived in this place. Close-knit in the way that small villages were close-knit — everyone's harvest was everyone's business, everyone's children grew up under everyone's watch, everyone knew the sound of everyone else's footsteps on the road. They had woken two mornings ago to find thirteen of their own standing wrong in the gray light at the village's edge, and they had understood what had to be done, because they were people who knew animals and livestock and the mercy of ending things cleanly, and they had done it with pickaxes and hammers while they were still able to, while the numbers were still small enough to manage.
+He had no answer. He had killed monsters for years, and not one of them had taught him what to say now.
 
-Then they had stacked the pyres themselves and sent the runner.
+So he put his arms around her and held on.
 
-Marina and the tonic and two Guild field teams had arrived four hours too late.
+---
 
-She was still shaking, finely, in the way a person shook when they had stopped the outward expression of a thing but the body had not yet received the message. Her knuckles against his jacket were white.
+A hundred and sixty people lived in Thornwell.
 
-"I couldn't reach them in time," she said. Her voice was quiet and very controlled. "The contamination spread faster than the scout's report indicated. If we had had the report six hours earlier—"
+They all knew one another's dogs. They knew whose roof leaked, and whose bread was best, and whose footsteps were coming up the road in the dark. And three nights ago, a stranger had stopped to water his horse.
 
-"You reached forty-seven other people," he said.
+He'd been very polite. He had stood by the well for a little while, and then he had ridden on.
 
-She was quiet.
+By the next evening, people were cold and couldn't get warm. By midnight, some of them didn't know their own children.
 
-"In this region. In the past two days." He was not trying to argue the mathematics of it into comfort — the mathematics did not produce comfort. "Forty-seven people who are alive because you reached them in time."
+And in the gray hour before dawn, thirteen of them had gotten up out of their beds, with green light in their eyes and no breath in their chests, and walked out into the square.
 
-"And thirteen who are not."
+There were no soldiers in Thornwell. There were farmers, with pickaxes and hammers. They knew what it was to end an animal's pain. They had looked at their neighbors, at their brothers and their wives, and they had understood that nobody else was coming.
+
+So they did it themselves. Then they stacked the wood.
+
+When Marina's wagon came tearing down the road with its crates of silver bottles, the fire was already lit.
+
+---
+
+"You saved forty-seven people," said Vincent quietly.
+
+He could feel her trembling. It was very fine and very fast, like a bird held in the hand.
+
+"In two days," he said. "Four villages. They'd all be on a fire like this one, if it weren't for you."
+
+"And thirteen are on this one."
 
 "Yes," he said.
 
-He did not say *it was not your fault*, because she knew that, and she was not blaming herself in the way that required that correction. She was simply standing beside thirteen pyres and refusing to look away from them, which was the right thing to be doing, and the shaking was the right response to what she was looking at, and there was nothing to fix about any of it.
+He didn't tell her that it wasn't her fault. She knew. That wasn't why it hurt.
 
-They stood together while the fire did what fire did.
+In front of the flames, Matthias was speaking the last rites. He had walked the whole way from the capital in his worn-out sandals, and he wouldn't let anyone else do it. He used the oldest words of all, older than the cathedral, older than the crown. His harsh voice had grown gentle.
+
+"*Your work is done. Your road is ended. Lay down what you carry. You may rest now.*"
+
+The villagers murmured it after him.
+
+*You may rest now.*
+
+Something tugged at Marina's sleeve.
+
+It was a little girl of about six, with a blanket around her shoulders and a crooked braid. Marina had poured a silver bottle down her throat that very morning. There was still a bit of a chill in her small fingers.
+
+She was looking at the fire.
+
+"My papa's in there," she said.
+
+Marina made a sound as if she'd been struck. She let go of Vincent and got down on her knees in the mud.
+
+"What was his name?" she asked, when she could.
+
+"Tam. He made barrels."
+
+"Tam," Marina repeated.
+
+The girl thought about something for a while. Her lower lip wobbled.
+
+"Is he going to get up again?" she asked.
+
+The people standing near them went very still.
+
+"No," said Marina. Tears were running down her face, but her voice was steady and warm, and she took the little cold hands in both of hers. "No, sweetheart. He was very tired, and somebody was cruel to him, and wouldn't let him sleep. But he's asleep now. Nobody will ever wake him up again. I promise."
+
+The girl looked into her eyes to see whether it was true.
+
+Then she nodded, and leaned forward, and hid her face in Marina's neck.
+
+Vincent turned his head away. The smoke was stinging his eyes.
 
 ---
 
-Aaron was behind them, at a distance that was respectful without being absent. He had arrived with the second field team and had spent the past hour doing what Guild Masters did at scenes like this: making the practical arrangements that allowed other people to grieve, organizing the relief supplies, speaking with the village headwoman in the quiet and functional way that she needed someone to speak with her.
+When the fire burned low, Marina went to the village headwoman and asked for the names.
 
-He came to stand beside them when the rite had finished and the volume of the weeping had eased from acute to continuous.
+She wrote them all down in her journal, one to a line. *Tam, who made barrels. Old Wenna, who kept bees. Joss and Peter, brothers.* She didn't write down anything about doses, or hours, or symptoms. She filled the page, and she closed the book.
 
-"I had hoped," he said, to no one in particular, "that none of them would need to be used."
+Then she took a jar out of her pack.
 
-He looked at the pyre. He had the expression of a man who had sent people into the world to prevent something and was standing at proof that prevention had a margin of error.
+*Tap*, went the wren. *Tap.*
 
-"The civil war," he said, after a moment. "Formal reports came in this morning." He did not make it sound like good news, because it was not exactly good news. "Gaius's rebellion is official. Sigismund's forces are engaged on the internal front. His agents operating in Faryn—" a pause, "—most of them have been recalled. The necromantic activities against our border regions have effectively ceased, at least for now."
+It had been pecking at that glass for two weeks. Its little beak was worn almost to nothing.
 
-"For now," Matthias said. He had been standing a few steps further back, hands folded, with the particular stillness of a Church official who had done many rites for many dead and had learned not to let the stillness become distance. He stepped forward now. "The question that keeps me awake is whether Sigismund, cornered and losing, reaches for those compounds against his own people. Against Gaius's forces. Against the cities that have declared for the rebellion." He said it without drama, because the drama was already present and did not need to be added to. "He has not done it yet. That restraint may be tactical or it may be moral. I do not know which."
+"I kept you because I needed to understand," she told it. "I do now. I'm sorry it took so long."
 
-"If it is tactical," Vincent said, "it ends when the tactics run out."
+She knelt and set the jar down among the embers.
 
-Matthias nodded.
+There was a flicker of green, as small as a firefly. Then it was gone.
 
-"Then we need to end the supply first," Vincent said.
+The tapping had stopped.
 
-He looked at the fire again. Marina's grip had not loosened, but the shaking had stilled, gradually, as the rite wound down and the worst of it became something that had happened rather than something that was happening. She exhaled. It was a long breath, the kind that came at the end of something.
+She stayed there for a moment with her head bowed. When she stood, she put a hand into her pocket and brought out a chestnut. It was the last one. She pressed it into the earth at the edge of the square, and she poured what was left of a silver bottle over it, and patted the soil flat.
 
-She turned to face him.
-
-Her eyes were wet — not streaming, but wet, the particular wetness of someone who had held it very close to the surface for a long time and had let a small amount through. She looked at him with the directness she always had, even now, even like this.
-
-"You did more than enough," he said. "More than what was asked of you. More than what anyone here had reason to expect from someone who was not here three weeks ago."
-
-She nodded. It was the kind of nod that took something in and held it rather than arguing with it.
-
-She wiped her eyes with the back of her hand. Then she straightened, in the specific way of someone recalling who they were.
+"It'll take a while," she said to nobody in particular. "But it'll be tall."
 
 ---
 
-The raven arrived as the sun began its descent.
+Aaron had been carrying sacks of flour since noon. There was ash in his gray beard. He set the last one down on the headwoman's doorstep and came over to them, wiping his hands.
 
-It came from the northwest — from the direction of the Arno, which was the direction everything was coming from these days — and it found Vincent's arm with the precision of a bird that had been trained to deliver to a person rather than a place. Black, serious, unimpressed by the pyre and the weeping. It held its leg out with professional indifference.
+He looked at the coals.
 
-He took the message.
+"I packed those bottles myself," he said heavily. "I kept hoping I'd have to unpack them again."
 
-The handwriting was military: clean, compressed, nothing wasted. He read it once, and then again.
+For a while, they all just stood there.
 
-Gaius had the location.
+"There's word from Arno," he said at last. "Gaius is winning. He took two cities last week, and hardly had to draw a sword. The people opened the gates. Sigismund's called all his men home to defend him, even the spies. The one who came here was probably on his way back." His mouth twisted. "He just thought he'd do one more job as he was passing."
 
-A remote valley in the upland territory between Mount Alderas and Mount Hypasias — a hundred miles from the Arno capital, an area of old geological drama that had been settled once, abandoned, and re-settled in a different way by people whose purposes did not benefit from witnesses. The valley had a name on the old maps: *Screeching Valley*, which the locals had given it for the sound the wind made through the passes.
+"So the villages are safe?" asked Marina.
 
-Vincent looked at the name and thought about what else might have produced that sound in the past year, and arrived at a conclusion that he set aside with the professional efficiency of a man who could not afford to let that particular thought finish itself right now.
+"For now."
 
-Gaius's last line: *Act fast. I will hold the rebellion from putting Sigismund's back entirely to the wall — a cornered man with nothing left is more dangerous than a losing one. But I cannot hold forever.*
+"That's what frightens me," said Matthias.
 
-He handed the letter to Marina.
+He had come up behind them without a sound. In the dusk, his hollow face looked like something carved on a tomb.
 
-She read it. Her eyes moved through it quickly, and when she reached the valley's name something in her expression settled — not relief, not satisfaction, but the particular quality of a resolution becoming real. The thing they had been moving toward had a location now.
+"He's losing," said the cardinal. "He has his back against a wall, and he has a whole cellar full of this. So far, he hasn't used it on his own cities. I'd like to believe that there's some last scrap of shame in him." He shook his head. "But I think he just hasn't gotten desperate enough."
 
-She looked up at him.
+"When he does," said Vincent, "Thornwell will be the first of a thousand."
 
-The tears were done. The face she had was the face she brought to things that needed doing.
+Nobody argued.
 
-"Tonight," she said.
+He looked at the ring of blackened earth. He looked at the little girl with the crooked braid, asleep on a pile of flour sacks with Aaron's coat tucked around her.
 
-"Tonight," he agreed.
+*I need a place. Just give me a place.*
 
-She looked at the pyre — at the last of it, the coals now more than fire, the gray smoke rising straight in the still air — and she looked at it for another moment. Not long. Long enough.
+High above the smoke, something croaked.
 
-Then she turned to Aaron.
+---
 
-"We will need supplies for two days' hard travel and one engagement at the end of it," she said. "Medical kit, full. The concentrated tonic, eight doses in case of exposure. Standard pack." She paused. "And whatever I can produce in the next three hours for the remediation work. The land around that facility will need to be treated immediately after the production stops."
+The raven dropped out of the red sky like a thrown stone.
 
-"Three hours," Aaron said. "You'll have it."
+It was a big, ragged bird with a bad temper. It landed on Vincent's arm hard enough to bruise, gave the pyre one cold glance, and stuck out its leg. When he untied the message, it bit him.
 
-She nodded and started moving.
+He unrolled the strip of paper. The writing was small, square, and steady.
 
-Vincent watched her go — back toward the Guild team's camp, where her equipment was, with the focused and unhurried stride of someone who had decided where to put themselves and was going there.
+*We have found it.*
 
-He looked at the pyre once more.
+*The old maps call it Screeching Valley. It lies between Mount Alderas and Mount Hypasias, a hundred miles from the capital. Nobody has lived there for a century. The shepherds won't go near it. They say that the wind screams in the passes, day and night.*
 
-Thirteen people from a village of a hundred and sixty, who had woken one morning to find the world had changed in a way that the world had no right to change.
+*My scouts say that it isn't the wind.*
 
-He looked northwest. Toward the mountains. Toward the valley with the old name.
+Vincent read that line again. His hand closed slowly around the hilt of the Hunter's Mercy.
 
-He went to prepare.
+*I can't bring an army. He would only use it. I'll press him gently, and leave him a road to run to, so that he doesn't do his worst. But I can't hold back forever, and neither can Eastern Arno.*
+
+*Come quickly.*
+
+*— Gaius*
+
+He held the paper out to Marina.
+
+She took it. The last of the daylight lay across the page. He watched her amber eyes move down the lines, and he saw them stop. He knew which line it was.
+
+She folded the paper, once, and then again.
+
+She wiped her face with the back of her hand, and it left a streak of ash across her cheek. The trembling had stopped. She wasn't the shy woman who had scrubbed a dusty cup in the middle of the forest, and she wasn't the frightened one who had stood in the street and listened to them call her a monster. She'd carried both of them all this way. Now they were standing up inside her, side by side.
+
+"Aaron," she said. "I need eight bottles of the strongest tonic, bandages, and food for two. And every Moon Mushroom that's left in the wagon. I'll have to brew something for the soil. Give me three hours."
+
+"You'll have it in two," said Aaron.
+
+He was already shouting for his hunters.
+
+Marina picked up her pack. She slid the black iron pan into its loop and pulled the strap tight.
+
+She turned to Vincent.
+
+Behind her, the first stars were coming out. The embers glowed at her back, and a dark red light ran through her hair like a banner.
+
+"Tonight?" she asked.
+
+He looked to the east. Far away, beyond the hills, beyond the border, the mountains stood black against the rising moon. For an instant, with those ears that could hear a raindrop fall, he thought that he caught something on the wind.
+
+It was very faint. It was very high.
+
+It sounded like screaming.
+
+Vincent swung the crossbow onto his back.
+
+"Tonight," he said.
