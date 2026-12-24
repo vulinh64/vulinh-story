@@ -233,7 +233,7 @@ The Hunter's Guild stood above the rooftops, five floors of dark stone with a to
 
 "That's a fortress!"
 
-"It had to be," said Vincent. "Six years ago, Chancellor Robert turned the garrison against the Queen. She had less than an hour to get out of the palace. We took her in, and we shut the gate."
+"It had to be," said Vincent. "Seven years ago, Chancellor Robert turned the garrison against the Queen. She had less than an hour to get out of the palace. We took her in, and we shut the gate."
 
 "What happened?"
 

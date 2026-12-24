@@ -31,7 +31,7 @@ So they had given her a name.
 
 *The Crimson Witch.*
 
-Finding monsters like her was the reason the Hunter's Guild existed. Queen Katherine had founded it eleven years ago, when she was a girl of fifteen with a brand-new crown. The court had laughed at her.
+Finding monsters like her was the reason the Hunter's Guild existed. Queen Katherine had founded it eleven years ago, when she was a girl of fifteen who had worn her crown for barely a year. The court had laughed at her.
 
 Then the hunters started bringing back proof.
 

@@ -245,7 +245,7 @@ A young woman stepped through the hole where the door had been.
 
 She wasn't tall. Her pale gold hair was braided for riding, and she had thrown a white cloak over what looked very much like a nightgown and boots. But her back was as straight as a blade, and her eyes were a deep, piercing blue. When they swept over the room, grown men forgot how to breathe.
 
-Queen Katherine of Faryn was twenty-six years old. She'd worn the crown for eleven of them, and she had never needed to raise her voice.
+Queen Katherine of Faryn was twenty-six years old. She'd worn the crown for twelve of them, and she had never needed to raise her voice.
 
 An old man walked beside her in a plain gray robe, leaning on a wooden staff. His beard was white, and his face was lined with a lifetime of reading by candlelight. He might have been anyone's grandfather.
 
