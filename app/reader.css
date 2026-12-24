@@ -7,7 +7,15 @@
   background: #000;
   position: sticky;
   top: 0;
+  transition: transform 0.3s ease;
   z-index: 10;
+}
+
+/* Hidden on scroll-down (see SiteTopbar), except while a keyboard user is in
+   it. Not :focus-within: a select keeps focus after a click or tap, which would
+   hold the bar open for the rest of the chapter. */
+.site-topbar[data-hidden]:not(:has(:focus-visible)) {
+  transform: translateY(-100%);
 }
 
 .site-header {
@@ -324,6 +332,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .site-topbar,
   .chapter-footer {
     transition: none;
   }

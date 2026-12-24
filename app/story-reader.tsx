@@ -1,6 +1,6 @@
 // Rendered on the server only: each chapter page ships its own text, not the
 // whole story. The interactive parts live in ./reader-controls.
-import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, StoryFontSizeSelect, StoryWidthSelect } from './reader-controls';
+import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, SiteTopbar, StoryFontSizeSelect, StoryWidthSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
 
@@ -99,7 +99,7 @@ export default function StoryReader({
 
   return (
     <div className="site-shell">
-      <div className="site-topbar">
+      <SiteTopbar>
         <header className="site-header">
           <a className="site-name" href={storyHomePath(story.slug)}>
             {story.title}
@@ -112,7 +112,7 @@ export default function StoryReader({
           <script dangerouslySetInnerHTML={{ __html: readerSettingsScript }} />
         </header>
         <div className="rule" />
-      </div>
+      </SiteTopbar>
 
       <main
         id="top"

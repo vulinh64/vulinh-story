@@ -189,27 +189,34 @@ export function ChapterImages({ children }: { children: ReactNode }) {
   );
 }
 
-// The sticky prev/next footer stays out of the way while reading: it slides in
-// when the reader scrolls up (swipes down on touch screens), slides out when
-// they scroll down again, and always shows at the end of the chapter, where it
-// sits in its own place below the text.
+// The sticky top bar and prev/next footer stay out of the way while reading:
+// they slide in when the reader scrolls up (swipes down on touch screens) and
+// slide out when they scroll down again. Each also always shows at its own end
+// of the page: the bar at the top, the footer at the end of the chapter.
 const scrollSlack = 8;
 
-export function ChapterFooter({ children }: { children: ReactNode }) {
-  const [visible, setVisible] = useState(false);
+function useShownOnScrollUp(pinnedAt: 'top' | 'end') {
+  const [visible, setVisible] = useState(pinnedAt === 'top');
 
   useEffect(() => {
     let lastY = Math.max(0, window.scrollY);
+    let lastHeight = document.documentElement.scrollHeight;
     let frame = 0;
 
     const update = () => {
       frame = 0;
       // iOS rubber-band scrolling reports values past either end; clamp them.
-      const maxY = document.documentElement.scrollHeight - window.innerHeight;
-      const y = Math.min(Math.max(0, window.scrollY), Math.max(0, maxY));
-      const atEnd = y >= maxY - 2;
+      const height = document.documentElement.scrollHeight;
+      const maxY = Math.max(0, height - window.innerHeight);
+      const y = Math.min(Math.max(0, window.scrollY), maxY);
+      const pinned = pinnedAt === 'top' ? y <= 2 : y >= maxY - 2;
+      // A new text size or width makes the browser move the scroll position to
+      // keep its place in the text. That isn't the reader scrolling.
+      const reflowed = height !== lastHeight;
+      lastHeight = height;
 
-      if (atEnd) setVisible(true);
+      if (pinned) setVisible(true);
+      else if (reflowed) { /* Only measure from the new position. */ }
       else if (y < lastY - scrollSlack) setVisible(true);
       else if (y > lastY + scrollSlack) setVisible(false);
       else return; // Too small a move to count; keep measuring from lastY.
@@ -229,7 +236,23 @@ export function ChapterFooter({ children }: { children: ReactNode }) {
       window.removeEventListener('resize', onScroll);
       if (frame) window.cancelAnimationFrame(frame);
     };
-  }, []);
+  }, [pinnedAt]);
+
+  return visible;
+}
+
+export function SiteTopbar({ children }: { children: ReactNode }) {
+  const visible = useShownOnScrollUp('top');
+
+  return (
+    <div className="site-topbar" data-hidden={!visible || undefined}>
+      {children}
+    </div>
+  );
+}
+
+export function ChapterFooter({ children }: { children: ReactNode }) {
+  const visible = useShownOnScrollUp('end');
 
   return (
     <footer className="chapter-footer" data-visible={visible || undefined}>
