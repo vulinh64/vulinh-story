@@ -13,7 +13,7 @@ He looked down at it. He sighed.
 
 The Crusaders had been on the road for two days since the forest. The sun was going down behind the pines, red as an ember, and a cold wind was blowing through the pass. Everybody was tired. Everybody wanted to be home.
 
-A dozen men came howling down the slope with axes and torches. They must have seen three carts and a sleepy column. They can't have looked very closely at the armor.
+A dozen men came howling down the slope with axes and torches. They must have seen a long string of carts and a sleepy column. They couldn't have known that nine of the twelve carts were empty now, and that only the last three carried anything at all. And they can't have looked very closely at the armor.
 
 "Do they know who we are?" asked Vitellius. He was the youngest in the company, with straw-colored hair that never lay flat and a grin that never quite went away.
 
@@ -51,7 +51,7 @@ He didn't scream. He only looked surprised. He took two steps, sat down in the r
 
 Then he fell backward.
 
-Aitus was there before he hit the ground. He was a big, gruff man who'd been with the order for eleven years, and he had complained about that humming every single day for six of them. He pulled Vitellius into his lap. He slapped his cheeks.
+Aitus was there before he hit the ground. He was a big, gruff man who'd been with the order for eleven years, and he had complained about that humming every single day for the last two. He pulled Vitellius into his lap. He slapped his cheeks.
 
 "No, no, no. Come on, lad. Up. Get up. You haven't finished your damned song."
 
@@ -193,7 +193,7 @@ They brought out a camp table, and a lamp, and paper.
 
 The pen scratched. His hand was perfectly steady.
 
-"This one goes to Queen Katherine of Faryn," he said. "She needs to know what's sitting in that forest on her border. All of it. I'll dress it up as a threat, so that it looks right if it's opened on the way."
+"This one goes to Queen Katherine of Faryn," he said. "She needs to know what's sitting in that forest near her border. All of it. I'll dress it up as a threat, so that it looks right if it's opened on the way."
 
 He sealed it and took a second sheet.
 
@@ -299,7 +299,7 @@ Pulius wept without making a sound.
 
 Gaius watched the last of the green smoke fade into the dark.
 
-It was a word that no Captain General of the Indomitus Crusaders had ever spoken, not in six generations. It would tear the Empire in half. It would set brother against brother, and there would be graves, so many graves, and he would have to burn every one.
+It was a word that no Captain General of the Indomitus Crusaders had dared to speak, ever since the order was founded. It would tear the Empire in half. It would set brother against brother, and there would be graves, so many graves, and he would have to burn every one.
 
 He thought of Aitus, holding out his hand.
 

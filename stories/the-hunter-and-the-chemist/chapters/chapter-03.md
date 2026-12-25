@@ -37,7 +37,7 @@ Fourteen men. Heavy boots, loose straps, bad discipline.
 
 And one more, walking ahead of them. Light steps. Unhurried.
 
-A sour chill crawled up the back of his neck. The read had always needed a touch. Now he could feel her through a hundred yards of forest.
+A sour chill crawled up the back of his neck. The read had always needed a touch. This morning, he had felt her coming through a mile of forest.
 
 He had followed that stain for three weeks.
 

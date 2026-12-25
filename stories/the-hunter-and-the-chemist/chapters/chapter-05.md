@@ -27,7 +27,7 @@ The city was still half asleep when they left it. Only the blacksmiths were up, 
 
 Marina stopped. "Don't you have to show them your papers?"
 
-"The Queen gave me leave to come and go as I please, day or night," he said. "She signed the order in my third year with the Guild, and she's renewed it every year since."
+"The Queen gave me leave to come and go as I please, day or night," he said. "She signed the order in my second year with the Guild, and she's renewed it every year since."
 
 "Why?"
 
@@ -49,7 +49,7 @@ She held on to that card for a full mile.
 
 By midmorning, Aldecap Forest rose in front of them.
 
-From a distance, it was beautiful. Tall trees, deep shade, ferns as high as a man's waist. But past the first hills, the green turned dark, and then darker still, until it was hardly green at all. No birds flew over that part.
+From a distance, it was beautiful. Tall trees, deep shade, ferns as high as a man's waist. But past the first hills, the green turned dark, and then darker still, until it was hardly green at all. No birds flew over that part. It rolled away to the east for miles upon miles, and its last trees stood near the border between Faryn and Arno.
 
 People called it the Corrupted Wood. It had been sick for years, and nobody knew why. The Guild had one rule about it.
 
@@ -381,7 +381,11 @@ At the edge of the hollow, she paused.
 
 Vincent thought about it. He thought of gray fields and poisoned wells, and a woman who couldn't remember the name of the village she'd destroyed.
 
-"I don't think so," he said. "She was reckless. She'd ruin a place, watch it die, and wander off to the next one. She never cleaned up after herself, and she never stayed." He nodded toward the dark trees. "This is a whole forest. It's been going on for years. Something this big takes patience."
+"I don't think so," he said. "She was reckless. She'd ruin a place, watch it die, and wander off to the next one. She never cleaned up after herself, and she never stayed."
+
+"And it's the wrong way around," said Marina slowly. "What she put in the wells was ordinary poison. Everything else she did was *taking*. She drank things dry and left them empty. This doesn't take anything out. It puts something in."
+
+"Then it isn't hers." He nodded toward the dark trees. "This is a whole forest. It's been going on for years. Something this big takes patience."
 
 "Then it's somebody else," said Marina quietly.
 

@@ -11,7 +11,7 @@ Aaron didn't answer right away. He leaned against the courtyard wall with a mug 
 
 "She signed the register yesterday. This afternoon, Agnus was at the gate with cavalry."
 
-"The register's posted in the main hall. Anyone could have read her name."
+"I keep the register in my drawer, but there's a copy posted in the main hall. Anyone could have read her name."
 
 "Her name," said Vincent. "Not her strength. She didn't show that to a soul."
 

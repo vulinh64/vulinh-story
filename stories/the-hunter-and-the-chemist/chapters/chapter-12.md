@@ -47,7 +47,7 @@ He could feel her trembling. It was very fine and very fast, like a bird held in
 
 He didn't tell her that it wasn't her fault. She knew. That wasn't why it hurt.
 
-In front of the flames, Matthias was speaking the last rites. He had walked the whole way from the capital in his worn-out sandals, and he wouldn't let anyone else do it. He used the oldest words of all, older than the cathedral, older than the crown. His harsh voice had grown gentle.
+In front of the flames, Matthias was speaking the last rites. He had galloped the whole way from the capital on a borrowed horse, still in his worn-out sandals, and he wouldn't let anyone else do it. He used the oldest words of all, older than the cathedral, older than the crown. His harsh voice had grown gentle.
 
 "*Your work is done. Your road is ended. Lay down what you carry. You may rest now.*"
 

@@ -195,7 +195,9 @@ She bit her lip.
 
 "I think so. I worked it out, years ago. If necromancy were real, how would you cure it? It was just a puzzle. I used to do puzzles in the winter, when the snow was too deep to go out." She pulled her journal from her belt and leafed back through it, to pages gone soft with age. The ink on them was a girl's round handwriting. "Here. It's here. It might even work. But I'd need a roomful of Moon Mushrooms, and I've got half a basket."
 
-"You've got more than a basket now," said Vincent. "You've got Evelyn, and the Queen's alchemists, and a Church that owes you a door."
+"You've got more than a basket now," said Vincent. "You've got Evelyn, and the Queen's alchemists, and a Church that's never once asked you to pay for its door."
+
+"I still owe them some advice about the wood," she said faintly.
 
 She looked up at him. A little color had come back to her cheeks.
 

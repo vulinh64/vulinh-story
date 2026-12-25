@@ -211,7 +211,7 @@ But her smile didn't reach her eyes.
 
 "How old were you?" he asked.
 
-"Seventeen. I left when I was eighteen." She looked up at the black wall of trees and the narrow strip of stars above it. "I've lived in this forest for five years. I grow a garden. I study herbs, and as much chemistry as I can learn from books. And when the moon is full, I come here for Moon Mushrooms. They only bloom two nights a month."
+"Sixteen. I left when I was eighteen." She looked up at the black wall of trees and the narrow strip of stars above it. "I've lived in this forest for five years. I grow a garden. I study herbs, and as much chemistry as I can learn from books. And when the moon is full, I come here for Moon Mushrooms. They only bloom two nights a month."
 
 Five years.
 

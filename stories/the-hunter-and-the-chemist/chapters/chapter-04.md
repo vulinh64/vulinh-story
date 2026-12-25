@@ -55,7 +55,7 @@ She was kneeling in the dead field, sleeves rolled to the elbow, with a pinch of
 
 "N-nine. We've tried everything. It must be some poison we've never seen, but we can't wash it out."
 
-"You can't wash it out because it isn't poison." Marina held up her fingers. "I watched her do this to my garden. She didn't put anything in. She drank it dry, and she sealed the wound behind her so nothing could get back in. This soil isn't sick. It's starving, and it can't open its mouth."
+"You can't wash it out because it isn't poison." Marina held up her fingers. "She poisoned your wells, but that was ordinary poison, and you've cleaned it out. This is something else. I watched her do it to my garden. She didn't put anything in. She drank it dry, and she sealed the wound behind her so nothing could get back in. This soil isn't sick. It's starving, and it can't open its mouth."
 
 The alchemist's jaw dropped.
 

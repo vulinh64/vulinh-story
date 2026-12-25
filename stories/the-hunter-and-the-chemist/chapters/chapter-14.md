@@ -23,13 +23,15 @@ It was the same bare room, with the same hard chairs. But the rain was gone. Sun
 
 Aaron Ironshield sat with his big hands folded over his stomach. Beside him, Evelyn had two pencils in her black hair and was hunting for a third. Matthias had been given a cushion. He'd put it on the floor.
 
+The chair beside the fire was empty. The Cardinal Primate was still far away in the south, in the Papal City, up to his elbows in old books. His last letter said that he had finished four floors out of seven, and that he'd found nothing so far but a recipe for plum cake.
+
 Queen Katherine came in without a herald. Her braid was neat, for once. The shadows beneath her blue eyes had faded.
 
 "Sit, please," she said. "I have good news, and there's so much of it that I had to write it down."
 
 She unrolled a sheet of paper.
 
-"Gaius holds three-quarters of Arno. The cities are opening their gates before he can knock. Sigismund has been pushed back to the capital and the lands around it, and he hasn't launched an attack in nine days. All he can do now is defend."
+"Gaius holds three-quarters of Arno. The cities are opening their gates before he can knock. Sigismund has been pushed back to the capital and the surrounding lands, and he hasn't launched an attack in nine days. All he can do now is defend."
 
 "Ha!" said Aaron.
 
@@ -49,11 +51,25 @@ Marina looked down at the table. Vincent saw her lips move. *Tam. Wenna. Joss. P
 
 "There were five hidden warehouses," said Katherine. "We've found every one. They've been burned to the ground, and the soil is being healed, just as Marina and Evelyn taught us."
 
-"I wrote the instructions," said Evelyn. She pushed up her round glasses. "Marina drew the earthworms."
+"I wrote the instructions," said Evelyn. She pushed up her round glasses. "Marina brought the earthworms."
+
+"Nine barrels of them," said Aaron. "With *air holes*. She sent my hunters a note with every one. *Feed the soil first. Then let them out gently, and not in the sun.*"
 
 "They're very good earthworms," said the Queen gravely.
 
 Marina turned pink.
+
+"And the mushrooms?" asked Matthias. "I was told that we had three crates left in the whole kingdom."
+
+"We did," said Aaron. "Then the full moon came around, and she sent us a map. There's an old ruined church out in the forest, with half its roof gone. My lads went in on the first night, and the floor was *glowing*. They filled eleven crates."
+
+"I've been picking there for years," said Marina. "I never took more than a basket, so they've had plenty of time to spread. I ought to have told you the last time they bloomed, but I was up to my elbows in the tonic, and I hadn't slept, and it only came back to me in the valley, and..." She was getting pinker. "I did ask them to leave some behind. So that they'd grow back."
+
+*An old church with holes in the roof.* Vincent remembered it very well. He had sat in an oak tree outside it for three hours with a crossbow, waiting for a witch, and a woman had walked in with a basket.
+
+He glanced sideways. She was already looking at him.
+
+They both became very interested in the map.
 
 "As for Eastern Arno, they've agreed to stand down. Eighty thousand men are going home." Katherine's mouth twitched. "It wasn't out of kindness. Gaius has promised to recognize them as the *true* Arno."
 
@@ -108,6 +124,24 @@ She sat up. "The one with the impossible things," she said slowly. "Necromancy w
 Vincent nodded.
 
 "I don't think that Sigismund found it," he said. "I think that somebody handed it to him."
+
+He turned to Matthias.
+
+"And you asked the right question, a minute ago. Whose hand is on the leash?"
+
+The cardinal's eyes narrowed. "I took it for granted that it would be Sigismund's."
+
+"So did he, I expect. But think about the ones we know of. Thirteen farmers got up in Thornwell, and nobody was giving them orders. They just walked. On that road in Arno, two Crusaders got up, and a whole gang of bandits along with them. Those Crusaders were carrying Sigismund's own cargo, under his own seal, and the dead went for whoever was nearest." Vincent shook his head. "If there's any loyalty in them at all, it isn't to him."
+
+"But the ones in the valley were different," said Marina slowly. "They were standing in rows. And the ones in the forest carried the cauldrons, and they did just as they were told." She pressed her muddy fingers to her temples. "The brew only wakes them up. It's like winding a clock. To make them stand, or lift, or *march*, there has to be something more. There'd have to be a spell on them, and somebody has to be holding the other end of it."
+
+"Sigismund's no mage," said Aaron.
+
+"No," said Vincent. "He isn't."
+
+"Then who was?" whispered Evelyn. "The scholars?"
+
+"They did the small things. A few dozen here, a few hundred there. They were taught how, the same as they were taught the brew." Vincent's voice was very even. "I keep wondering what would've happened on the day he had his great army, all lined up and ready. I think he'd have given the order, and they'd have turned around and looked at somebody else."
 
 The sunlight hadn't moved. All the same, the room seemed to have grown colder.
 
@@ -281,7 +315,7 @@ Vincent looked away. He never knew what to do with things like that.
 
 "You were *unconscious*, Vayne."
 
-"I signed your pass for the city gates that same week," said Katherine softly. "It seemed like the least I could do."
+"I renewed your pass for the city gates that same week," said Katherine softly. "It had run out a few days before. Not that you could have used it, with an army camped outside. But it seemed like the least I could do."
 
 Marina didn't laugh. She was looking at the place where his hand had been. Aldaris had walked away from his stairway, too, and he had lived for only seven days.
 
@@ -345,7 +379,7 @@ Evelyn snorted. Aaron made a noise like a bursting pipe. And Vincent, who had ju
 
 Marina giggled. Then she began to count on her fingers, and a peculiar look came over her face.
 
-"Seven years ago," she said. "I'd only just turned seventeen. That must have been the same autumn that my parents brought a man home and told me he was my future husband."
+"Seven years ago," she said. "I'd only just turned sixteen. That must have been the same autumn that my parents brought a man home and told me he was my future husband."
 
 Aaron stopped wheezing. "Your *what*?"
 

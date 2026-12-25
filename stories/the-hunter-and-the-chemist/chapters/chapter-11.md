@@ -163,6 +163,14 @@ Aaron was already on his feet.
 
 "That's in the mountains," he said. "It's got to be. I'll send word to Gaius tonight. His scouts and mine, and every priest with a pair of eyes. Give me three days."
 
+The Cardinal Primate got slowly to his feet, leaning on his staff.
+
+"I'll be leaving in the morning," he said. "I'm going home, to the Papal City. We have archives there that go down seven floors, and I've never seen the bottom two. A thing like this doesn't come out of nowhere. If anybody ever wrote down a word about it, I'd like to find it."
+
+"It's a long road south, Holy Father," said Matthias. "At your age..."
+
+"At my age, reading is the only thing I'm still good at," said the old man.
+
 Katherine looked around the table, from one tired face to the next.
 
 She was only twenty-six. For a moment, with her braid falling down and the rain behind her, she looked even younger than that.
