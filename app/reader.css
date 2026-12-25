@@ -13,9 +13,14 @@
 
 /* Hidden on scroll-down (see SiteTopbar), except while a keyboard user is in
    it. Not :focus-within: a select keeps focus after a click or tap, which would
-   hold the bar open for the rest of the chapter. */
-.site-topbar[data-hidden]:not(:has(:focus-visible)) {
+   hold the bar open for the rest of the chapter. Two rules, so a browser
+   without :has() still hides the bar and only loses the keyboard exception. */
+.site-topbar[data-hidden] {
   transform: translateY(-100%);
+}
+
+.site-topbar[data-hidden]:has(:focus-visible) {
+  transform: none;
 }
 
 .site-header {
