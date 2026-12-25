@@ -47,11 +47,41 @@ select {
 
 /* Site styles */
 :root {
-  background: #181818;
+  /* A dark grey rather than pure black: light text on true black seems to
+     glow and smear (halation), most of all on OLED phones. */
+  --bg: #1a1a1a;
+  background: var(--bg);
   font-family: var(--font-literata), Arial, Helvetica, sans-serif;
-  --line: #3d3d3d;
-  --text: #c8c8c8;
+  --line: #444444;
+  /* Dimmed for long reading: 8:1 against --bg, above the 7:1 guideline. */
+  --text: #b0b0b0;
   font-size: 1.4rem;
+}
+
+/* The reader's theme (<html data-reader-theme>, see ReaderThemeSelect). With
+   none saved, the :root colours above are the Neutral theme. */
+:root[data-reader-theme='high-contrast'] {
+  --bg: #000000;
+  --line: #5c5c5c;
+  --text: #f2f2f2; /* 18.8:1 */
+}
+
+:root[data-reader-theme='github'] {
+  --bg: #0d1117;
+  --line: #3d444d;
+  --text: #e6edf3; /* 16:1 */
+}
+
+/* For a dark room: the eyes have adjusted to the dark, so dimmer text (5.9:1)
+   still reads easily, and images are dimmed so they don't flash. */
+:root[data-reader-theme='dark-night'] {
+  --bg: #151515;
+  --line: #333333;
+  --text: #939393;
+}
+
+[data-reader-theme='dark-night'] :is(.story img, .gallery-grid img, .image-dialog img) {
+  filter: brightness(0.75);
 }
 
 html,
@@ -61,7 +91,7 @@ body {
 }
 
 body {
-  background: #000;
+  background: var(--bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

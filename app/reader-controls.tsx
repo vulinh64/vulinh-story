@@ -43,27 +43,39 @@ function toggleNav() {
   window.dispatchEvent(new Event(layoutChangeEvent));
 }
 
-// The reader's size settings work the same way, each through its own <html>
-// data attribute (e.g. data-story-width). Each size other than 100 has a
-// matching rule in reader.css; the inline scripts in app/layout.tsx and
-// app/story-reader.tsx apply the saved size before first paint.
+// The reader's settings work the same way, each through its own <html> data
+// attribute (e.g. data-story-width) that rules in reader.css and globals.css
+// read. The inline scripts in app/layout.tsx and app/story-reader.tsx apply
+// the saved value before first paint.
+type SettingOption = { value: string; label: string };
+
 type ReaderSetting = {
   label: string;
   className: string;
   /** Key in document.documentElement.dataset. */
-  attribute: 'storyWidth' | 'storyFontSize';
+  attribute: 'storyWidth' | 'storyFontSize' | 'readerTheme';
   storageKey: string;
-  sizes: string[];
+  options: SettingOption[];
+  defaultValue: string;
+  /** Whether a change moves the text around (see layoutChangeEvent). */
+  movesText: boolean;
 };
 
-const defaultSize = '100';
-
-function createSizeSelect({ label, className, attribute, storageKey, sizes }: ReaderSetting) {
+function createSettingSelect({
+  label,
+  className,
+  attribute,
+  storageKey,
+  options,
+  defaultValue,
+  movesText,
+}: ReaderSetting) {
   const changeEvent = `${storageKey}:change`;
+  const values = options.map((option) => option.value);
 
   const get = () => {
-    const size = document.documentElement.dataset[attribute];
-    return size && sizes.includes(size) ? size : defaultSize;
+    const value = document.documentElement.dataset[attribute];
+    return value && values.includes(value) ? value : defaultValue;
   };
 
   const subscribe = (onChange: () => void) => {
@@ -71,26 +83,26 @@ function createSizeSelect({ label, className, attribute, storageKey, sizes }: Re
     return () => window.removeEventListener(changeEvent, onChange);
   };
 
-  const set = (size: string) => {
-    document.documentElement.dataset[attribute] = size;
+  const set = (value: string) => {
+    document.documentElement.dataset[attribute] = value;
     try {
-      window.localStorage.setItem(storageKey, size);
+      window.localStorage.setItem(storageKey, value);
     } catch {
       // Storage can be unavailable (private mode); the setting still applies.
     }
     window.dispatchEvent(new Event(changeEvent));
-    window.dispatchEvent(new Event(layoutChangeEvent));
+    if (movesText) window.dispatchEvent(new Event(layoutChangeEvent));
   };
 
-  return function SizeSelect() {
-    const size = useSyncExternalStore(subscribe, get, () => defaultSize);
+  return function SettingSelect() {
+    const value = useSyncExternalStore(subscribe, get, () => defaultValue);
 
     return (
-      <label className={`size-select ${className}`}>
+      <label className={`setting-select ${className}`}>
         <span>{label}</span>
-        <select value={size} data-setting={attribute} onChange={(event) => set(event.target.value)}>
-          {sizes.map((option) => (
-            <option key={option} value={option}>{option}%</option>
+        <select value={value} data-setting={attribute} onChange={(event) => set(event.target.value)}>
+          {options.map((option) => (
+            <option key={option.value} value={option.value}>{option.label}</option>
           ))}
         </select>
       </label>
@@ -98,22 +110,44 @@ function createSizeSelect({ label, className, attribute, storageKey, sizes }: Re
   };
 }
 
+const percentages = (sizes: string[]) => sizes.map((size) => ({ value: size, label: `${size}%` }));
+
 // Desktop only: reader.css hides it on small screens and ignores the setting.
-export const StoryWidthSelect = createSizeSelect({
+export const StoryWidthSelect = createSettingSelect({
   label: 'Width',
   className: 'story-width',
   attribute: 'storyWidth',
   storageKey: 'story-reader:story-width',
-  sizes: ['50', '75', '100', '125', '150'],
+  options: percentages(['50', '75', '100', '125', '150']),
+  defaultValue: '100',
+  movesText: true,
 });
 
 // Shown on every screen size.
-export const StoryFontSizeSelect = createSizeSelect({
+export const StoryFontSizeSelect = createSettingSelect({
   label: 'Text',
   className: 'story-font-size',
   attribute: 'storyFontSize',
   storageKey: 'story-reader:story-font-size',
-  sizes: ['50', '75', '100', '125'],
+  options: percentages(['50', '75', '100', '125']),
+  defaultValue: '100',
+  movesText: true,
+});
+
+// Shown on every screen size. The colours of each theme are in globals.css.
+export const ReaderThemeSelect = createSettingSelect({
+  label: 'Theme',
+  className: 'reader-theme',
+  attribute: 'readerTheme',
+  storageKey: 'story-reader:theme',
+  options: [
+    { value: 'high-contrast', label: 'High Contrast' },
+    { value: 'github', label: 'GitHub' },
+    { value: 'neutral', label: 'Neutral' },
+    { value: 'dark-night', label: 'Dark Night' },
+  ],
+  defaultValue: 'neutral',
+  movesText: false,
 });
 
 export function ChapterSelect({ chapters, activeSlug }: { chapters: ChapterLink[]; activeSlug: string }) {

@@ -1,11 +1,11 @@
 // Rendered on the server only: each chapter page ships its own text, not the
 // whole story. The interactive parts live in ./reader-controls.
-import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, SiteTopbar, StoryFontSizeSelect, StoryWidthSelect } from './reader-controls';
+import { ChapterFooter, ChapterImages, ChapterRail, ChapterSelect, ReaderThemeSelect, SiteTopbar, StoryFontSizeSelect, StoryWidthSelect } from './reader-controls';
 import { imageForStory, storyHomePath, storyPath, type Story } from './story-data';
 import './reader.css';
 
-// The server can't know the reader's saved sizes, so it renders each size
-// select at 100%. This runs as the page is parsed and shows the saved sizes
+// The server can't know the reader's saved settings, so it renders each
+// setting select at its default. This runs as the page is parsed and shows the saved values
 // (put on <html> by app/layout.tsx) before first paint, rather than once React
 // has loaded.
 const readerSettingsScript = `for(const s of document.querySelectorAll('select[data-setting]')){const v=document.documentElement.dataset[s.dataset.setting],o=v&&[...s.options].find(o=>o.value===v);if(o)o.selected=true}`;
@@ -118,6 +118,7 @@ export default function StoryReader({
             <ChapterSelect chapters={chapterLinks} activeSlug={activeSlug} />
             <StoryWidthSelect />
             <StoryFontSizeSelect />
+            <ReaderThemeSelect />
           </div>
           <script dangerouslySetInnerHTML={{ __html: readerSettingsScript }} />
         </header>

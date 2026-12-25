@@ -1,10 +1,10 @@
 .site-shell {
   min-height: 100vh;
-  background: #000;
+  background: var(--bg);
 }
 
 .site-topbar {
-  background: #000;
+  background: var(--bg);
   position: sticky;
   top: 0;
   transition: transform 0.3s ease;
@@ -34,7 +34,7 @@
 
 .nav-label,
 .mobile-chapters span,
-.size-select span {
+.setting-select span {
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -85,7 +85,7 @@
   max-height: 11rem;
   overflow-y: auto;
   padding-right: 0.55rem;
-  scrollbar-color: var(--text) #000;
+  scrollbar-color: var(--text) var(--bg);
 }
 
 .chapter-nav a,
@@ -142,7 +142,7 @@
 
 .chapter-nav-toggle span {
   align-items: center;
-  background: #000;
+  background: var(--bg);
   border: 0.0625rem solid var(--line);
   display: flex;
   height: 2.4rem;
@@ -308,7 +308,7 @@
 }
 
 .chapter-footer {
-  background: #000;
+  background: var(--bg);
   border-top: 0.0625rem solid var(--line);
   bottom: 0;
   display: grid;
@@ -355,21 +355,21 @@
   gap: 1.5rem;
 }
 
-.size-select {
+.setting-select {
   align-items: baseline;
   display: flex;
   gap: 0.5rem;
 }
 
-.size-select select {
-  background: #000;
+.setting-select select {
+  background: var(--bg);
   border: 0.0625rem solid var(--line);
   cursor: pointer;
   font-size: 0.78rem;
   padding: 0.2rem 0.4rem;
 }
 
-.size-select select:focus-visible {
+.setting-select select:focus-visible {
   outline: 0.125rem solid var(--text);
   outline-offset: 0.15rem;
 }
@@ -389,32 +389,55 @@
 }
 
 @media (max-width: 996px) {
-  /* Story name and text size share the first row; the chapter select gets the
-     whole second row. */
+  /* The story name, then one row per setting: labels in the first column and
+     full-width selects in the second. The extra height costs little, since the
+     bar slides away while reading. Each label is display: contents, so its
+     <span> and <select> sit in the header's own grid. */
   .site-header {
     align-items: center;
     display: grid;
     gap: 0.65rem 1rem;
-    grid-template-areas:
-      'name font-size'
-      'chapters chapters';
-    grid-template-columns: 1fr auto;
+    grid-template-columns: auto minmax(0, 1fr);
     padding: 1.1rem 1.25rem 0.9rem;
   }
 
-  .reader-settings {
+  .reader-settings,
+  .setting-select,
+  .mobile-chapters {
     display: contents;
   }
 
   .site-name {
     font-size: 0.78rem;
-    grid-area: name;
+    grid-column: 1 / -1;
     min-width: 0;
   }
 
-  .story-font-size {
-    align-items: center;
-    grid-area: font-size;
+  .story-font-size > * {
+    grid-row: 2;
+  }
+
+  .reader-theme > * {
+    grid-row: 3;
+  }
+
+  .mobile-chapters > * {
+    grid-row: 4;
+  }
+
+  :is(.setting-select, .mobile-chapters) span {
+    grid-column: 1;
+    white-space: nowrap;
+  }
+
+  :is(.setting-select, .mobile-chapters) select {
+    background: var(--bg);
+    border: 0.0625rem solid var(--line);
+    font-size: 0.78rem;
+    grid-column: 2;
+    min-width: 0;
+    padding: 0.45rem 0.6rem;
+    width: 100%;
   }
 
   .site-layout {
@@ -433,27 +456,6 @@
   .story {
     max-width: 100%;
     padding: 1.6rem 1.25rem 3rem;
-  }
-
-  .mobile-chapters {
-    align-items: center;
-    display: flex;
-    gap: 0.5rem;
-    grid-area: chapters;
-    min-width: 0;
-  }
-
-  .mobile-chapters span {
-    white-space: nowrap;
-  }
-
-  .mobile-chapters select {
-    background: #000;
-    border: 0.0625rem solid var(--line);
-    flex: 1;
-    font-size: 0.78rem;
-    min-width: 0;
-    padding: 0.55rem 0.6rem;
   }
 
   .story p,

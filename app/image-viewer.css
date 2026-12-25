@@ -2,7 +2,7 @@
   position: fixed;
   inset: 10dvh auto auto 10vw;
   align-items: center;
-  background: #000;
+  background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 0.5rem;
   color: var(--text);
@@ -55,7 +55,7 @@ html:has(.image-dialog[open]) {
 .image-dialog-close,
 .image-dialog-nav {
   align-items: center;
-  background: #000;
+  background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 50%;
   cursor: pointer;
@@ -75,7 +75,7 @@ html:has(.image-dialog[open]) {
 }
 
 .image-dialog-nav {
-  background: #000c;
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
   top: 50%;
   transform: translateY(-50%);
 }
@@ -93,7 +93,7 @@ html:has(.image-dialog[open]) {
 .image-dialog-nav:hover,
 .image-dialog-nav:focus-visible {
   background: var(--text);
-  color: #000;
+  color: var(--bg);
 }
 
 .image-dialog-close:focus-visible,
