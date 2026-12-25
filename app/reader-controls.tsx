@@ -16,6 +16,11 @@ export type ChapterLink = { slug: string; title: string; href: string };
 const navHiddenKey = 'story-reader:chapter-nav-hidden';
 const navChangeEvent = 'chapter-nav-change';
 
+// Sent by every reader setting that moves the text around (the chapter list,
+// width, text size), so the scroll-hiding bars can ignore the scroll jump the
+// browser makes to keep the reader's place.
+const layoutChangeEvent = 'reader-layout-change';
+
 function isNavHidden() {
   return document.documentElement.dataset.chapterNav === 'hidden';
 }
@@ -35,6 +40,7 @@ function toggleNav() {
     // Storage can be unavailable (private mode); the toggle still works.
   }
   window.dispatchEvent(new Event(navChangeEvent));
+  window.dispatchEvent(new Event(layoutChangeEvent));
 }
 
 // The reader's size settings work the same way, each through its own <html>
@@ -73,6 +79,7 @@ function createSizeSelect({ label, className, attribute, storageKey, sizes }: Re
       // Storage can be unavailable (private mode); the setting still applies.
     }
     window.dispatchEvent(new Event(changeEvent));
+    window.dispatchEvent(new Event(layoutChangeEvent));
   };
 
   return function SizeSelect() {
@@ -199,24 +206,23 @@ function useShownOnScrollUp(pinnedAt: 'top' | 'end') {
   const [visible, setVisible] = useState(pinnedAt === 'top');
 
   useEffect(() => {
-    let lastY = Math.max(0, window.scrollY);
-    let lastHeight = document.documentElement.scrollHeight;
+    // iOS rubber-band scrolling reports values past either end; clamp them.
+    const measure = () => {
+      const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      return { y: Math.min(Math.max(0, window.scrollY), maxY), maxY };
+    };
+
+    let lastY = measure().y;
     let frame = 0;
+    let settling = false;
 
     const update = () => {
       frame = 0;
-      // iOS rubber-band scrolling reports values past either end; clamp them.
-      const height = document.documentElement.scrollHeight;
-      const maxY = Math.max(0, height - window.innerHeight);
-      const y = Math.min(Math.max(0, window.scrollY), maxY);
+      const { y, maxY } = measure();
       const pinned = pinnedAt === 'top' ? y <= 2 : y >= maxY - 2;
-      // A new text size or width makes the browser move the scroll position to
-      // keep its place in the text. That isn't the reader scrolling.
-      const reflowed = height !== lastHeight;
-      lastHeight = height;
 
       if (pinned) setVisible(true);
-      else if (reflowed) { /* Only measure from the new position. */ }
+      else if (settling) { /* A reader setting moved the text; not the reader. */ }
       else if (y < lastY - scrollSlack) setVisible(true);
       else if (y > lastY + scrollSlack) setVisible(false);
       else return; // Too small a move to count; keep measuring from lastY.
@@ -228,31 +234,49 @@ function useShownOnScrollUp(pinnedAt: 'top' | 'end') {
       if (!frame) frame = window.requestAnimationFrame(update);
     };
 
+    // The browser makes its scroll jump at the next layout. Two frames later
+    // it has happened, so measure from there.
+    const onLayoutChange = () => {
+      settling = true;
+      window.requestAnimationFrame(() =>
+        window.requestAnimationFrame(() => {
+          settling = false;
+          lastY = measure().y;
+        }),
+      );
+    };
+
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
+    window.addEventListener(layoutChangeEvent, onLayoutChange);
     return () => {
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
+      window.removeEventListener(layoutChangeEvent, onLayoutChange);
       if (frame) window.cancelAnimationFrame(frame);
     };
   }, [pinnedAt]);
 
-  return visible;
+  return [visible, setVisible] as const;
 }
 
 export function SiteTopbar({ children }: { children: ReactNode }) {
-  const visible = useShownOnScrollUp('top');
+  const [visible, setVisible] = useShownOnScrollUp('top');
 
   return (
-    <div className="site-topbar" data-hidden={!visible || undefined}>
+    // Moving focus into the bar (tabbing to a link or select) shows it once.
+    // Scrolling down hides it again even while a select keeps that focus,
+    // which it does after a tap; holding the bar open for as long as anything
+    // in it is focused would keep it on screen for the rest of the chapter.
+    <div className="site-topbar" data-hidden={!visible || undefined} onFocus={() => setVisible(true)}>
       {children}
     </div>
   );
 }
 
 export function ChapterFooter({ children }: { children: ReactNode }) {
-  const visible = useShownOnScrollUp('end');
+  const [visible] = useShownOnScrollUp('end');
 
   return (
     <footer className="chapter-footer" data-visible={visible || undefined}>
